@@ -1,0 +1,91 @@
+TuiId:ID,sty,stn,:LABEL
+T029,Body Location or Region,A2.1.5.2,SemanticType
+T184,Sign or Symptom,A2.2.2,SemanticType
+T047,Disease or Syndrome,B2.2.1.2.1,SemanticType
+T073,Manufactured Object,A1.3,SemanticType
+T093,Health Care Related Organization,A2.7.1,SemanticType
+T037,Injury or Poisoning,B2.3,SemanticType
+T039,Physiologic Function,B2.2.1.1,SemanticType
+T033,Finding,A2.2,SemanticType
+T121,Pharmacologic Substance,A1.4.1.1.1,SemanticType
+T129,Immunologic Factor,A1.4.1.1.3.5,SemanticType
+T057,Occupational Activity,B1.3,SemanticType
+T109,Organic Chemical,A1.4.1.2.1,SemanticType
+T125,Hormone,A1.4.1.1.3.2,SemanticType
+T023,"Body Part, Organ, or Organ Component",A1.2.3.1,SemanticType
+T100,Age Group,A2.9.4,SemanticType
+T041,Mental Process,B2.2.1.1.1.1,SemanticType
+T032,Organism Attribute,A2.3,SemanticType
+T098,Population Group,A2.9.2,SemanticType
+T055,Individual Behavior,B1.1.2,SemanticType
+T048,Mental or Behavioral Dysfunction,B2.2.1.2.1.1,SemanticType
+T097,Professional or Occupational Group,A2.9.1,SemanticType
+T196,"Element, Ion, or Isotope",A1.4.1.2.3,SemanticType
+T061,Therapeutic or Preventive Procedure,B1.3.1.3,SemanticType
+T131,Hazardous or Poisonous Substance,A1.4.1.1.5,SemanticType
+T059,Laboratory Procedure,B1.3.1.1,SemanticType
+T044,Molecular Function,B2.2.1.1.4,SemanticType
+T190,Anatomical Abnormality,A1.2.2,SemanticType
+T074,Medical Device,A1.3.1,SemanticType
+T060,Diagnostic Procedure,B1.3.1.2,SemanticType
+T022,Body System,A2.1.4.1,SemanticType
+T053,Behavior,B1.1,SemanticType
+T042,Organ or Tissue Function,B2.2.1.1.2,SemanticType
+T040,Organism Function,B2.2.1.1.1,SemanticType
+T058,Health Care Activity,B1.3.1,SemanticType
+T031,Body Substance,A1.4.2,SemanticType
+T054,Social Behavior,B1.1.1,SemanticType
+T201,Clinical Attribute,A2.3.1,SemanticType
+T123,Biologically Active Substance,A1.4.1.1.3,SemanticType
+T191,Neoplastic Process,B2.2.1.2.1.2,SemanticType
+T167,Substance,A1.4,SemanticType
+T062,Research Activity,B1.3.2,SemanticType
+T116,"Amino Acid, Peptide, or Protein",A1.4.1.2.1.7,SemanticType
+T046,Pathologic Function,B2.2.1.2,SemanticType
+T083,Geographic Area,A2.1.5.4,SemanticType
+T064,Governmental or Regulatory Activity,B1.3.3,SemanticType
+T078,Idea or Concept,A2.1,SemanticType
+T122,Biomedical or Dental Material,A1.4.1.1.2,SemanticType
+T018,Embryonic Structure,A1.2.1,SemanticType
+T065,Educational Activity,B1.3.4,SemanticType
+T197,Inorganic Chemical,A1.4.1.2.2,SemanticType
+T067,Phenomenon or Process,B2,SemanticType
+T091,Biomedical Occupation or Discipline,A2.6.1,SemanticType
+T090,Occupation or Discipline,A2.6,SemanticType
+T056,Daily or Recreational Activity,B1.2,SemanticType
+T099,Family Group,A2.9.3,SemanticType
+T080,Qualitative Concept,A2.1.2,SemanticType
+T069,Environmental Effect of Humans,B2.1.1,SemanticType
+T045,Genetic Function,B2.2.1.1.4.1,SemanticType
+T028,Gene or Genome,A1.2.3.5,SemanticType
+T025,Cell,A1.2.3.3,SemanticType
+T170,Intellectual Product,A2.4,SemanticType
+T005,Virus,A1.1.4,SemanticType
+T052,Activity,B1,SemanticType
+T030,Body Space or Junction,A2.1.5.1,SemanticType
+T171,Language,A2.5,SemanticType
+T002,Plant,A1.1.3.3,SemanticType
+T168,Food,A1.4.3,SemanticType
+T169,Functional Concept,A2.1.4,SemanticType
+T101,Patient or Disabled Group,A2.9.5,SemanticType
+T024,Tissue,A1.2.3.2,SemanticType
+T081,Quantitative Concept,A2.1.3,SemanticType
+T068,Human-caused Phenomenon or Process,B2.1,SemanticType
+T070,Natural Phenomenon or Process,B2.2,SemanticType
+T204,Eukaryote,A1.1.3,SemanticType
+T079,Temporal Concept,A2.1.1,SemanticType
+T082,Spatial Concept,A2.1.5,SemanticType
+T126,Enzyme,A1.4.1.1.3.3,SemanticType
+T038,Biologic Function,B2.2.1,SemanticType
+T019,Congenital Abnormality,A1.2.2.1,SemanticType
+T001,Organism,A1.1,SemanticType
+T102,Group Attribute,A2.8,SemanticType
+T130,"Indicator, Reagent, or Diagnostic Aid",A1.4.1.1.4,SemanticType
+T185,Classification,A2.4.1,SemanticType
+T120,Chemical Viewed Functionally,A1.4.1.1,SemanticType
+T077,Conceptual Entity,A2,SemanticType
+T034,Laboratory or Test Result,A2.2.1,SemanticType
+T096,Group,A2.9,SemanticType
+T051,Event,B,SemanticType
+T104,Chemical Viewed Structurally,A1.4.1.2,SemanticType
+T127,Vitamin,A1.4.1.1.3.4,SemanticType

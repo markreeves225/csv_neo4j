@@ -1,0 +1,4922 @@
+CuiId:ID,name,:LABEL
+C0000726,Abdomen,Cui
+C0000726,"Abdomen, NOS",Cui
+C0000726,Abdomen and,Cui
+C0000726,Abdomen+,Cui
+C0000726,Structure of abdominopelvic cavity and/or content of abdominopelvic cavity and/or anterior abdominal wall (body structure),Cui
+C0000726,Structure of abdominopelvic cavity and/or content of abdominopelvic cavity and/or anterior abdominal wall,Cui
+C0000726,Intra-abdominopelvic structure and/or anterior abdominal wall,Cui
+C0000727,Acute abdomen,Cui
+C0000727,Acute abdominal pain syndrome,Cui
+C0000727,Acute abdomen (disorder),Cui
+C0000727,Surgical abdomen,Cui
+C0000737,Abdominal pain,Cui
+C0000737,AP - Abdominal pain,Cui
+C0000737,Abdominal pain (finding),Cui
+C0000833,Abscess,Cui
+C0000833,Abscess (morphologic abnormality),Cui
+C0000833,Abscess (disorder),Cui
+C0000833,Abscess morphology,Cui
+C0000872,Academic medical centre,Cui
+C0000872,Academic medical center,Cui
+C0000872,Teaching hospital,Cui
+C0000872,Academic medical center (environment),Cui
+C0000921,Accidental fall,Cui
+C0000921,Fall - accidental,Cui
+C0000921,Accidental fall (event),Cui
+C0001117,Acid-base equilibrium,Cui
+C0001117,"Acid-base equilibrium, function (observable entity)",Cui
+C0001117,"Acid-base equilibrium, function",Cui
+C0001118,Abnormal acid-base balance (finding),Cui
+C0001118,Abnormal acid-base balance,Cui
+C0001551,Immunologic adjuvant,Cui
+C0001551,Immune enhancement agent,Cui
+C0001551,Immune enhancement agent (substance),Cui
+C0001551,Immunologic adjuvant (substance),Cui
+C0001554,Administration,Cui
+C0001554,Administration (navigational concept),Cui
+C0001617,Adrenal cortex hormone,Cui
+C0001617,Adrenal Cortex,Cui
+C0001617,Adrenal cortex hormone (substance),Cui
+C0001617,Adrenal cortical hormone-containing product,Cui
+C0001617,Adrenal cortex hormone-containing product,Cui
+C0001617,Product containing adrenal cortex hormone (product),Cui
+C0001617,Product containing corticosteroid and/or corticosteroid derivative (product),Cui
+C0001617,Corticosteroid and/or corticosteroid derivative-containing product,Cui
+C0001623,Adrenal insufficiency,Cui
+C0001623,Hypoadrenalism,Cui
+C0001623,Adrenal hypofunction,Cui
+C0001623,Hypoadrenalism (disorder),Cui
+C0001625,Adrenal gland,Cui
+C0001625,Adrenal structure,Cui
+C0001625,Adrenal structure (body structure),Cui
+C0001675,Adult,Cui
+C0001675,Adult (person),Cui
+C0001721,Affect,Cui
+C0001721,Affect function (observable entity),Cui
+C0001721,Affect function,Cui
+C0001779,Age,Cui
+C0001779,Aged,Cui
+C0001779,Age - descriptor,Cui
+C0001779,Age (qualifier value),Cui
+C0001779,Current chronological age,Cui
+C0001779,Current chronological age (observable entity),Cui
+C0001792,Senior citizen,Cui
+C0001792,Elderly person,Cui
+C0001792,Advanced age,Cui
+C0001792,Elderly person (person),Cui
+C0001849,ADC - Acquired immune deficiency syndrome dementia complex,Cui
+C0001849,Acquired immune deficiency syndrome dementia complex,Cui
+C0001849,Acquired immune deficiency syndrome-related dementia,Cui
+C0001849,Dementia with acquired immunodeficiency syndrome (disorder),Cui
+C0001849,Dementia with acquired immunodeficiency syndrome,Cui
+C0001849,AIDS (acquired immunodeficiency syndrome) dementia complex,Cui
+C0001849,Dementia with AIDS (acquired immunodeficiency syndrome),Cui
+C0001948,Alcohol use,Cui
+C0001948,Alcoholic drink intake,Cui
+C0001948,Alcoholic beverage intake (observable entity),Cui
+C0001948,Alcoholic beverage intake,Cui
+C0001962,ethanol,Cui
+C0001962,Ethanol,Cui
+C0001962,Ethyl alcohol,Cui
+C0001962,Alcohol,Cui
+C0001962,EtOH - Ethanol,Cui
+C0001962,Product containing ethanol (medicinal product),Cui
+C0001962,Ethanol-containing product,Cui
+C0001962,Ethanol (substance),Cui
+C0001973,Alcohol dependence,Cui
+C0001973,Alcoholism,Cui
+C0001973,Alcohol dependence syndrome,Cui
+C0001973,Dipsomania,Cui
+C0001973,Chronic alcohol abuse,Cui
+C0001973,Alcohol dependency,Cui
+C0001973,Persistent alcohol abuse,Cui
+C0001973,Alcohol problem drinking,Cui
+C0001973,Persistent alcohol abuse (disorder),Cui
+C0001973,Alcohol dependence (disorder),Cui
+C0001973,Alcoholism (disorder),Cui
+C0001975,Product containing alcohol (product),Cui
+C0001975,Alcohol-containing product,Cui
+C0001975,Substance with alcohol structure,Cui
+C0001975,Substance with alcohol structure (substance),Cui
+C0002122,PAM - Profession allied to medicine,Cui
+C0002122,Profession allied to medicine,Cui
+C0002122,Profession allied to medicine (occupation),Cui
+C0002122,AHP - Allied Health Professional,Cui
+C0002122,Allied health professional,Cui
+C0002170,Alopecia,Cui
+C0002170,Baldness,Cui
+C0002170,Hair loss,Cui
+C0002170,Loss of hair,Cui
+C0002170,Thinning hair,Cui
+C0002170,Hair loss disorder,Cui
+C0002170,Falling hair,Cui
+C0002170,Bald,Cui
+C0002170,Alopecia (disorder),Cui
+C0002170,Loss of hair (finding),Cui
+C0002335,alprostadil,Cui
+C0002335,Alprostadil,Cui
+C0002335,Prostaglandin E1,Cui
+C0002335,Alprostadil-containing product,Cui
+C0002335,Product containing alprostadil (medicinal product),Cui
+C0002335,Alprostadil (substance),Cui
+C0002335,Prostaglandin PGE1,Cui
+C0002367,aluminum,Cui
+C0002367,Aluminum,Cui
+C0002367,Aluminum element,Cui
+C0002367,Aluminium,Cui
+C0002367,Aluminium element,Cui
+C0002367,Aluminium (substance),Cui
+C0002367,Aluminium-containing product,Cui
+C0002367,Aluminum-containing product,Cui
+C0002367,Product containing aluminium (medicinal product),Cui
+C0002453,Amenorrhea,Cui
+C0002453,Amenorrhoea,Cui
+C0002453,Absence of menstruation,Cui
+C0002453,Amenorrhea (finding),Cui
+C0002766,Pain management (procedure),Cui
+C0002766,Pain management,Cui
+C0002766,Managing pain,Cui
+C0002771,Analgesics,Cui
+C0002771,Analgesic,Cui
+C0002771,Analgesic (substance),Cui
+C0002771,Pain medicine,Cui
+C0002778,Analysis (qualifier value),Cui
+C0002778,Analysis,Cui
+C0002871,Anemia,Cui
+C0002871,Anaemia,Cui
+C0002871,Anemia (disorder),Cui
+C0002873,Anemia of chronic disease,Cui
+C0002873,Anaemia of chronic disease,Cui
+C0002873,Anemia of chronic disorder,Cui
+C0002873,Anaemia of chronic disorder,Cui
+C0002873,Anemia of systemic disease,Cui
+C0002873,Anaemia of systemic disease,Cui
+C0002873,Secondary anemia,Cui
+C0002873,Anemia of chronic disorder (disorder),Cui
+C0002874,Aplastic anemia,Cui
+C0002874,Aplastic anaemia,Cui
+C0002874,Aregenerative anemia,Cui
+C0002874,Aregenerative anaemia,Cui
+C0002874,Erythroid aplasia,Cui
+C0002874,Hematopoietic aplasia,Cui
+C0002874,Haematopoietic aplasia,Cui
+C0002874,Non regenerative anemia,Cui
+C0002874,Non regenerative anaemia,Cui
+C0002874,Aplastic anemia (disorder),Cui
+C0002874,Hematopoietic aplasia (disorder),Cui
+C0002891,Neonatal anemia,Cui
+C0002891,Neonatal anaemia,Cui
+C0002891,Neonatal anemia (disorder),Cui
+C0002962,Angina pectoris,Cui
+C0002962,Angina,Cui
+C0002962,Stenocardia,Cui
+C0002962,Anginal syndrome,Cui
+C0002962,Cardiac angina,Cui
+C0002962,Ischemic heart disease - angina,Cui
+C0002962,Ischaemic heart disease - angina,Cui
+C0002962,AP - Angina pectoris,Cui
+C0002962,Ischemic chest pain,Cui
+C0002962,Ischaemic chest pain,Cui
+C0002962,Angina (disorder),Cui
+C0002962,Ischemic chest pain (finding),Cui
+C0002965,Unstable angina,Cui
+C0002965,Intermediate coronary syndrome,Cui
+C0002965,Crescendo angina,Cui
+C0002965,Impending infarction,Cui
+C0002965,Worsening angina,Cui
+C0002965,Impending infarction (disorder),Cui
+C0003195,Antiarrhythmic agent,Cui
+C0003195,Antiarrhythmic agent (substance),Cui
+C0003204,Anti-infective agent,Cui
+C0003204,Anti-infectives,Cui
+C0003204,Anti-infective agent (substance),Cui
+C0003211,Non-steroidal anti-inflammatory agent,Cui
+C0003211,Non-steroidal anti-inflammatory agent (substance),Cui
+C0003211,Nonsteroidal antiinflammatory drugs,Cui
+C0003280,Anticoagulant,Cui
+C0003280,Anticoagulant (substance),Cui
+C0003319,Antigen variation,Cui
+C0003319,"Antigen variation, function (observable entity)",Cui
+C0003319,"Antigen variation, function",Cui
+C0003364,Antihypertensive agent,Cui
+C0003364,Antihypertensives,Cui
+C0003364,Hypotensive agent,Cui
+C0003364,Hypotensive agent (substance),Cui
+C0003462,Disorder of anus,Cui
+C0003462,Anal disorder,Cui
+C0003462,Disorder of anus (disorder),Cui
+C0003467,Anxiety,Cui
+C0003467,Anxiety reaction,Cui
+C0003467,Anxiousness,Cui
+C0003467,Feeling anxious,Cui
+C0003467,Feel anxious,Cui
+C0003467,Anxiety (finding),Cui
+C0003469,Anxiety disorder,Cui
+C0003469,Anxiety disorder (disorder),Cui
+C0003534,Aphakia,Cui
+C0003534,Absence of lens,Cui
+C0003534,Aphakia (disorder),Cui
+C0003578,Apnea,Cui
+C0003578,Apnoea,Cui
+C0003578,Has stopped breathing,Cui
+C0003578,Not breathing,Cui
+C0003578,Apneic,Cui
+C0003578,Apnoeic,Cui
+C0003578,Stops breathing,Cui
+C0003578,Apnea (finding),Cui
+C0003578,Stops breathing (finding),Cui
+C0003811,Cardiac arrhythmia,Cui
+C0003811,Arrhythmia,Cui
+C0003811,Cardiac dysrhythmia,Cui
+C0003811,Cardiac dysrhythmias,Cui
+C0003811,Disorder of heart rhythm,Cui
+C0003811,Cardiac arrhythmia (disorder),Cui
+C0003811,cardiac rhythm disturbance,Cui
+C0003813,Sinus arrhythmia,Cui
+C0003827,Art therapy,Cui
+C0003827,Art therapy (regime/therapy),Cui
+C0003835,Arterial line,Cui
+C0003835,Intra arterial line,Cui
+C0003842,Artery,Cui
+C0003842,{artery},Cui
+C0003842,{Artery},Cui
+C0003842,Arterial structure,Cui
+C0003842,Arterial structure (body structure),Cui
+C0003842,Artery XXX,Cui
+C0003842,XXX artery,Cui
+C0003842,XXX>Artery,Cui
+C0003862,Arthralgia,Cui
+C0003862,Joint pain,Cui
+C0003862,Pain of joint,Cui
+C0003862,Painful joint,Cui
+C0003862,Painful joints,Cui
+C0003862,Articular pain,Cui
+C0003862,Pain of joint (finding),Cui
+C0003864,Arthritis,Cui
+C0003864,Inflammatory arthritis,Cui
+C0003864,Arthritis (disorder),Cui
+C0003869,Septic arthritis,Cui
+C0003869,Pyogenic arthritis,Cui
+C0003869,Infective arthritis,Cui
+C0003869,Pyoarthrosis,Cui
+C0003869,Infective arthritis (disorder),Cui
+C0003962,Ascites,Cui
+C0003962,Hydroperitoneum,Cui
+C0003962,Hydroperitonia,Cui
+C0003962,Hydrops abdominis,Cui
+C0003962,Ascites (disorder),Cui
+C0004057,aspirin,Cui
+C0004057,Aspirin,Cui
+C0004057,Acetylsalicylic acid,Cui
+C0004057,Product containing aspirin (medicinal product),Cui
+C0004057,Aspirin-containing product,Cui
+C0004057,Aspirin (substance),Cui
+C0004083,Association,Cui
+C0004083,Association (attribute),Cui
+C0004096,Asthma,Cui
+C0004096,Bronchial asthma,Cui
+C0004096,Airway hyperreactivity,Cui
+C0004096,Asthmatic,Cui
+C0004096,Asthma (disorder),Cui
+C0004271,Attitude,Cui
+C0004271,Attitude (observable entity),Cui
+C0004309,Auditory perception,Cui
+C0004309,Auditory perception function (observable entity),Cui
+C0004309,Auditory perception function,Cui
+C0004339,Auscultation,Cui
+C0004339,Listening,Cui
+C0004339,Auscultation - action,Cui
+C0004339,Auscultation - action (qualifier value),Cui
+C0004339,Listening - action,Cui
+C0004339,Auscultation - examination,Cui
+C0004339,Auscultation (procedure),Cui
+C0004388,Autonomic nervous system,Cui
+C0004388,Autonomic nervous system structure (body structure),Cui
+C0004388,Autonomic nervous system structure,Cui
+C0004604,Back pain,Cui
+C0004604,Pain in back,Cui
+C0004604,Backache,Cui
+C0004604,Backaches,Cui
+C0004604,Back ache,Cui
+C0004604,Backache (finding),Cui
+C0004927,Behavior,Cui
+C0004927,Conation,Cui
+C0004927,Conduct,Cui
+C0004927,Behavior finding,Cui
+C0004927,Behaviour finding,Cui
+C0004927,Behavior finding (finding),Cui
+C0004927,Finding relating to behavior,Cui
+C0004927,Finding relating to behaviour,Cui
+C0004927,Behavioral finding,Cui
+C0004927,Behavioural finding,Cui
+C0004933,Behavior therapy,Cui
+C0004933,Behaviour therapy,Cui
+C0004933,Behavior modification,Cui
+C0004933,Behaviour modification,Cui
+C0004933,Behavior modification psychotherapy,Cui
+C0004933,Behaviour modification psychotherapy,Cui
+C0004933,Behavioral therapy,Cui
+C0004933,Behavioural therapy,Cui
+C0004933,Behavior modification technique,Cui
+C0004933,Behaviour modification technique,Cui
+C0004933,Behavioral psychotherapy,Cui
+C0004933,Behavioural psychotherapy,Cui
+C0004933,Behavior conditioning therapy,Cui
+C0004933,Behaviour conditioning therapy,Cui
+C0004933,Behavior modification treatments and procedures,Cui
+C0004933,Behaviour modification treatments and procedures,Cui
+C0004933,Behavioral therapy (regime/therapy),Cui
+C0004936,Mental disorder,Cui
+C0004936,Psychiatric disorder,Cui
+C0004936,Psychological Disorders,Cui
+C0004936,Mental illness,Cui
+C0004936,Mental health disorder,Cui
+C0004936,Psychiatric illness,Cui
+C0004936,Mental disease,Cui
+C0004936,Mental disorder (disorder),Cui
+C0005558,Biopsy,Cui
+C0005558,"Biopsy, nos",Cui
+C0005558,Biopsy - action,Cui
+C0005558,BX - Biopsy,Cui
+C0005558,Biopsy - action (qualifier value),Cui
+C0005558,Biopsy (procedure),Cui
+C0005774,Blood chemistry,Cui
+C0005774,Blood chemistry (procedure),Cui
+C0005778,Blood coagulation,Cui
+C0005778,Blood clotting,Cui
+C0005779,Blood coagulation disorder,Cui
+C0005779,Coagulation disorder,Cui
+C0005779,Coagulopathy,Cui
+C0005779,Blood clotting disorder,Cui
+C0005779,Clotting disorder,Cui
+C0005779,Disorder of hemostasis,Cui
+C0005779,Disorder of haemostasis,Cui
+C0005779,Blood coagulation disorder (disorder),Cui
+C0005779,Disorder of hemostatic system (disorder),Cui
+C0005779,Disorder of hemostatic system,Cui
+C0005779,Disorder of haemostatic system,Cui
+C0005790,Blood coagulation panel,Cui
+C0005790,Blood coagulation screen,Cui
+C0005790,Coagulation study,Cui
+C0005790,Coagulation studies,Cui
+C0005790,Clotting,Cui
+C0005790,Clotting screening,Cui
+C0005790,Clotting screen,Cui
+C0005790,Coagulation,Cui
+C0005790,Coagulation system screening,Cui
+C0005790,Blood coagulation panel (procedure),Cui
+C0005790,COAG,Cui
+C0005790,Coag,Cui
+C0005790,Coagulation assay,Cui
+C0005800,Blood gas analysis,Cui
+C0005800,Blood gas measurement,Cui
+C0005800,Blood gases measurement,Cui
+C0005800,Blood gas levels,Cui
+C0005800,BGA - Blood gas analysis,Cui
+C0005800,BG - Blood gases,Cui
+C0005800,Blood gas studies,Cui
+C0005800,Blood gas analysis (procedure),Cui
+C0005800,Blood gas measurement (procedure),Cui
+C0005823,Blood pressure,Cui
+C0005823,BP - Blood pressure,Cui
+C0005823,Blood pressure (observable entity),Cui
+C0005824,Blood pressure taking,Cui
+C0005824,Blood pressure taking (procedure),Cui
+C0005834,Collection of blood specimen for laboratory (procedure),Cui
+C0005834,Blood sampling,Cui
+C0005834,Collection of blood specimen for laboratory,Cui
+C0005834,Taking blood sample,Cui
+C0005834,Blood withdrawal for testing,Cui
+C0005834,Blood draw,Cui
+C0005889,Body fluid,Cui
+C0005889,Body fluid (substance),Cui
+C0005889,Body fld,Cui
+C0005889,Body Fld,Cui
+C0005891,Body image,Cui
+C0005891,Body image (observable entity),Cui
+C0005892,Body language,Cui
+C0005910,Body weight,Cui
+C0005910,Weight,Cui
+C0005910,Body weight (observable entity),Cui
+C0005938,Bone density,Cui
+C0005940,Bone disease,Cui
+C0005940,Osteopathia,Cui
+C0005940,Disorder of bone,Cui
+C0005940,Disorder of bone (disorder),Cui
+C0006141,Breast,Cui
+C0006141,Breasts,Cui
+C0006141,Breast structure,Cui
+C0006141,Breast anatomy,Cui
+C0006141,Breast structure (body structure),Cui
+C0006280,Bronchodilators,Cui
+C0006280,Bronchodilator,Cui
+C0006280,Bronchodilator (substance),Cui
+C0006441,Bursa,Cui
+C0006441,Structure of bursa (body structure),Cui
+C0006441,Structure of bursa,Cui
+C0006444,Bursitis,Cui
+C0006444,Inflammation of bursa,Cui
+C0006444,Bursitis (disorder),Cui
+C0006675,calcium,Cui
+C0006675,Calcium,Cui
+C0006675,Ca - Calcium,Cui
+C0006675,Calcium-containing product,Cui
+C0006675,Product containing calcium (medicinal product),Cui
+C0006675,Calcium (substance),Cui
+C0006826,Malignant neoplasm,Cui
+C0006826,Cancer,Cui
+C0006826,^Cancer,Cui
+C0006826,Malignancy,Cui
+C0006826,Malignant tumor,Cui
+C0006826,Malignant tumour,Cui
+C0006826,Unclassified malignant tumor,Cui
+C0006826,Unclassified malignant tumour,Cui
+C0006826,Malignant neoplastic disease,Cui
+C0006826,Blastoma,Cui
+C0006826,CA - Cancer,Cui
+C0006826,Malignant neoplasm (morphologic abnormality),Cui
+C0006826,Malignant neoplastic disease (disorder),Cui
+C0006826,Malignant neoplasm morphology,Cui
+C0007115,Malignant neoplasm of thyroid gland,Cui
+C0007115,Thyroid cancer,Cui
+C0007115,Malignant tumor of thyroid gland,Cui
+C0007115,Malignant tumour of thyroid gland,Cui
+C0007115,Malignant neoplasm of thyroid gland (disorder),Cui
+C0007220,Cardiovascular agent,Cui
+C0007220,Cardiac drugs,Cui
+C0007220,Cardiovascular agent (substance),Cui
+C0007226,Cardiovascular system,Cui
+C0007226,Cardiovascular System,Cui
+C0007226,Cardiology,Cui
+C0007226,Circulatory system,Cui
+C0007226,{Circulatory system},Cui
+C0007226,Cardiovascular structure,Cui
+C0007226,Circulatory,Cui
+C0007226,Structure of cardiovascular system (body structure),Cui
+C0007226,Structure of cardiovascular system,Cui
+C0007294,Carrier,Cui
+C0007294,Genetic disorder carrier,Cui
+C0007294,Carrier of genetic disease,Cui
+C0007294,Genetic disorder carrier (finding),Cui
+C0007438,Swan-Ganz catheterization,Cui
+C0007438,Swan-Ganz catheterisation,Cui
+C0007438,Pulmonary catheterization with Swan-Ganz catheter,Cui
+C0007438,Pulmonary catheterisation with Swan-Ganz catheter,Cui
+C0007438,Insertion of Swan-Ganz catheter into pulmonary artery,Cui
+C0007438,PA - Pulmonary artery catheter insertion,Cui
+C0007438,Swan-Ganz catheter insertion,Cui
+C0007438,Pulmonary catheterization with Swan-Ganz catheter (procedure),Cui
+C0007787,Transient ischemic attack,Cui
+C0007787,Transient ischaemic attack,Cui
+C0007787,Transient cerebral ischemia,Cui
+C0007787,Transient cerebral ischaemia,Cui
+C0007787,Temporary cerebral vascular dysfunction,Cui
+C0007787,Transient ischemic attack - TIA,Cui
+C0007787,TIA - transient ischemic attack,Cui
+C0007787,TIA - transient ischaemic attack,Cui
+C0007787,Transient ischemic attack (disorder),Cui
+C0007806,Cerebrospinal fluid,Cui
+C0007806,CSF,Cui
+C0007806,Spinal fluid,Cui
+C0007806,Cerebral spinal fluid,Cui
+C0007806,CSF - Cerebrospinal fluid,Cui
+C0007806,Cerebrospinal fluid (CSF),Cui
+C0007806,Cerebrospinal fluid (substance),Cui
+C0008031,Chest pain,Cui
+C0008031,Chest pain (finding),Cui
+C0008038,Chewing tobacco,Cui
+C0008038,Chewing tobacco (substance),Cui
+C0008679,Chronic disease,Cui
+C0008679,Chronic disease (disorder),Cui
+C0008733,Chylothorax,Cui
+C0008733,Chylothorax (disorder),Cui
+C0008976,Clinical trials,Cui
+C0008976,Clinical trial,Cui
+C0008976,CLINTRIAL,Cui
+C0008976,Clinical trial (procedure),Cui
+C0009068,Closure by suture,Cui
+C0009068,Suturing,Cui
+C0009068,Suture of,Cui
+C0009068,Closure by suture (procedure),Cui
+C0009117,Coagulant,Cui
+C0009117,Coagulant (substance),Cui
+C0009326,Collagen disease,Cui
+C0009326,Collagen disorder,Cui
+C0009326,Collagen disease (disorder),Cui
+C0009392,Colony stimulating factor,Cui
+C0009392,Colony-stimulating factor,Cui
+C0009392,Product containing colony stimulating factor (product),Cui
+C0009392,Colony stimulating factor-containing product,Cui
+C0009392,Colony stimulating factor (substance),Cui
+C0009421,Comatose,Cui
+C0009421,Coma,Cui
+C0009421,Exanimation,Cui
+C0009421,Unspecified coma,Cui
+C0009421,Coma (disorder),Cui
+C0009443,Common cold,Cui
+C0009443,Acute nasopharyngitis,Cui
+C0009443,Cold,Cui
+C0009443,Acute coryza,Cui
+C0009443,Head cold,Cui
+C0009443,Acute rhinitis,Cui
+C0009443,Acute nasal catarrh,Cui
+C0009443,Infective nasopharyngitis,Cui
+C0009443,Infective rhinitis,Cui
+C0009443,Acute infective rhinitis,Cui
+C0009443,Common cold (disorder),Cui
+C0009450,Communicable disease,Cui
+C0009450,Infection,Cui
+C0009450,Infectious diseases,Cui
+C0009450,Infectious disease,Cui
+C0009450,Contagious disease,Cui
+C0009450,Infective disorder,Cui
+C0009450,Infectious disease (disorder),Cui
+C0009450,Contagious disease (navigational concept),Cui
+C0009450,Communicable disease (navigational concept),Cui
+C0009452,Communication,Cui
+C0009452,Communication (attribute),Cui
+C0009498,Complement,Cui
+C0009498,Complement protein,Cui
+C0009498,"Complement, thermolabile serum protein complex with cytotoxic effect (substance)",Cui
+C0009498,"Complement, thermolabile serum protein complex with cytotoxic effect",Cui
+C0009555,Complete blood count,Cui
+C0009555,FBC - Full blood count,Cui
+C0009555,CBC - complete blood count,Cui
+C0009555,Complete blood count (procedure),Cui
+C0009566,Complication,Cui
+C0009566,Complications,Cui
+C0009566,Medical complication,Cui
+C0009586,Comprehensive care,Cui
+C0009637,Conception,Cui
+C0009637,"Conception, function (observable entity)",Cui
+C0009637,"Conception, function",Cui
+C0009671,Conflict,Cui
+C0009671,Conflict (finding),Cui
+C0009778,Connecticut,Cui
+C0009778,CT,Cui
+C0009778,Connecticut (geographic location),Cui
+C0009806,Constipation,Cui
+C0009806,Difficulty opening bowels,Cui
+C0009806,Difficulty defecating,Cui
+C0009806,Difficulty defaecating,Cui
+C0009806,Difficult passing motion,Cui
+C0009806,Difficulty passing stool,Cui
+C0009806,CN - Constipation,Cui
+C0009806,Constipated,Cui
+C0009806,Constipation (finding),Cui
+C0009806,Costiveness,Cui
+C0009817,Consultant,Cui
+C0009817,Consultant (occupation),Cui
+C0009818,Consultation,Cui
+C0009818,Consultations,Cui
+C0009818,Consultation with healthcare provider,Cui
+C0009818,Consults,Cui
+C0009818,Consultation (procedure),Cui
+C0009905,Birth control pills,Cui
+C0009905,Pill,Cui
+C0009990,Copulation,Cui
+C0010054,Coronary arteriosclerosis,Cui
+C0010054,Coronary atherosclerosis,Cui
+C0010054,Coronary sclerosis,Cui
+C0010054,Arteriosclerotic heart disease,Cui
+C0010054,Atherosclerosis of native coronary artery,Cui
+C0010054,Atherosclerosis of coronary artery,Cui
+C0010054,Coronary arteriosclerosis (disorder),Cui
+C0010054,Atherosclerosis of coronary artery (disorder),Cui
+C0010068,Coronary heart disease,Cui
+C0010068,CHD - Coronary heart disease,Cui
+C0010176,Cost containment,Cui
+C0010176,Cost containment (procedure),Cui
+C0010200,Coughing,Cui
+C0010200,Cough,Cui
+C0010200,Observation of cough,Cui
+C0010200,Cough (finding),Cui
+C0010200,Coughing (observable entity),Cui
+C0010210,Counseling,Cui
+C0010210,Counselling,Cui
+C0010210,Counselling service,Cui
+C0010210,Counseling - action,Cui
+C0010210,Counselling - action,Cui
+C0010210,Counseling - action (qualifier value),Cui
+C0010210,Counseling (procedure),Cui
+C0010356,Cross infection,Cui
+C0010356,Nosocomial infection,Cui
+C0010356,Nosocomial infectious disease,Cui
+C0010356,Cross infection (disorder),Cui
+C0010356,Healthcare associated infectious disease (disorder),Cui
+C0010356,Healthcare associated infectious disease,Cui
+C0010356,Healthcare-associated Infection,Cui
+C0010356,Healthcare associated infection,Cui
+C0010453,Culture,Cui
+C0011065,Death,Cui
+C0011065,Expired,Cui
+C0011065,Deceased,Cui
+C0011065,Death (event),Cui
+C0011109,Decision making,Cui
+C0011109,Decision-making,Cui
+C0011109,Making up mind,Cui
+C0011109,Decision taking,Cui
+C0011109,Decision making (observable entity),Cui
+C0011109,Decision making behavior,Cui
+C0011109,Decision making behaviour,Cui
+C0011135,Defecation,Cui
+C0011135,Defaecation,Cui
+C0011135,Bowel function,Cui
+C0011135,Bowel habit,Cui
+C0011135,Bowel action,Cui
+C0011135,Bowel motion - function,Cui
+C0011135,Bowel movements,Cui
+C0011135,Passes stool completely,Cui
+C0011135,Bowel action (observable entity),Cui
+C0011135,Passes stool completely (finding),Cui
+C0011135,Defecation (observable entity),Cui
+C0011265,Presenile dementia,Cui
+C0011265,Presenile dementia (disorder),Cui
+C0011317,Denial,Cui
+C0011317,Denial - mental defense mechanism,Cui
+C0011317,Denial - mental defence mechanism,Cui
+C0011317,Denial - mental defense mechanism (finding),Cui
+C0011327,Dental assistant,Cui
+C0011327,Dental assistant (occupation),Cui
+C0011395,Design of denture,Cui
+C0011395,Design of denture (procedure),Cui
+C0011420,Dental Personnel,Cui
+C0011432,Dentine sensitivity,Cui
+C0011432,Sensitive dentin,Cui
+C0011432,Dentine hypersensitivity,Cui
+C0011432,Tooth hypersensitivity,Cui
+C0011432,Tooth sensitivity,Cui
+C0011432,Sensitive dentin (disorder),Cui
+C0011441,Dentist,Cui
+C0011441,Dental practitioner,Cui
+C0011441,Dental surgeon,Cui
+C0011441,Dentist (occupation),Cui
+C0011570,Depression,Cui
+C0011581,Depressive disorder,Cui
+C0011581,Depression,Cui
+C0011581,Depressive neurosis,Cui
+C0011581,Depressive illness,Cui
+C0011581,Mood disorder of depressed type,Cui
+C0011581,Depressive disorder (disorder),Cui
+C0011586,Depth perception,Cui
+C0011586,Stereopsis,Cui
+C0011586,Stereoscopic vision,Cui
+C0011586,SV - Stereoscopic vision,Cui
+C0011586,Stereoscopic vision (observable entity),Cui
+C0011854,Insulin dependent diabetes mellitus,Cui
+C0011854,Type 1 diabetes mellitus,Cui
+C0011854,Diabetes mellitus type 1,Cui
+C0011854,Type I diabetes mellitus,Cui
+C0011854,Diabetes mellitus type I,Cui
+C0011854,T1d,Cui
+C0011854,Diabetes Type I,Cui
+C0011854,Diabetes Type 1,Cui
+C0011854,T1DM - type 1 diabetes mellitus,Cui
+C0011854,Diabetes mellitus type 1 (disorder),Cui
+C0011860,Type 2 diabetes mellitus,Cui
+C0011860,Diabetes mellitus type 2,Cui
+C0011860,Type II diabetes mellitus,Cui
+C0011860,Diabetes mellitus type II,Cui
+C0011860,Diabetes Type II,Cui
+C0011860,Diabetes Type 2,Cui
+C0011860,Diabetes mellitus type 2 (disorder),Cui
+C0011860,T2DM - diabetes mellitus type 2,Cui
+C0011880,Diabetic ketoacidosis,Cui
+C0011880,Diabetic acidosis,Cui
+C0011880,Diabetes mellitus with ketoacidosis,Cui
+C0011880,Ketoacidosis in diabetes mellitus,Cui
+C0011880,DKA - diabetic ketoacidosis,Cui
+C0011880,Ketoacidosis due to diabetes mellitus (disorder),Cui
+C0011880,Ketoacidosis due to diabetes mellitus,Cui
+C0011900,Diagnosis,Cui
+C0011900,{Diagnosis},Cui
+C0011900,Diagnosis (observable entity),Cui
+C0011906,Differential diagnosis,Cui
+C0011906,Differential dx,Cui
+C0011906,Differential diagnosis (contextual qualifier) (qualifier value),Cui
+C0011906,Differential diagnosis (contextual qualifier),Cui
+C0011923,Diagnostic imaging,Cui
+C0011923,Imaging,Cui
+C0011923,Clinical imaging,Cui
+C0011923,Imaging (procedure),Cui
+C0011991,Diarrhea,Cui
+C0011991,Diarrhoea,Cui
+C0011991,D - Diarrhea,Cui
+C0011991,D - Diarrhoea,Cui
+C0011991,Diarrhea symptom,Cui
+C0011991,Diarrhoea symptom,Cui
+C0011991,Observation of diarrhea,Cui
+C0011991,Observation of diarrhoea,Cui
+C0011991,Diarrhea (finding),Cui
+C0011991,Diarrhea symptom (finding),Cui
+C0012082,dichlorophen,Cui
+C0012082,Dichlorophen,Cui
+C0012082,Dichlorophene,Cui
+C0012082,Product containing dichlorophen (medicinal product),Cui
+C0012082,Dichlorophen-containing product,Cui
+C0012082,Dichlorophen (substance),Cui
+C0012167,Reducing diet,Cui
+C0012167,WR - Weight reducing diet,Cui
+C0012167,Weight reduction diet,Cui
+C0012167,Slimming diet,Cui
+C0012167,RD - Reducing diet,Cui
+C0012167,Weight loss diet,Cui
+C0012167,Weight reduction diet (finding),Cui
+C0012621,Discharge,Cui
+C0012621,Drainage,Cui
+C0012621,Dx - Discharge,Cui
+C0012621,Discharge - substance,Cui
+C0012621,Discharge (morphologic abnormality),Cui
+C0012621,Discharge - substance (substance),Cui
+C0012634,Disease,Cui
+C0012634,Diseases,Cui
+C0012634,Disease (disorder),Cui
+C0012634,Clinical disease AND/OR syndrome,Cui
+C0012634,Disorder,Cui
+C0012634,Disorders,Cui
+C0012739,Disseminated intravascular coagulation,Cui
+C0012739,Defibrination syndrome,Cui
+C0012739,DIC syndrome,Cui
+C0012739,Consumptive coagulopathy,Cui
+C0012739,Consumptive thrombohemorrhagic disorder,Cui
+C0012739,Consumptive thrombohaemorrhagic disorder,Cui
+C0012739,DIC - Disseminated intravascular coagulation,Cui
+C0012739,Hemorrhagic fibrinogenolysis,Cui
+C0012739,Haemorrhagic fibrinogenolysis,Cui
+C0012739,Disseminated intravascular coagulation (disorder),Cui
+C0012798,Diuretics,Cui
+C0012798,Diuretic,Cui
+C0012798,Diuretic (substance),Cui
+C0012800,Osmotic diuretic,Cui
+C0012800,Osmotic diuretic (substance),Cui
+C0012802,Thiazide diuretic,Cui
+C0012802,Thiazide diuretic (substance),Cui
+C0013058,Pharmaceutical dose form (dose form),Cui
+C0013058,Pharmaceutical dose form,Cui
+C0013103,Drainage procedure,Cui
+C0013103,Drainage,Cui
+C0013103,Drainage - action,Cui
+C0013103,Drainage - action (qualifier value),Cui
+C0013103,Drainage procedure (procedure),Cui
+C0013146,Drug abuse,Cui
+C0013175,Clinical drug trial,Cui
+C0013175,Clinical drug trial (procedure),Cui
+C0013182,Drug allergy,Cui
+C0013182,Allergy to drug,Cui
+C0013182,Allergic reaction to drug,Cui
+C0013182,Allergic drug reaction,Cui
+C0013182,Medication allergy,Cui
+C0013182,Allergic reaction caused by drug (disorder),Cui
+C0013182,Allergic reaction caused by drug,Cui
+C0013182,Allergic reaction to medication,Cui
+C0013182,Allergy to drug (finding),Cui
+C0013182,Medicine allergy,Cui
+C0013216,Drug therapy,Cui
+C0013216,Medication therapy,Cui
+C0013216,Drug therapy (procedure),Cui
+C0013227,Drugs,Cui
+C0013227,Medicine,Cui
+C0013227,Medication,Cui
+C0013227,Medications,Cui
+C0013227,Medicinal product (product),Cui
+C0013227,Pharmaceutical / biologic product,Cui
+C0013227,Pharmaceutical / biologic product (product),Cui
+C0013227,Medicinal product,Cui
+C0013227,Drug or medicament,Cui
+C0013227,Drug or medicament (substance),Cui
+C0013273,Structure of ductus arteriosus,Cui
+C0013273,Arterial canal,Cui
+C0013273,Ductus arteriosus,Cui
+C0013273,Pulmoaortic canal,Cui
+C0013273,Botallo's duct,Cui
+C0013273,Structure of ductus arteriosus (body structure),Cui
+C0013378,Dysgeusia,Cui
+C0013378,Disordered taste,Cui
+C0013378,Gustatory alteration,Cui
+C0013378,Parageusia,Cui
+C0013378,Things taste abnormal,Cui
+C0013378,Taste sense altered,Cui
+C0013378,Things taste different,Cui
+C0013378,Distorted taste,Cui
+C0013378,Things taste peculiar,Cui
+C0013378,Perversion of sense of taste,Cui
+C0013378,Adverse taste perception,Cui
+C0013378,Taste sense altered (finding),Cui
+C0013404,Dyspnea,Cui
+C0013404,Dyspnoea,Cui
+C0013404,Breathlessness,Cui
+C0013404,Shortness of breath,Cui
+C0013404,SOB - Shortness of breath,Cui
+C0013404,Difficulty breathing,Cui
+C0013404,Respiration difficult,Cui
+C0013404,DIB - Difficulty in breathing,Cui
+C0013404,Breathless,Cui
+C0013404,Difficulty breathing (finding),Cui
+C0013404,Dyspnea (finding),Cui
+C0013428,Dysuria,Cui
+C0013428,Painful micturition,Cui
+C0013428,Pain on voiding,Cui
+C0013428,Pain emptying bladder,Cui
+C0013428,Passing water hurts,Cui
+C0013428,Pain on micturition,Cui
+C0013428,Pain passing urine,Cui
+C0013428,Pain passing water,Cui
+C0013428,Urination painful,Cui
+C0013428,Dysuria (finding),Cui
+C0013516,Echocardiography,Cui
+C0013516,Echocardiographic procedure,Cui
+C0013516,Ultrasonography of heart,Cui
+C0013516,Cardiac echo,Cui
+C0013516,Cardiac US scan,Cui
+C0013516,Echocardiogram,Cui
+C0013516,US scan of heart,Cui
+C0013516,US heart scan,Cui
+C0013516,Echocardiography (procedure),Cui
+C0013516,Echocardiography Procedures,Cui
+C0013516,Ultrasound of heart,Cui
+C0013604,Edema,Cui
+C0013604,Oedema,Cui
+C0013604,Dropsy,Cui
+C0013604,Hydrops,Cui
+C0013604,Interstitial edema,Cui
+C0013604,Interstitial oedema,Cui
+C0013604,Edematous,Cui
+C0013604,Oedematous,Cui
+C0013604,Edema - lesion,Cui
+C0013604,Oedema - lesion,Cui
+C0013604,Edema (morphologic abnormality),Cui
+C0013604,Hydrops (morphologic abnormality),Cui
+C0013604,Edema (finding),Cui
+C0013621,Education,Cui
+C0013658,Educational achievement,Cui
+C0013658,Schooling,Cui
+C0013658,Academic achievement,Cui
+C0013658,Level of educational attainment,Cui
+C0013658,Educational qualification,Cui
+C0013658,Educational achievement (observable entity),Cui
+C0013658,Schooling (observable entity),Cui
+C0013772,Elderly person maltreatment,Cui
+C0013772,Elderly person maltreatment (event),Cui
+C0013832,Electrolytes,Cui
+C0013832,Electrolyte,Cui
+C0013832,Electrolytes - single valence,Cui
+C0013832,Electrolyte (substance),Cui
+C0013862,Polyacrylamide gel electrophoresis,Cui
+C0013862,PAGE - Polyacrylamide gel electrophoresis,Cui
+C0013862,Polyacrylamide gel electrophoresis (PAGE),Cui
+C0013862,Polyacrylamide gel electrophoresis (procedure),Cui
+C0013862,PAGE,Cui
+C0013879,Element,Cui
+C0013879,Chemical element,Cui
+C0013879,Chemical element (substance),Cui
+C0013956,Emergency situation,Cui
+C0013961,Emergency medical services,Cui
+C0013961,Emergency services,Cui
+C0013961,EMS,Cui
+C0013961,Emergency medical services (qualifier value),Cui
+C0013964,Emergency medicine,Cui
+C0013964,Emergency medicine (qualifier value),Cui
+C0014136,Endocrine system,Cui
+C0014136,Endocrine System,Cui
+C0014136,Endocrinology,Cui
+C0014136,Endocrine,Cui
+C0014136,Endocrine structure,Cui
+C0014136,Structure of endocrine system,Cui
+C0014136,Endocrine system structure,Cui
+C0014136,Structure of endocrine system (body structure),Cui
+C0014279,Engineer,Cui
+C0014440,Enzyme measurement,Cui
+C0014440,Enzyme measurement (procedure),Cui
+C0014563,epinephrine,Cui
+C0014563,Epinephrine,Cui
+C0014563,EPINEPHrine,Cui
+C0014563,Adrenaline,Cui
+C0014563,Product containing epinephrine (medicinal product),Cui
+C0014563,Adrenaline-containing product,Cui
+C0014563,Epinephrine-containing product,Cui
+C0014563,Epinephrine (substance),Cui
+C0014653,Equilibrium,Cui
+C0014653,Balance,Cui
+C0014653,Balancing,Cui
+C0014653,"Equilibrium, function (observable entity)",Cui
+C0014653,"Equilibrium, function",Cui
+C0014653,Balance (observable entity),Cui
+C0015031,Ethnicity,Cui
+C0015031,Ethnic background,Cui
+C0015031,Ethnic background (finding),Cui
+C0015230,Exanthema,Cui
+C0015252,Removal technique,Cui
+C0015252,Removal,Cui
+C0015252,Removal - action,Cui
+C0015252,Removal - action (qualifier value),Cui
+C0015252,Removal (procedure),Cui
+C0015252,Removal - procedure,Cui
+C0015252,Removal procedure,Cui
+C0015259,Exercise,Cui
+C0015259,exercise,Cui
+C0015259,Exercises,Cui
+C0015259,Exercising,Cui
+C0015259,Physical exercise,Cui
+C0015259,Physical exercises,Cui
+C0015259,Physical exercises (regime/therapy),Cui
+C0015259,Exercise (observable entity),Cui
+C0015259,Physical exercise (observable entity),Cui
+C0015260,Exercise test,Cui
+C0015260,Exercise tolerance test,Cui
+C0015260,Cardiac Stress Testing,Cui
+C0015260,Exercise tolerance test (procedure),Cui
+C0015264,Exertion,Cui
+C0015264,"Exertion, function (observable entity)",Cui
+C0015264,"Exertion, function",Cui
+C0015576,Family,Cui
+C0015576,^Family,Cui
+C0015576,Family (social concept),Cui
+C0015607,Family practice,Cui
+C0015607,Family medicine,Cui
+C0015607,Family practice (qualifier value),Cui
+C0015672,Fatigue,Cui
+C0015672,Weariness,Cui
+C0015672,Lack of energy,Cui
+C0015672,Lacking in energy,Cui
+C0015672,Lack of energy (finding),Cui
+C0015672,Fatigue (finding),Cui
+C0015726,Fear,Cui
+C0015726,Fright,Cui
+C0015726,Afraid,Cui
+C0015726,Frightened,Cui
+C0015726,Scared,Cui
+C0015726,Fear (finding),Cui
+C0015732,Incontinence of feces,Cui
+C0015732,Incontinence of faeces,Cui
+C0015732,Bowel incontinence,Cui
+C0015732,Involuntary stool,Cui
+C0015732,Bowels: incontinent,Cui
+C0015732,Incontinent of bowels,Cui
+C0015732,Incontinent of feces,Cui
+C0015732,Incontinent of faeces,Cui
+C0015732,Incontinence of feces (finding),Cui
+C0015944,Premature rupture of membranes,Cui
+C0015944,Rupture of amniotic sac under 24 hours before onset of labor,Cui
+C0015944,Rupture of amniotic sac under 24 hours before onset of labour,Cui
+C0015944,PROM - Premature rupture of membranes,Cui
+C0015944,Rupture of membranes prior to onset of labor,Cui
+C0015944,Premature rupture of membranes (disorder),Cui
+C0015967,Fever,Cui
+C0015967,Increased body temperature,Cui
+C0015967,Pyrexia,Cui
+C0015967,Febrile,Cui
+C0015967,Has a temperature,Cui
+C0015967,Temperature raised,Cui
+C0015967,High body temperature,Cui
+C0015967,Temperature elevated,Cui
+C0015967,Pyrexial,Cui
+C0015967,Fever (finding),Cui
+C0015967,Body temperature above reference range,Cui
+C0015967,Body temperature above reference range (finding),Cui
+C0016204,Flatulence,Cui
+C0016204,Flatus,Cui
+C0016204,Passage of gas by anus,Cui
+C0016204,Intestinal gas excretion,Cui
+C0016204,Wind - flatus,Cui
+C0016204,Passing flatus,Cui
+C0016204,Full of wind,Cui
+C0016204,Flatulence symptom,Cui
+C0016204,Wind symptom,Cui
+C0016204,"Flatus, function (observable entity)",Cui
+C0016204,Passing flatus (finding),Cui
+C0016204,"Flatus, function",Cui
+C0016204,Flatulence symptom (finding),Cui
+C0016234,Flexible fiberoptic sigmoidoscopy,Cui
+C0016234,Flexible fibreoptic sigmoidoscopy,Cui
+C0016234,Flexible sigmoidoscopy,Cui
+C0016234,"Sigmoidoscopy, flexible",Cui
+C0016234,Fiberoptic sigmoidoscopy,Cui
+C0016234,Fibreoptic sigmoidoscopy,Cui
+C0016234,FS - Flexible sigmoidoscopy,Cui
+C0016234,FOS - Fiberoptic sigmoidoscopy,Cui
+C0016234,FOS - Fibreoptic sigmoidoscopy,Cui
+C0016234,Flexible fiberoptic sigmoidoscopy (procedure),Cui
+C0016483,Food preference,Cui
+C0016483,Preferences for food,Cui
+C0016483,Food preference (observable entity),Cui
+C0016529,Fast vital capacity,Cui
+C0016529,Timed vital capacity,Cui
+C0016529,FEV Time,Cui
+C0016529,FEV - Forced expired volume,Cui
+C0016529,Forced expired volume,Cui
+C0016529,Forced expired volume (observable entity),Cui
+C0017095,Garbage,Cui
+C0017095,Trash,Cui
+C0017095,Trash (qualifier value),Cui
+C0017095,Refuse,Cui
+C0017095,Rubbish,Cui
+C0017181,Gastrointestinal hemorrhage,Cui
+C0017181,Gastrointestinal haemorrhage,Cui
+C0017181,GI bleeding,Cui
+C0017181,GI hemorrhage,Cui
+C0017181,GI haemorrhage,Cui
+C0017181,GI - Gastrointestinal bleed,Cui
+C0017181,GI - Gastrointestinal hemorrhage,Cui
+C0017181,GI - Gastrointestinal haemorrhage,Cui
+C0017181,GIT - Gastrointestinal tract hemorrhage,Cui
+C0017181,GIT - Gastrointestinal tract haemorrhage,Cui
+C0017181,Gastrointestinal bleeding,Cui
+C0017181,Gastrointestinal bleed,Cui
+C0017181,GIH - Gastrointestinal hemorrhage,Cui
+C0017181,GIH - Gastrointestinal haemorrhage,Cui
+C0017181,Gastrointestinal hemorrhage (disorder),Cui
+C0017231,Immunodiffusion measurement,Cui
+C0017231,Immunodiffusion,Cui
+C0017231,ID measurement,Cui
+C0017231,Immunodiffusion measurement (procedure),Cui
+C0017262,Gene expression,Cui
+C0017262,Gene expression (finding),Cui
+C0017296,Gene therapy,Cui
+C0017296,Gene therapy (procedure),Cui
+C0017319,General practitioner,Cui
+C0017319,General physician,Cui
+C0017319,GP - General practitioner,Cui
+C0017319,General physician (occupation),Cui
+C0017373,Switch gene,Cui
+C0017471,Germ cell,Cui
+C0017471,Germinal cell,Cui
+C0017471,Germ cell (cell structure),Cui
+C0017925,"Glycogen storage disease, type VI",Cui
+C0017925,Hers disease,Cui
+C0017925,Hepatic glycogen phosphorylase deficiency,Cui
+C0017925,Hepatic phosphorylase deficiency,Cui
+C0017925,GSD VI,Cui
+C0017925,"Glycogen storage disease, type VI (disorder)",Cui
+C0018017,Goals,Cui
+C0018017,Goal,Cui
+C0018017,Goal context,Cui
+C0018017,Goal context (qualifier value),Cui
+C0018099,Gout,Cui
+C0018099,Gout (disorder),Cui
+C0018621,Hay fever,Cui
+C0018621,Pollinosis,Cui
+C0018621,Seasonal allergic rhinitis,Cui
+C0018621,Seasonal allergy,Cui
+C0018621,Spasmodic rhinorrhea,Cui
+C0018621,Spasmodic rhinorrhoea,Cui
+C0018621,Allergy to pollen,Cui
+C0018621,Allergic rhinitis caused by pollen (disorder),Cui
+C0018621,Allergic rhinitis caused by pollen,Cui
+C0018621,Allergic rhinitis caused by pollens,Cui
+C0018621,Allergy to pollen (finding),Cui
+C0018621,Seasonal allergy (finding),Cui
+C0018621,Seasonal allergic rhinitis (disorder),Cui
+C0018621,Hayfever,Cui
+C0018681,Headache,Cui
+C0018681,Headaches,Cui
+C0018681,Cephalalgia,Cui
+C0018681,Cephalgia,Cui
+C0018681,Head pain,Cui
+C0018681,Pain in head,Cui
+C0018681,Cephalodynia,Cui
+C0018681,HA - Headache,Cui
+C0018681,Have headaches,Cui
+C0018681,Headache (finding),Cui
+C0018684,Health,Cui
+C0018684,Health (qualifier value),Cui
+C0018704,Medical workplace,Cui
+C0018704,Healthcare facility,Cui
+C0018704,Healthcare,Cui
+C0018704,Healthcare facility (environment),Cui
+C0018717,Medicare,Cui
+C0018724,Health care personnel,Cui
+C0018724,Care personnel,Cui
+C0018786,Hearing test,Cui
+C0018786,Hearing examination,Cui
+C0018786,Clinical test of hearing,Cui
+C0018786,Auditory acuity evaluation,Cui
+C0018786,Audiogram,Cui
+C0018786,Auditory testing,Cui
+C0018786,Individual hearing examination,Cui
+C0018786,HT - Hearing test,Cui
+C0018786,Auditory acuity evaluation (procedure),Cui
+C0018786,Audiogram (procedure),Cui
+C0018786,Hearing examination (procedure),Cui
+C0018802,Congestive heart failure,Cui
+C0018802,Congestive cardiac failure,Cui
+C0018802,Congestive heart disease,Cui
+C0018802,CCF - Congestive cardiac failure,Cui
+C0018802,CHF - Congestive heart failure,Cui
+C0018802,Congestive heart failure (CHF),Cui
+C0018802,Congestive heart failure (disorder),Cui
+C0018843,Heat stroke,Cui
+C0018843,Heat apoplexy,Cui
+C0018843,Thermoplegia,Cui
+C0018843,Heat hyperpyrexia,Cui
+C0018843,Heat stroke (disorder),Cui
+C0018938,Haematologic agent,Cui
+C0018938,Hematologic agent,Cui
+C0018938,Hematologic agent (substance),Cui
+C0018941,Blood test,Cui
+C0018941,Hematology - general,Cui
+C0018941,Haematology - general,Cui
+C0018941,Hematology test,Cui
+C0018941,Haematology test,Cui
+C0018941,Blood test (procedure),Cui
+C0018941,Hematology test (procedure),Cui
+C0018943,Hematology,Cui
+C0018965,Hematuria,Cui
+C0018965,Haematuria,Cui
+C0018965,Blood in urine,Cui
+C0018965,Hematuria syndrome,Cui
+C0018965,Haematuria syndrome,Cui
+C0018965,Blood in urine - hematuria,Cui
+C0018965,Blood in urine - haematuria,Cui
+C0018965,Blood in urine (finding),Cui
+C0018965,Hematuria syndrome (disorder),Cui
+C0019154,Hepatic vein thrombosis,Cui
+C0019154,Hepatic vein thrombosis (disorder),Cui
+C0019337,Heroin dependence,Cui
+C0019337,Heroin addiction,Cui
+C0019337,Dependence on diamorphine (disorder),Cui
+C0019337,Dependence on diamorphine,Cui
+C0019345,Herpes labialis,Cui
+C0019345,Cold sore,Cui
+C0019345,Cold sores,Cui
+C0019345,Fever blister,Cui
+C0019345,Herpes simplex labialis,Cui
+C0019345,Herpes labialis (disorder),Cui
+C0019559,Hip joint pain,Cui
+C0019559,Pain of hip joint,Cui
+C0019559,Arthralgia of hip,Cui
+C0019559,Pain of hip joint (finding),Cui
+C0019682,HIV,Cui
+C0019682,Human immunodeficiency virus,Cui
+C0019682,HIV - Human immunodeficiency virus,Cui
+C0019682,Human immunodeficiency virus (HIV),Cui
+C0019682,Human immunodeficiency virus (organism),Cui
+C0019693,HIV infection,Cui
+C0019693,HIV,Cui
+C0019693,HIV - Human immunodeficiency virus infection,Cui
+C0019693,Human immunodeficiency virus infection,Cui
+C0019693,Human immunodeficiency virus infection (disorder),Cui
+C0019704,HIV-1,Cui
+C0019704,HIV 1,Cui
+C0019704,Human immunodeficiency virus type 1,Cui
+C0019704,Human immunodeficiency virus 1,Cui
+C0019704,Human immunodeficiency virus type I,Cui
+C0019704,Human immunodeficiency virus type I (organism),Cui
+C0019707,Human immunodeficiency virus type 2,Cui
+C0019707,HIV-2,Cui
+C0019707,HIV 2,Cui
+C0019707,HIV2 - Human immunodeficiency virus type 2,Cui
+C0019707,Human immunodeficiency virus type 2 (organism),Cui
+C0020043,Home visit (procedure),Cui
+C0020043,Home visit,Cui
+C0020517,Allergy,Cui
+C0020517,ALLERGY,Cui
+C0020517,Allergies,Cui
+C0020517,Hypersensitivity reaction,Cui
+C0020517,Allergic reaction,Cui
+C0020517,Hypersensitivity reaction (disorder),Cui
+C0020649,Hypotension,Cui
+C0020649,Low blood pressure,Cui
+C0020649,Arterial hypotension,Cui
+C0020649,Hypopiesis,Cui
+C0020649,Low blood pressure (disorder),Cui
+C0020650,Induced hypotension,Cui
+C0020650,Induced hypotension (procedure),Cui
+C0020650,Hypotensive technique,Cui
+C0020651,Orthostatic hypotension,Cui
+C0020651,Postural hypotension,Cui
+C0020651,Orthostatic hypotension (disorder),Cui
+C0020676,Hypothyroidism,Cui
+C0020676,Hypothyroid,Cui
+C0020676,Hypothyroidism (disorder),Cui
+C0020792,Identification - mental defense mechanism,Cui
+C0020792,Identification - mental defence mechanism,Cui
+C0020792,Identification - mental defense mechanism (finding),Cui
+C0021107,Implantation procedure,Cui
+C0021107,Insertion,Cui
+C0021107,Procedure implants,Cui
+C0021107,Placement,Cui
+C0021107,Implantation procedure (procedure),Cui
+C0021167,Incontinence,Cui
+C0021167,Incontinence (finding),Cui
+C0021223,indium,Cui
+C0021223,Indium,Cui
+C0021223,Indium-containing product,Cui
+C0021223,Product containing indium (medicinal product),Cui
+C0021223,Indium (substance),Cui
+C0021485,Injection procedure,Cui
+C0021489,Intradermal injection,Cui
+C0021489,Intradermal injection (procedure),Cui
+C0021492,Intramuscular injection,Cui
+C0021492,"Injection, intramuscular",Cui
+C0021492,IM - Intramuscular injection,Cui
+C0021492,IMI - Intramuscular injection,Cui
+C0021492,Intramuscular injection (procedure),Cui
+C0021641,Insulin,Cui
+C0021641,insulin,Cui
+C0021641,Regular insulin,Cui
+C0021641,Insulin regular,Cui
+C0021641,Insulin soluble,Cui
+C0021641,Insulin-containing product,Cui
+C0021641,Product containing insulin (product),Cui
+C0021641,Insulin (substance),Cui
+C0021641,Regular insulin (substance),Cui
+C0021782,Internal medicine,Cui
+C0021782,Internal_medicine,Cui
+C0021782,Internal medicine (qualifier value),Cui
+C0021822,Interview,Cui
+C0021831,Intestinal disease,Cui
+C0021831,Disorder of intestine,Cui
+C0021831,Enteropathy,Cui
+C0021831,Disorder of intestine (disorder),Cui
+C0021881,Intradermal skin test,Cui
+C0021881,Intradermal allergen test,Cui
+C0021881,Intradermal skin test (procedure),Cui
+C0021932,Intubation of trachea,Cui
+C0021932,Endotracheal intubation,Cui
+C0021932,Tracheal intubation,Cui
+C0021932,Insertion of endotracheal tube,Cui
+C0021932,Insertion of endotracheal tube (procedure),Cui
+C0022104,Irritable Bowel Syndrome,Cui
+C0022104,Irritable bowel syndrome,Cui
+C0022104,Mucous colitis,Cui
+C0022104,Irritable colon,Cui
+C0022104,Irritable colon syndrome,Cui
+C0022104,Spastic colon,Cui
+C0022104,Adaptive colitis,Cui
+C0022104,Membranous colitis,Cui
+C0022104,Functional bowel disease,Cui
+C0022104,IBS - Irritable bowel syndrome,Cui
+C0022104,Irritable bowel,Cui
+C0022104,Colon spasm,Cui
+C0022104,Nervous colitis,Cui
+C0022104,Spastic colitis,Cui
+C0022104,Irritable bowel syndrome (disorder),Cui
+C0022104,IC - Irritable colon,Cui
+C0022417,Joint,Cui
+C0022417,Joint structure,Cui
+C0022417,Joint structure (body structure),Cui
+C0022417,Joint types,Cui
+C0022417,XXX>Joint,Cui
+C0022638,Ketosis,Cui
+C0022638,Ketosis (disorder),Cui
+C0022646,Kidney,Cui
+C0022646,Kidneys,Cui
+C0022646,Renal,Cui
+C0022646,Kidney structure,Cui
+C0022646,Renal structure,Cui
+C0022646,Abdomen>Kidney,Cui
+C0022646,Kidney structure (body structure),Cui
+C0022650,Kidney stones,Cui
+C0022650,Renal calculus,Cui
+C0022650,Renal stone,Cui
+C0022650,Renal stone (substance),Cui
+C0022660,Acute renal failure,Cui
+C0022660,Acute renal failure syndrome,Cui
+C0022660,ARF - Acute renal failure,Cui
+C0022660,Acute kidney injury (disorder),Cui
+C0022660,AKI - acute kidney injury,Cui
+C0022660,Acute kidney injury,Cui
+C0022661,Chronic renal failure,Cui
+C0022661,End stage kidney disease,Cui
+C0022661,ESRD,Cui
+C0022661,End-stage renal disease,Cui
+C0022661,End Stage Renal Disease,Cui
+C0022661,Chronic renal failure syndrome,Cui
+C0022661,CRF - Chronic renal failure,Cui
+C0022661,ESCRF - End stage chronic renal failure,Cui
+C0022661,ESRD - End stage renal disease,Cui
+C0022661,ESRF - End stage renal failure,Cui
+C0022661,Chronic renal failure syndrome (disorder),Cui
+C0022661,End-stage renal disease (disorder),Cui
+C0022661,End stage chronic renal failure,Cui
+C0022716,Menkes kinky-hair syndrome,Cui
+C0022716,Kinky hair disease,Cui
+C0022716,Menkes syndrome,Cui
+C0022716,Steely hair syndrome,Cui
+C0022716,Congenital hypocupremia,Cui
+C0022716,Congenital hypocupraemia,Cui
+C0022716,X-linked copper deficiency,Cui
+C0022716,Copper transport disease,Cui
+C0022716,Menkes disease,Cui
+C0022716,Trichopoliodystrophy,Cui
+C0022716,Steely hair disease,Cui
+C0022716,MK - Menkes syndrome,Cui
+C0022716,MNK - Menkes syndrome,Cui
+C0022716,Menke's kinky hair syndrome,Cui
+C0022716,Menkes kinky-hair syndrome (disorder),Cui
+C0022869,Fetal presentation,Cui
+C0022869,Foetal presentation,Cui
+C0022869,Presentation of fetus,Cui
+C0022869,Presentation of foetus,Cui
+C0022869,Presentation of fetus (observable entity),Cui
+C0022877,Laboratory,Cui
+C0022877,Lab,Cui
+C0022877,Laboratory (environment),Cui
+C0022885,Laboratory procedures,Cui
+C0022885,Laboratory procedure,Cui
+C0022885,Laboratory test,Cui
+C0022885,Laboratory procedures -general,Cui
+C0022885,Laboratory procedure (procedure),Cui
+C0022885,Laboratory test (procedure),Cui
+C0022885,Laboratory procedures -general (situation),Cui
+C0023008,Language,Cui
+C0023008,"Language, function (observable entity)",Cui
+C0023008,"Language, function",Cui
+C0023015,Disorder of language,Cui
+C0023015,Language impairment,Cui
+C0023015,Disorder of language (disorder),Cui
+C0023185,Learning,Cui
+C0023185,"Learning, function (observable entity)",Cui
+C0023185,"Learning, function",Cui
+C0023263,Legume,Cui
+C0023263,Leguminosae,Cui
+C0023263,Family Fabaceae - Leguminosae,Cui
+C0023263,Pea family,Cui
+C0023263,Pea family (organism),Cui
+C0023263,Family Fabaceae,Cui
+C0023263,Family Fabaceae (organism),Cui
+C0023263,Family Leguminosae,Cui
+C0023676,Lifestyle,Cui
+C0023760,Disease of lip,Cui
+C0023760,Disorder of lip,Cui
+C0023760,Disorder of lip (disorder),Cui
+C0023884,Liver,Cui
+C0023884,Liver structure,Cui
+C0023884,Liver structure (body structure),Cui
+C0023895,Liver diseases,Cui
+C0023895,Disease of liver,Cui
+C0023895,Liver disease,Cui
+C0023895,Disorder of liver,Cui
+C0023895,Hepatopathy,Cui
+C0023895,LD - Liver disease,Cui
+C0023895,Disorder of liver (disorder),Cui
+C0024031,Low back pain,Cui
+C0024031,Lumbago,Cui
+C0024031,Lumbar pain,Cui
+C0024031,Low back syndrome,Cui
+C0024031,Lumbalgia,Cui
+C0024031,LBP - Low back pain,Cui
+C0024031,Nonspecific pain in the lumbar region,Cui
+C0024031,Low back pain (finding),Cui
+C0024050,Lower gastrointestinal hemorrhage,Cui
+C0024050,Lower gastrointestinal haemorrhage,Cui
+C0024050,Lower gastrointestinal bleeding,Cui
+C0024050,Lower GIT - gastrointestinal hemorrhage,Cui
+C0024050,Lower GIT - gastrointestinal haemorrhage,Cui
+C0024050,Lower GI bleeding,Cui
+C0024050,Lower GI hemorrhage,Cui
+C0024050,Lower GI haemorrhage,Cui
+C0024050,Lower gastrointestinal hemorrhage (disorder),Cui
+C0024103,Mass in breast,Cui
+C0024103,Breast mass,Cui
+C0024103,Breast lump,Cui
+C0024103,Breast irregular nodularity,Cui
+C0024103,Lumpy breast,Cui
+C0024103,Lumpy breasts,Cui
+C0024103,Breast lump (finding),Cui
+C0024109,Lung,Cui
+C0024109,Lungs,Cui
+C0024109,Lung structure,Cui
+C0024109,Lung structure (body structure),Cui
+C0024117,Chronic obstructive airway disease,Cui
+C0024117,Chronic airway obstruction,Cui
+C0024117,Chronic obstructive lung disease,Cui
+C0024117,Chronic obstructive pulmonary disease,Cui
+C0024117,COPD,Cui
+C0024117,Chronic airflow limitation,Cui
+C0024117,COAD - Chronic obstructive airways disease,Cui
+C0024117,Chronic airway disease,Cui
+C0024117,Chronic irreversible airway obstruction,Cui
+C0024117,COLD - Chronic obstructive lung disease,Cui
+C0024117,COPD - Chronic obstructive pulmonary disease,Cui
+C0024117,Chronic Obstructive Pulmonary Disease (COPD),Cui
+C0024117,CAFL - Chronic airflow limitation,Cui
+C0024117,CAL - Chronic airflow limitation,Cui
+C0024117,Chronic obstructive pulmonary disease (disorder),Cui
+C0024119,Pulmonary Function Tests,Cui
+C0024119,Pulmonary Function Testing,Cui
+C0024119,Pulmonary function test,Cui
+C0024119,Lung function tests,Cui
+C0024119,PFT - pulmonary function test,Cui
+C0024586,Carcinoid syndrome,Cui
+C0024586,Excessive serotonin secretion,Cui
+C0024586,Hormone secretion by carcinoid tumor,Cui
+C0024586,Hormone secretion by carcinoid tumour,Cui
+C0024586,Carcinoid syndrome (disorder),Cui
+C0024586,Hormonal tumor,Cui
+C0024586,Hormonal tumour,Cui
+C0024858,Maryland (geographic location),Cui
+C0024858,Maryland,Cui
+C0024858,MD,Cui
+C0024861,Mask,Cui
+C0024861,Mask (physical object),Cui
+C0025018,Meat products,Cui
+C0025018,Meat agents,Cui
+C0025018,Meat agents (substance),Cui
+C0025080,Medical devices,Cui
+C0025080,Medical device,Cui
+C0025080,Devices,Cui
+C0025080,DEVICES,Cui
+C0025080,Biomedical equipment,Cui
+C0025080,Biomedical device,Cui
+C0025080,Medical equipment,Cui
+C0025080,Biomedical device (physical object),Cui
+C0025080,Clinical device,Cui
+C0025080,Clinical equipment,Cui
+C0025080,Biomedical equipment (physical object),Cui
+C0025102,Medical records,Cui
+C0025102,Medical record,Cui
+C0025102,"Medical record, device (physical object)",Cui
+C0025102,"Medical record, device",Cui
+C0025115,Medication error,Cui
+C0025115,Drug error,Cui
+C0025115,Medication error (event),Cui
+C0025131,Traditional medicine,Cui
+C0025131,Indigenous medicine,Cui
+C0025131,Traditional medicine (regime/therapy),Cui
+C0025344,Menstruation,Cui
+C0025344,Catamenia,Cui
+C0025344,Menorrhea,Cui
+C0025344,Menorrhoea,Cui
+C0025344,Menstrual flow,Cui
+C0025344,Menses,Cui
+C0025344,Periods,Cui
+C0025344,"Menstruation, function (observable entity)",Cui
+C0025344,"Menstruation, function",Cui
+C0025361,Form of thinking,Cui
+C0025361,Form of thought,Cui
+C0025361,Thought process,Cui
+C0025361,"Form of thinking, function (observable entity)",Cui
+C0025361,Thought process (observable entity),Cui
+C0025361,"Form of thinking, function",Cui
+C0025663,Method,Cui
+C0025663,Method (attribute),Cui
+C0026113,Miliaria,Cui
+C0026113,Miliaria (disorder),Cui
+C0026605,Motivation,Cui
+C0026605,Motivation (observable entity),Cui
+C0026605,Motivation finding (finding),Cui
+C0026605,Motivation finding,Cui
+C0026606,Physical activity,Cui
+C0026606,Physical Activity,Cui
+C0026606,Physical activity (qualifier value),Cui
+C0026606,Physical activity (observable entity),Cui
+C0026613,Motor skill disorder,Cui
+C0026613,Developmental disorder of motor function,Cui
+C0026613,Developmental disorder of motor function (disorder),Cui
+C0026613,Motor skill disorder (disorder),Cui
+C0026636,Disease of mouth,Cui
+C0026636,Disorder of oral cavity,Cui
+C0026636,Mouth disorder,Cui
+C0026636,Disorder of mouth,Cui
+C0026636,Disorder of mouth (disorder),Cui
+C0026850,Muscular dystrophy,Cui
+C0026850,MD - Muscular dystrophy,Cui
+C0026850,Progressive muscular dystrophy,Cui
+C0026850,PMD - Progressive muscular dystrophy,Cui
+C0026850,Muscular dystrophy (disorder),Cui
+C0027361,Person,Cui
+C0027361,^Person,Cui
+C0027361,Person (person),Cui
+C0027362,Age group,Cui
+C0027498,Nausea and vomiting,Cui
+C0027498,N+V - Nausea and vomiting,Cui
+C0027498,N&V - Nausea and vomiting,Cui
+C0027498,Nausea and vomiting (disorder),Cui
+C0027551,"Needle, device",Cui
+C0027551,Needle,Cui
+C0027551,"Needle, device (physical object)",Cui
+C0027608,neon,Cui
+C0027608,Neon,Cui
+C0027608,Neon (substance),Cui
+C0027651,Neoplasm,Cui
+C0027651,Tumor,Cui
+C0027651,Tumour,Cui
+C0027651,Neoplasm (morphologic abnormality),Cui
+C0027763,Nervous system structure,Cui
+C0027763,Structure of nervous system,Cui
+C0027763,Nervous system,Cui
+C0027763,Neurologic system,Cui
+C0027763,Structure of nervous system (body structure),Cui
+C0027765,Disorder of nervous system,Cui
+C0027765,Nervous system disease,Cui
+C0027765,Neurological Disorders,Cui
+C0027765,Neurological disorder,Cui
+C0027765,Disorder of nervous system (disorder),Cui
+C0028432,Disorder of the nose,Cui
+C0028432,Disorder of the nose (disorder),Cui
+C0028582,Nuclear medicine - specialty,Cui
+C0028582,Nuclear medicine,Cui
+C0028582,Nuclear medicine - specialty (qualifier value),Cui
+C0028582,Nuclear medicine - speciality,Cui
+C0028657,Nurse practitioner,Cui
+C0028657,Nurse practitioner (occupation),Cui
+C0028677,Nursing,Cui
+C0028677,Nursing occupation,Cui
+C0028677,Nursing (qualifier value),Cui
+C0028677,Nursing occupation (occupation),Cui
+C0028754,Obesity,Cui
+C0028754,Obese,Cui
+C0028754,Obesity (disorder),Cui
+C0028754,Obese (finding),Cui
+C0028802,Occupational medicine,Cui
+C0028802,Occupational medicine (qualifier value),Cui
+C0028811,Occupations,Cui
+C0028811,Occupation,Cui
+C0028811,Job,Cui
+C0028811,Profession,Cui
+C0028811,Occupation (occupation),Cui
+C0028841,Ocular hypotony,Cui
+C0028841,Hypotony of eye,Cui
+C0028841,Decreased intraocular pressure,Cui
+C0028841,Globe hypotension,Cui
+C0028841,Lowered intraocular pressure,Cui
+C0028841,Decreased intraocular pressure (finding),Cui
+C0028841,Hypotony of eye (disorder),Cui
+C0028910,Volatile oil,Cui
+C0028910,Essential oil,Cui
+C0028910,Distilled oil,Cui
+C0028910,Essence,Cui
+C0028910,Volatile oil-containing product,Cui
+C0028910,Product containing volatile oil (product),Cui
+C0028910,Volatile oil (substance),Cui
+C0028949,Oligomenorrhea,Cui
+C0028949,Oligomenorrhoea,Cui
+C0028949,Infrequent periods,Cui
+C0028949,Relative amenorrhea,Cui
+C0028949,Relative amenorrhoea,Cui
+C0028949,Infrequent menstruation,Cui
+C0028949,Oligomenorrhea (finding),Cui
+C0029167,Oral medicine,Cui
+C0029167,Stomatology,Cui
+C0029167,Oral medicine (qualifier value),Cui
+C0029408,Degenerative polyarthritis,Cui
+C0029408,Degenerative arthritis,Cui
+C0029408,Hypertrophic arthritis,Cui
+C0029408,Osteoarthritis,Cui
+C0029408,Osteoarthritis deformans,Cui
+C0029408,Osteoarthrosis,Cui
+C0029408,Osteoarthrosis deformans,Cui
+C0029408,Degenerative arthropathy,Cui
+C0029408,Degenerative joint disease,Cui
+C0029408,Arthrosis,Cui
+C0029408,Hypertrophic polyarthritis,Cui
+C0029408,OA - Osteoarthritis,Cui
+C0029408,OA - Osteoarthrosis,Cui
+C0029408,Degenerative polyarthritis (disorder),Cui
+C0029408,Osteoarthritis (disorder),Cui
+C0029410,Osteoarthritis of hip,Cui
+C0029410,OA - Osteoarthritis of hip,Cui
+C0029410,Degenerative joint disease of hip,Cui
+C0029410,Osteoarthritis of hip (disorder),Cui
+C0029453,Osteopenia,Cui
+C0029453,Bone loss,Cui
+C0029453,Osteopenia (disorder),Cui
+C0029456,Osteoporosis,Cui
+C0029456,Osteoporosis (disorder),Cui
+C0029458,Postmenopausal osteoporosis,Cui
+C0029458,Menopausal osteoporosis,Cui
+C0029458,Type 1 osteoporosis,Cui
+C0029458,Type I osteoporosis,Cui
+C0029458,Menopausal osteoporosis (disorder),Cui
+C0029458,Postmenopausal osteoporosis (disorder),Cui
+C0029944,Drug overdose,Cui
+C0030193,Pain,Cui
+C0030193,Ache,Cui
+C0030193,Dolor,Cui
+C0030193,Dolour,Cui
+C0030193,Painful,Cui
+C0030193,Part hurts,Cui
+C0030193,Pain observations,Cui
+C0030193,Pain (finding),Cui
+C0030193,Pain symptoms,Cui
+C0030198,Pain assessment,Cui
+C0030198,Pain Assessment,Cui
+C0030198,Pain assessment (procedure),Cui
+C0030198,Physical Rehabilitation and Diagnostic Audiology @ Rehabilitation @ Activities of Daily Living Assessment @ None @ Pain @ None @ None,Cui
+C0030252,Palpitations,Cui
+C0030252,Palpitations (finding),Cui
+C0030517,Parathyroid disease,Cui
+C0030517,Disorder of parathyroid gland,Cui
+C0030517,Parathyroid gland disorder,Cui
+C0030517,Disorder of parathyroid glands,Cui
+C0030517,Disorder of parathyroid gland (disorder),Cui
+C0030551,Parent,Cui
+C0030551,^Parent,Cui
+C0030551,Parents,Cui
+C0030551,Parent of,Cui
+C0030551,Parent of (observable entity),Cui
+C0030551,Parent (person),Cui
+C0030551,Parental,Cui
+C0030678,Patient plan of care,Cui
+C0030688,Patient education (procedure),Cui
+C0030688,Patient education,Cui
+C0030699,Client participation,Cui
+C0030699,Client participation (procedure),Cui
+C0030702,Client satisfaction,Cui
+C0030702,Patient satisfaction,Cui
+C0030702,Client satisfaction (observable entity),Cui
+C0030705,Patient,Cui
+C0030705,^Patient,Cui
+C0030705,*^patient,Cui
+C0030705,Patient (person),Cui
+C0030768,Peer review,Cui
+C0030768,Peer review (procedure),Cui
+C0030794,Pain in pelvis,Cui
+C0030794,Pain in pelvis (finding),Cui
+C0030797,Pelvis,Cui
+C0030797,"Pelvis, NOS",Cui
+C0030797,Pelvic structure,Cui
+C0030797,Structure of pelvis (body structure),Cui
+C0030797,Structure of pelvis,Cui
+C0030797,Pelvic region,Cui
+C0031119,Peripheral nerve,Cui
+C0031119,Peripheral nerve structure,Cui
+C0031119,XXX>Peripheral nerve,Cui
+C0031119,Peripheral nerve structure (body structure),Cui
+C0031321,Pharmacy,Cui
+C0031321,Pharmacy service,Cui
+C0031321,Pharmacy service (qualifier value),Cui
+C0031322,Pharmacy,Cui
+C0031322,Pharmacy (environment),Cui
+C0031330,Pharmacology,Cui
+C0031809,Physical Examination,Cui
+C0031809,Physical examination,Cui
+C0031809,Physical examination procedure,Cui
+C0031809,Physical assessment,Cui
+C0031809,Clinical examination,Cui
+C0031809,Examination of patient,Cui
+C0031809,Examination - action,Cui
+C0031809,Examination,Cui
+C0031809,Clinical examination - action,Cui
+C0031809,Physical examination -action,Cui
+C0031809,Examination - action (qualifier value),Cui
+C0031809,Physical assessment (procedure),Cui
+C0031809,Physical examination procedure (procedure),Cui
+C0031809,PE - Physical examination,Cui
+C0031831,Physician,Cui
+C0031831,Doctor,Cui
+C0031831,Medical doctor,Cui
+C0031831,Physician (occupation),Cui
+C0031834,Physician's Office,Cui
+C0031834,Doctor's office,Cui
+C0032098,Plants,Cui
+C0032098,Plant,Cui
+C0032098,Plantae,Cui
+C0032098,Kingdom Plantae (organism),Cui
+C0032098,Kingdom Plantae,Cui
+C0032216,Play therapy,Cui
+C0032216,Therapeutic play,Cui
+C0032216,Play psychotherapy,Cui
+C0032216,Play therapy (regime/therapy),Cui
+C0032225,Pleura,Cui
+C0032225,Pleural structure,Cui
+C0032225,Pleural membrane structure (body structure),Cui
+C0032225,Pleural membrane structure,Cui
+C0032226,Pleural disorder,Cui
+C0032226,Disorder of pleura (disorder),Cui
+C0032226,Disorder of pleura,Cui
+C0032227,Pleural effusion (disorder),Cui
+C0032227,Pleural effusion,Cui
+C0032285,Pneumonia,Cui
+C0032285,Pneumonia (disorder),Cui
+C0032302,Mycoplasma pneumonia,Cui
+C0032302,Mycoplasmal pneumonia,Cui
+C0032302,Eaton's agent pneumonia,Cui
+C0032302,Endemic pneumonia,Cui
+C0032302,Mycoplasma pneumoniae pneumonia,Cui
+C0032302,Pneumonia caused by Mycoplasma pneumoniae (disorder),Cui
+C0032302,Pneumonia caused by Mycoplasma pneumoniae,Cui
+C0032302,Primary atypical pneumonia caused by Mycoplasma pneumoniae,Cui
+C0032310,Viral pneumonia,Cui
+C0032310,Viral pneumonia (disorder),Cui
+C0032586,Polyradiculopathy,Cui
+C0032586,Polyradiculopathy (disorder),Cui
+C0032659,Population,Cui
+C0032659,Population (social concept),Cui
+C0032961,Pregnancy,Cui
+C0032961,Pregnancies,Cui
+C0032961,Gestation,Cui
+C0032961,"Pregnancy, function (observable entity)",Cui
+C0032961,"Pregnancy, function",Cui
+C0032974,Pregnancy Proteins-,Cui
+C0032974,Placental protein,Cui
+C0032974,Placental protein (substance),Cui
+C0033144,Primary prevention,Cui
+C0033144,Primary prevention (procedure),Cui
+C0033204,Probable,Cui
+C0033204,Likelihood,Cui
+C0033213,Problem,Cui
+C0033213,Problem (finding),Cui
+C0033325,Forecast of outcome,Cui
+C0033325,Prognosis,Cui
+C0033325,Determination of prognosis (procedure),Cui
+C0033325,Determination of prognosis,Cui
+C0033414,Promotion,Cui
+C0033414,Promotion (procedure),Cui
+C0033572,Prostate,Cui
+C0033572,Prostatic gland structure,Cui
+C0033572,Prostatic gland structure (body structure),Cui
+C0033575,Prostate disease,Cui
+C0033575,Prostatic disorder,Cui
+C0033575,Disorder of prostate,Cui
+C0033575,Disorder of prostate (disorder),Cui
+C0033612,Protective device,Cui
+C0033612,Safety device,Cui
+C0033612,Safety equipment,Cui
+C0033612,Safety device (attribute),Cui
+C0033612,Protective device (physical object),Cui
+C0033612,Safety equipment (physical object),Cui
+C0033873,Psychiatry,Cui
+C0033873,Psychiatry (qualifier value),Cui
+C0033905,Psychological testing,Cui
+C0033905,Psychologic test,Cui
+C0033905,Psychologic test (procedure),Cui
+C0033972,Combined therapy,Cui
+C0033972,Group co-therapy,Cui
+C0033972,Cooperative therapy,Cui
+C0033972,Dual leadership therapy,Cui
+C0033972,Multiple therapy,Cui
+C0033972,Three cornered therapy,Cui
+C0033972,Combined therapy (regime/therapy),Cui
+C0033978,Psychotropic agent,Cui
+C0033978,Psychotropic agent (substance),Cui
+C0034052,Pulmonary artery structure,Cui
+C0034052,Pulmonary artery,Cui
+C0034052,Pulmonary arteries,Cui
+C0034052,Trunk of pulmonary artery,Cui
+C0034052,Pulmonary trunk,Cui
+C0034052,PT - Pulmonary trunk,Cui
+C0034052,Chest>Pulmonary arteries,Cui
+C0034052,Chest>Pulmonary artery,Cui
+C0034052,Pulmonary artery structure (body structure),Cui
+C0034052,Structure of trunk of pulmonary artery (body structure),Cui
+C0034052,Structure of trunk of pulmonary artery,Cui
+C0034065,Pulmonary embolism,Cui
+C0034065,PE - Pulmonary embolism,Cui
+C0034065,Pulmonary embolus,Cui
+C0034065,Pulmonary embolism (disorder),Cui
+C0034065,Blood Clot in Lungs,Cui
+C0034115,Paracentesis,Cui
+C0034115,Centesis,Cui
+C0034115,Puncture and aspiration,Cui
+C0034115,Puncture and drainage,Cui
+C0034115,Tap,Cui
+C0034115,Needling and drainage,Cui
+C0034115,Centesis (procedure),Cui
+C0034362,Q fever,Cui
+C0034362,Balkan grippe,Cui
+C0034362,Infection due to Coxiella burnetii,Cui
+C0034362,Abattoir fever,Cui
+C0034362,Balkan influenza,Cui
+C0034362,Query fever,Cui
+C0034362,Q fever (disorder),Cui
+C0034606,Scintigraphy,Cui
+C0034606,Isotope scan,Cui
+C0034606,Radionuclide scanning,Cui
+C0034606,Nuclear medicine imaging procedure,Cui
+C0034606,Nuclear medicine imaging procedure (procedure),Cui
+C0034866,Recommendation,Cui
+C0034866,Recommended (qualifier value),Cui
+C0034866,Recommended,Cui
+C0035078,Renal failure,Cui
+C0035078,Renal failure syndrome,Cui
+C0035078,RF - Renal failure,Cui
+C0035078,Renal failure syndrome (disorder),Cui
+C0035092,Structure of renal vein,Cui
+C0035092,Renal vein,Cui
+C0035092,Structure of renal vein (body structure),Cui
+C0035168,Research,Cui
+C0035222,Adult respiratory distress syndrome,Cui
+C0035222,Congestive atelectasis,Cui
+C0035222,Shock lung,Cui
+C0035222,DaNang lung,Cui
+C0035222,Vietnam lung,Cui
+C0035222,Acquired respiratory distress syndrome,Cui
+C0035222,Acute respiratory distress syndrome,Cui
+C0035222,ARDS - Adult respiratory distress syndrome,Cui
+C0035222,Adult hyaline membrane disease,Cui
+C0035222,Pulmonary capillary leak syndrome,Cui
+C0035222,Acute respiratory distress syndrome (disorder),Cui
+C0035239,Respiratory Therapy,Cui
+C0035239,Respiratory therapy,Cui
+C0035239,Respiratory care,Cui
+C0035239,Respiratory therapy treatment,Cui
+C0035239,Pulmonary care,Cui
+C0035239,Respiratory therapy (procedure),Cui
+C0035452,Rheumatology,Cui
+C0035452,Rheumatology (qualifier value),Cui
+C0035647,Risks,Cui
+C0035647,Risk of,Cui
+C0035647,Risk of (contextual qualifier) (qualifier value),Cui
+C0035647,Risk of (contextual qualifier),Cui
+C0035648,Risk factors,Cui
+C0035648,Risk factor,Cui
+C0035648,Risk factor (observable entity),Cui
+C0036043,Safety,Cui
+C0036374,School teacher,Cui
+C0036374,School teacher (occupation),Cui
+C0036537,Body secretion,Cui
+C0036537,Secreted substance,Cui
+C0036537,Body secretion (substance),Cui
+C0036572,Seizures,Cui
+C0036572,Seizure,Cui
+C0036572,Convulsion,Cui
+C0036572,Fit,Cui
+C0036572,Fitting,Cui
+C0036572,Fit - convulsion,Cui
+C0036572,Seizure (finding),Cui
+C0036576,Genetic selection,Cui
+C0036576,Genetic selection (finding),Cui
+C0036592,Self-care interventions,Cui
+C0036592,Self-care,Cui
+C0036592,Personal care,Cui
+C0036592,Self-care interventions (procedure),Cui
+C0036592,Personal care treatments and procedures,Cui
+C0036669,Group T,Cui
+C0036669,Group T (qualifier value),Cui
+C0036690,Septicemia,Cui
+C0036864,Sexual behavior,Cui
+C0036864,Sexual behaviour,Cui
+C0036864,Finding relating to sexual practice,Cui
+C0036864,Sexual behavior (observable entity),Cui
+C0036864,Finding relating to sexual behavior,Cui
+C0036864,Finding relating to sexual behaviour,Cui
+C0036864,Finding relating to sexual behavior (finding),Cui
+C0036915,Sexuality,Cui
+C0036915,Finding related to sexual state (finding),Cui
+C0036915,Finding related to sexual state,Cui
+C0036916,Sexually transmitted diseases,Cui
+C0036916,Sexually transmitted disease,Cui
+C0036916,Venereal disease,Cui
+C0036916,Disease with a predominantly sexual mode of transmission,Cui
+C0036916,STD - sexually transmitted disease,Cui
+C0036916,Statutory venereal disease,Cui
+C0036916,VD - venereal disease,Cui
+C0036916,Sexually transmitted infectious disease,Cui
+C0036916,Sexually transmissible disease,Cui
+C0036916,STI - sexually transmitted infection,Cui
+C0036916,Sexually transmitted infectious disease (disorder),Cui
+C0036974,Shock,Cui
+C0036974,Circulatory collapse,Cui
+C0036974,Shock - physiological,Cui
+C0036974,Acute circulatory failure,Cui
+C0036974,Peripheral circulatory failure,Cui
+C0036974,Peripheral vascular failure,Cui
+C0036974,Peripheral vascular shutdown,Cui
+C0036974,Shock (disorder),Cui
+C0037075,Sigmoidoscopy (procedure),Cui
+C0037075,Sigmoidoscopy,Cui
+C0037075,SIGGY - Sigmoidoscopy,Cui
+C0037075,SIGy - Sigmoidoscopy,Cui
+C0037088,Clinical finding,Cui
+C0037088,Clinical finding (finding),Cui
+C0037274,Skin diseases,Cui
+C0037274,Skin disease,Cui
+C0037274,Disorder of skin,Cui
+C0037274,Skin disorder,Cui
+C0037274,Dermatosis,Cui
+C0037274,Dermatological disorder,Cui
+C0037274,Dermatological disease,Cui
+C0037274,Disorder of skin (disorder),Cui
+C0037274,Dermatopathy,Cui
+C0037274,Skin conditions,Cui
+C0037284,Skin lesion,Cui
+C0037284,Skin lesion (disorder),Cui
+C0037293,Skin tag,Cui
+C0037293,Fibroepithelial papilloma,Cui
+C0037293,Fibroepithelial polyp,Cui
+C0037293,Achrochordon,Cui
+C0037293,Acrochordon,Cui
+C0037293,Cutaneous polyp,Cui
+C0037293,Cutaneous tag,Cui
+C0037293,Soft fibroma,Cui
+C0037293,Soft papilloma,Cui
+C0037293,SKT - Skin tag,Cui
+C0037293,Fibroepithelial polyp (morphologic abnormality),Cui
+C0037293,Skin tag (disorder),Cui
+C0037369,Smoking,Cui
+C0037414,Social context,Cui
+C0037414,Social context (social concept),Cui
+C0037420,Social interaction,Cui
+C0037420,Interaction with others,Cui
+C0037420,Interaction with others (observable entity),Cui
+C0037438,Social support,Cui
+C0037438,Social support (qualifier value),Cui
+C0037605,Solar energy,Cui
+C0037753,Sparganosis,Cui
+C0037753,Sparganosis - larval diphyllobothriasis,Cui
+C0037753,Larval diphyllobothriasis,Cui
+C0037753,Infection by Spirometra larvae,Cui
+C0037753,Spirometriosis,Cui
+C0037753,Spirometrosis,Cui
+C0037753,Larval dibothriocephaliasis,Cui
+C0037753,Infection caused by Spirometra larvae (disorder),Cui
+C0037753,Infection caused by Spirometra larvae,Cui
+C0037778,Medical speciality,Cui
+C0037778,Medical specialty,Cui
+C0037778,Medical specialty (qualifier value),Cui
+C0037778,Specialty,Cui
+C0037781,Surgical specialties,Cui
+C0037781,Surgical specialty,Cui
+C0037781,Surgical specialty (qualifier value),Cui
+C0037781,Surgical speciality,Cui
+C0037793,Specimen processing (procedure),Cui
+C0037793,Specimen processing,Cui
+C0037813,Mass spectrometry measurement,Cui
+C0037813,Mass spectroscopy measurement,Cui
+C0037813,Mass spectrometry (laboratory testing method),Cui
+C0037813,Mass spectrometry measurement (procedure),Cui
+C0037926,Compression of spinal cord,Cui
+C0037926,Spinal cord compression,Cui
+C0037926,SCC - Spinal cord compression,Cui
+C0037926,Spinal cord compression (disorder),Cui
+C0037943,Spinal puncture,Cui
+C0037943,Lumbar puncture,Cui
+C0037943,Spinal tap,Cui
+C0037943,Rachicentesis,Cui
+C0037943,LP - Lumbar puncture,Cui
+C0037943,Lumbar puncture (procedure),Cui
+C0037980,Spirometra,Cui
+C0037980,Genus: Spirometra,Cui
+C0037980,Spirometra (organism),Cui
+C0037981,Spirometry,Cui
+C0037981,Spirometry (procedure),Cui
+C0038054,Tropical sprue,Cui
+C0038054,Tropical enteropathy,Cui
+C0038054,Tropical steatorrhea,Cui
+C0038054,Tropical steatorrhoea,Cui
+C0038054,TS - Tropical sprue,Cui
+C0038054,Tropical sprue (disorder),Cui
+C0038218,Acute severe exacerbation of asthma (disorder),Cui
+C0038218,Acute severe exacerbation of asthma,Cui
+C0038225,Steam,Cui
+C0038225,Steam (substance),Cui
+C0038454,Cerebrovascular accident,Cui
+C0038454,Stroke,Cui
+C0038454,CVA - Cerebrovascular accident,Cui
+C0038454,Stroke/CVA,Cui
+C0038454,Cerebrovascular accident (disorder),Cui
+C0038577,Drugs of abuse screen,Cui
+C0038577,Drug of abuse screen,Cui
+C0038577,Drugs of abuse screening,Cui
+C0038577,Drug of abuse screen (procedure),Cui
+C0038580,Substance dependence,Cui
+C0038580,Substance dependence (disorder),Cui
+C0038819,Sunstroke,Cui
+C0038819,Siriasis,Cui
+C0038819,Ictus solaris,Cui
+C0038819,Sunstroke (disorder),Cui
+C0038842,Supervision (regime/therapy),Cui
+C0038842,Supervision,Cui
+C0038941,Postoperative wound infection,Cui
+C0038941,Infected surgical wound,Cui
+C0038941,Postoperative wound infection (disorder),Cui
+C0038941,Surgical site infection,Cui
+C0038941,Surgical site infection (disorder),Cui
+C0038969,Surgical sutures,Cui
+C0038969,Surgical suture,Cui
+C0038969,Suture,Cui
+C0038969,Suture material,Cui
+C0038969,"Surgical suture, device (physical object)",Cui
+C0038969,Suture - object,Cui
+C0038969,Suture (physical object),Cui
+C0038969,"Surgical suture, device",Cui
+C0038999,Swelling,Cui
+C0038999,Tumefaction,Cui
+C0038999,Tumescence,Cui
+C0038999,Part of body puffy,Cui
+C0038999,Part of body swollen,Cui
+C0038999,Bulging,Cui
+C0038999,Bulge,Cui
+C0038999,Observation of swelling,Cui
+C0038999,Swelling (finding),Cui
+C0038999,Bulging (morphologic abnormality),Cui
+C0038999,Swelling (morphologic abnormality),Cui
+C0039070,Syncope,Cui
+C0039070,Fainting,Cui
+C0039070,Faint,Cui
+C0039070,Syncope and collapse,Cui
+C0039070,Blackout,Cui
+C0039070,Syncope symptom,Cui
+C0039070,syncope / fainting,Cui
+C0039070,Syncope attack,Cui
+C0039070,Syncope symptom (finding),Cui
+C0039070,Syncope and collapse (finding),Cui
+C0039070,Syncope (finding),Cui
+C0039097,Synovial fluid,Cui
+C0039097,Joint fluid,Cui
+C0039097,Synovia,Cui
+C0039097,Synovial fluid (substance),Cui
+C0039097,Synv fld,Cui
+C0039097,Joint fluid (substance),Cui
+C0039231,Tachycardia,Cui
+C0039231,Rapid heart beat,Cui
+C0039231,Increased heart rate,Cui
+C0039231,Rapid pulse,Cui
+C0039231,Heart rate fast,Cui
+C0039231,Pulse fast,Cui
+C0039231,Tachycardia - pulse,Cui
+C0039231,Pulse fast (finding),Cui
+C0039231,Tachycardia (finding),Cui
+C0039231,Heart race,Cui
+C0039401,Education (procedure),Cui
+C0039401,Education procedure,Cui
+C0039401,Education,Cui
+C0039401,Teaching,Cui
+C0039401,Instruction,Cui
+C0039401,Educating,Cui
+C0039503,Tendinitis,Cui
+C0039503,Tendonitis,Cui
+C0039503,Inflammatory disorder of tendon,Cui
+C0039503,Tendinitis (disorder),Cui
+C0039508,Tendon structure,Cui
+C0039508,Tendon,Cui
+C0039508,Tendon structure (body structure),Cui
+C0039508,XXX>Tendon,Cui
+C0039548,Terminal care,Cui
+C0039548,Dying care,Cui
+C0039548,Caring for the dying,Cui
+C0039548,Dying/death measures,Cui
+C0039548,End stage management,Cui
+C0039548,Dying care (regime/therapy),Cui
+C0039548,Terminal care (regime/therapy),Cui
+C0039548,End-of-life care treatments and procedures,Cui
+C0039593,tested,Cui
+C0039593,tested for,Cui
+C0039870,Skinny build,Cui
+C0039870,Thin build,Cui
+C0039870,Thin build (finding),Cui
+C0039985,Plain chest X-ray,Cui
+C0039985,Plain X-ray of chest,Cui
+C0039985,"Radiologic examination, chest",Cui
+C0039985,Radiologic examination,Cui
+C0039985,Chest x-ray,Cui
+C0039985,Plain CXR (chest X-ray),Cui
+C0039985,Plain X-ray of thorax,Cui
+C0039985,Plain X-ray of chest (procedure),Cui
+C0040128,Thyroid Disease,Cui
+C0040128,Thyroid disease,Cui
+C0040128,Thyroid disorder,Cui
+C0040128,Disorder of thyroid gland,Cui
+C0040128,Diseases of the thyroid gland,Cui
+C0040128,Disorder of thyroid gland (disorder),Cui
+C0040132,Thyroid gland,Cui
+C0040132,Thyroid,Cui
+C0040132,Thyroid structure,Cui
+C0040132,Thyroid structure (body structure),Cui
+C0040134,thyroid (USP),Cui
+C0040135,Thyroid hormone,Cui
+C0040135,Thyroid Hormones-,Cui
+C0040135,Thyroid hormone (substance),Cui
+C0040188,Tic disorder,Cui
+C0040188,Tic,Cui
+C0040188,Tics,Cui
+C0040188,Tic disorder (disorder),Cui
+C0040188,Tic (finding),Cui
+C0040223,Time,Cui
+C0040223,TIME,Cui
+C0040223,Time (attribute),Cui
+C0040223,Time (property) (qualifier value),Cui
+C0040223,Time (property),Cui
+C0040223,Time (e.g. seconds),Cui
+C0040300,Body tissue,Cui
+C0040300,Tissue,Cui
+C0040300,Tiss,Cui
+C0040300,XXX.tissue,Cui
+C0040300,XXX>Tissue,Cui
+C0040300,Tissue and Smears,Cui
+C0040300,Body tissue structure (body structure),Cui
+C0040300,Body tissue structure,Cui
+C0040329,Tobacco,Cui
+C0040329,Tobacco (substance),Cui
+C0040329,Tobacco - substance,Cui
+C0040405,Computerized transaxial tomography,Cui
+C0040405,Computerised transaxial tomography,Cui
+C0040405,Computed axial tomography,Cui
+C0040405,CAT scan,Cui
+C0040405,CAT Scans,Cui
+C0040405,CT scan,Cui
+C0040405,Computerized tomography,Cui
+C0040405,Computerised tomography,Cui
+C0040405,Computerized axial tomography,Cui
+C0040405,Computerised axial tomography,Cui
+C0040405,CAT - Computerized axial tomography,Cui
+C0040405,CAT - Computerised axial tomography,Cui
+C0040405,Computed tomography,Cui
+C0040405,CT - Computerized tomography,Cui
+C0040405,CT - Computerised tomography,Cui
+C0040405,Computerized tomograph scan,Cui
+C0040405,Computerised tomograph scan,Cui
+C0040405,CT,Cui
+C0040405,Computed tomography (procedure),Cui
+C0040595,Track and field,Cui
+C0040595,Track and field (qualifier value),Cui
+C0040597,Traction,Cui
+C0040597,T - Traction,Cui
+C0040597,Traction - action (qualifier value),Cui
+C0040597,Traction - action,Cui
+C0040597,Traction (procedure),Cui
+C0041618,Ultrasonography,Cui
+C0041618,Diagnostic Ultrasound Procedures,Cui
+C0041618,Ultrasound,Cui
+C0041618,Ultrasounds,Cui
+C0041618,Ultrasound procedure,Cui
+C0041618,US,Cui
+C0041618,Ultrasound scan,Cui
+C0041618,Ultrasound technique,Cui
+C0041618,Ultrasonogram,Cui
+C0041618,US - ultrasound,Cui
+C0041618,USS - ultrasound scan,Cui
+C0041618,UNLISTED US PROCEDURE,Cui
+C0041618,Ultrasound imaging,Cui
+C0041618,"Unlisted ultrasound procedure (eg, diagnostic, interventional)",Cui
+C0041618,Ultrasound imaging - action (qualifier value),Cui
+C0041618,Ultrasonography (procedure),Cui
+C0041618,GEN.US,Cui
+C0041618,General ultrasound,Cui
+C0041618,Ultrasound imaging - action,Cui
+C0041755,Adverse reaction to drug,Cui
+C0041755,Adverse drug reaction,Cui
+C0041755,Adverse drug effect,Cui
+C0041755,Drug reaction,Cui
+C0041755,ADR - Adverse drug reaction,Cui
+C0041755,Adverse reaction caused by drug,Cui
+C0041755,Adverse reaction caused by drug (disorder),Cui
+C0041755,Adverse reaction to medication,Cui
+C0041755,Drug reaction (qualifier value),Cui
+C0041909,Upper gastrointestinal hemorrhage,Cui
+C0041909,Upper gastrointestinal haemorrhage,Cui
+C0041909,Upper gastrointestinal bleeding,Cui
+C0041909,Upper GI bleeding,Cui
+C0041909,Upper GI - gastrointestinal hemorrhage,Cui
+C0041909,Upper GI - gastrointestinal haemorrhage,Cui
+C0041909,Upper GI hemorrhage,Cui
+C0041909,Upper GI haemorrhage,Cui
+C0041909,Upper gastrointestinal hemorrhage (disorder),Cui
+C0041953,Ureteral catheterization,Cui
+C0041953,Ureteral catheterisation,Cui
+C0041953,Catheterization of ureter,Cui
+C0041953,Catheterisation of ureter,Cui
+C0041953,Catheterization of ureter (procedure),Cui
+C0042019,Urinary catheterization,Cui
+C0042019,Urinary catheterisation,Cui
+C0042024,Urinary incontinence,Cui
+C0042024,Absence of bladder continence,Cui
+C0042024,Bladder incontinence,Cui
+C0042024,Urine incontinence,Cui
+C0042024,Incontinence of urine,Cui
+C0042024,Involuntary urination,Cui
+C0042024,Lack of bladder control,Cui
+C0042024,Loss of bladder control,Cui
+C0042024,Unable to control bladder,Cui
+C0042024,Unable to prevent bladder emptying,Cui
+C0042024,Weak bladder,Cui
+C0042024,Unable to hold fluids,Cui
+C0042024,Unable to hold urine,Cui
+C0042024,UI - Urinary incontinence,Cui
+C0042024,Leaking of urine,Cui
+C0042024,Bladder: incontinent,Cui
+C0042024,Urinary incontinence (finding),Cui
+C0042025,Stress urinary incontinence,Cui
+C0042025,Urinary stress incontinence,Cui
+C0042025,Stress bladder incontinence,Cui
+C0042025,Genuine stress incontinence,Cui
+C0042025,Incontinence when straining,Cui
+C0042025,GSI - Genuine stress incontinence,Cui
+C0042025,SI - Stress incontinence,Cui
+C0042025,Genuine stress incontinence (finding),Cui
+C0042027,Urinary tract,Cui
+C0042029,Urinary tract infection,Cui
+C0042029,Urinary tract infectious disease,Cui
+C0042029,UTI - Urinary tract infection,Cui
+C0042029,Urinary tract infectious disease (disorder),Cui
+C0042036,Urine,Cui
+C0042036,Urine (substance),Cui
+C0042066,Genitourinary system,Cui
+C0042066,Genitourinary systems,Cui
+C0042066,Genitourinary tract,Cui
+C0042066,Urogenital system,Cui
+C0042066,Urogenital structure,Cui
+C0042066,Abdomen+Pelvis>Genitourinary tract,Cui
+C0042066,Structure of genitourinary system,Cui
+C0042066,Structure of genitourinary system (body structure),Cui
+C0042196,Vaccination,Cui
+C0042196,Vaccinations,Cui
+C0042196,Active immunization,Cui
+C0042196,Active immunisation,Cui
+C0042196,VACCIN,Cui
+C0042196,Inoculation,Cui
+C0042196,Inoculations - prophylactic,Cui
+C0042196,Vaccination records,Cui
+C0042196,Administration of vaccine to produce active immunity (procedure),Cui
+C0042196,Administration of vaccine to produce active immunity,Cui
+C0042200,Influenza vaccination,Cui
+C0042200,Influenza immunization,Cui
+C0042200,Influenza immunisation,Cui
+C0042200,Administration of vaccine product containing only Influenza virus antigen (procedure),Cui
+C0042200,Administration of influenza vaccine,Cui
+C0042200,Administration of vaccine product containing only Influenza virus antigen,Cui
+C0042487,Venous thrombosis,Cui
+C0042487,Venous thrombosis (disorder),Cui
+C0042812,Visual acuity,Cui
+C0042812,VA - Visual acuity,Cui
+C0042812,Visual acuity (observable entity),Cui
+C0042826,Visual field,Cui
+C0042826,VF - Visual field,Cui
+C0042826,Visual field (observable entity),Cui
+C0042834,Vital capacity,Cui
+C0042834,VC - Vital capacity,Cui
+C0042834,Vital capacity (observable entity),Cui
+C0042933,Vocational schooling,Cui
+C0042933,Vocational schooling (procedure),Cui
+C0042943,Vocal quality,Cui
+C0042943,Vocal quality (observable entity),Cui
+C0043045,Waste material,Cui
+C0043045,Waste material (substance),Cui
+C0043100,Weight,Cui
+C0043100,Weights,Cui
+C0043100,Weights (qualifier value),Cui
+C0043119,Werner syndrome,Cui
+C0043119,Adult progeria,Cui
+C0043119,Progeria of the adult,Cui
+C0043119,Adult premature aging syndrome,Cui
+C0043119,Adult premature ageing syndrome,Cui
+C0043119,Pangeria,Cui
+C0043119,Werner syndrome (disorder),Cui
+C0043210,Woman,Cui
+C0043210,Woman (person),Cui
+C0079104,Pap smear,Cui
+C0079104,Pap test,Cui
+C0079399,Gender,Cui
+C0079399,Gender (observable entity),Cui
+C0079459,Granulocyte colony stimulating factor,Cui
+C0079459,G-CSF,Cui
+C0079459,CSF-G,Cui
+C0079459,"Colony-stimulating factor, granulocytic",Cui
+C0079459,"Colony-stimulating factor, granulocytic (substance)",Cui
+C0079595,Imaging technique,Cui
+C0079595,Imaging,Cui
+C0079595,Imaging (Procedure),Cui
+C0079595,Imaging technique (qualifier value),Cui
+C0080264,Ultrasonography of breast,Cui
+C0080264,Ultrasonic examination of breast,Cui
+C0080264,Ultrasonography of breast (procedure),Cui
+C0085240,Lupus anticoagulant,Cui
+C0085240,Antiphospholipid anticoagulant,Cui
+C0085240,LA - Lupus anticoagulant,Cui
+C0085240,Lupus anticoagulant (substance),Cui
+C0085281,Addiction,Cui
+C0085281,Addiction (finding),Cui
+C0085380,Fear of dentist,Cui
+C0085380,Fear of dentist (finding),Cui
+C0085393,Patient immunocompromised,Cui
+C0085393,Immunosuppressed,Cui
+C0085393,Patient immunocompromised (finding),Cui
+C0085393,Patient immunosuppressed (finding),Cui
+C0085393,Patient immunosuppressed,Cui
+C0085555,Hospice care,Cui
+C0085555,Hospice,Cui
+C0085555,Hospice care (regime/therapy),Cui
+C0085590,"Catheter, device",Cui
+C0085590,Catheter,Cui
+C0085590,"Catheter, device (physical object)",Cui
+C0085611,Atrial arrhythmia,Cui
+C0085611,Atrial arrhythmia (disorder),Cui
+C0085612,Ventricular arrhythmia,Cui
+C0085612,Ventricular arrhythmia (disorder),Cui
+C0085628,Stupor,Cui
+C0085628,Stuporous,Cui
+C0085628,"Mental status, stupor",Cui
+C0085628,Stupor (finding),Cui
+C0085639,Falls,Cui
+C0085639,Fall,Cui
+C0085639,Falls (finding),Cui
+C0085639,Fall (event),Cui
+C0085678,Nasogastric tube,Cui
+C0085678,NG - Nasogastric tube,Cui
+C0085678,NGT - Nasogastric tube,Cui
+C0085678,"Nasogastric tube, device (physical object)",Cui
+C0085678,"Nasogastric tube, device",Cui
+C0085862,Independence,Cui
+C0086035,Competence,Cui
+C0086035,Competence (finding),Cui
+C0086190,Drugs of abuse,Cui
+C0086190,Illegal drugs,Cui
+C0086190,Illegal drug,Cui
+C0086343,General medicine,Cui
+C0086343,General medicine (qualifier value),Cui
+C0086440,Antilipaemic agent,Cui
+C0086440,Antilipemic agent,Cui
+C0086440,Antilipemic agent (substance),Cui
+C0086440,Lipid lowering agent,Cui
+C0086440,Lipid lowering agents,Cui
+C0086582,Male,Cui
+C0086582,Male individual,Cui
+C0086582,M,Cui
+C0086582,Male structure (body structure),Cui
+C0086582,Male (finding),Cui
+C0086582,Male structure,Cui
+C0086692,"Neoplasm, benign",Cui
+C0086692,Benign neoplasm,Cui
+C0086692,"Tumor, benign",Cui
+C0086692,"Tumour, benign",Cui
+C0086692,"Unclassified tumor, benign",Cui
+C0086692,"Unclassified tumour, benign",Cui
+C0086692,Benign neoplastic disease,Cui
+C0086692,Benign tumor morphology,Cui
+C0086692,Benign tumour morphology,Cui
+C0086692,"Neoplasm, benign (morphologic abnormality)",Cui
+C0086692,Benign neoplastic disease (disorder),Cui
+C0086707,Nicotiana,Cui
+C0086707,Nicotiana (organism),Cui
+C0086715,Normal range,Cui
+C0086715,Normal range (qualifier value),Cui
+C0086741,Osmolality,Cui
+C0086741,Osmol,Cui
+C0086741,Osmolality (property),Cui
+C0086741,Osmolality (property) (qualifier value),Cui
+C0086741,Osmolality (observable entity),Cui
+C0087111,Therapeutic procedure,Cui
+C0087111,Therapeutic Procedures,Cui
+C0087111,Therapy,Cui
+C0087111,Therapies,Cui
+C0087111,Treatment,Cui
+C0087111,Treatments,Cui
+C0087111,Therapeutic procedure (procedure),Cui
+C0087111,Therapy (regime/therapy),Cui
+C0087130,Uncertain,Cui
+C0087130,Uncertain (qualifier value),Cui
+C0087130,Unsure,Cui
+C0101202,Lysine acetylsalicylate,Cui
+C0101202,Aspirin DL-lysine,Cui
+C0101202,Aspirin DL-lysine (substance),Cui
+C0101202,Acetylsalicylate DL-lysine,Cui
+C0149871,Deep vein thrombosis,Cui
+C0149871,Deep venous thrombosis,Cui
+C0149871,DVT - Deep vein thrombosis,Cui
+C0149871,Deep venous thrombosis (disorder),Cui
+C0150045,Urge urinary incontinence,Cui
+C0150045,Must urinate at once with urge,Cui
+C0150045,Lack of bladder control if desire resisted,Cui
+C0150045,Lack of bladder control if desire urgent,Cui
+C0150045,Urge incontinence of urine,Cui
+C0150045,Urge incontinence of urine (finding),Cui
+C0150055,Chronic pain,Cui
+C0150055,Chronic pain (finding),Cui
+C0150122,Active listening,Cui
+C0150122,Active listening (procedure),Cui
+C0150123,Activity care,Cui
+C0150123,Activity care (regime/therapy),Cui
+C0150158,Cardiac care,Cui
+C0150158,Cardiac care treatments and procedures,Cui
+C0150158,Cardiac care (regime/therapy),Cui
+C0150258,Incision care,Cui
+C0150258,Incision site care,Cui
+C0150258,Incision care (regime/therapy),Cui
+C0150270,Medication Management,Cui
+C0150270,Medication management,Cui
+C0150270,Medication actions,Cui
+C0150270,Drug administration,Cui
+C0150270,Procedure related to management of drug administration (procedure),Cui
+C0150270,Procedure related to management of drug administration,Cui
+C0150270,Manage medication administration,Cui
+C0150270,Management of drug regimen,Cui
+C0150270,Medication administration case management,Cui
+C0150270,Manage medication treatment,Cui
+C0150270,Mental Health @ None @ Medication Management @ None @ None @ None @ None,Cui
+C0150312,Present,Cui
+C0150312,Presence of,Cui
+C0150312,Presence,Cui
+C0150312,Present (qualifier value),Cui
+C0150397,Intermittent urethral catheterization,Cui
+C0150397,Intermittent urethral catheterisation,Cui
+C0150397,Urinary catheterization: intermittent,Cui
+C0150397,Intermittent urethral catheterization (procedure),Cui
+C0150397,In-out urethral catheterization,Cui
+C0150397,In-out urethral catheterisation,Cui
+C0150399,Urinary incontinence care,Cui
+C0150399,Urinary incontinence care (regime/therapy),Cui
+C0150411,Analysis of arterial blood gases and pH,Cui
+C0150411,"Blood gases, arterial measurement",Cui
+C0150411,ABGs measurement,Cui
+C0150411,"Gases, arterial measurement",Cui
+C0150411,ABG - Arterial blood gas analysis,Cui
+C0150411,Arterial blood gas analysis,Cui
+C0150411,Arterial blood gases,Cui
+C0150411,Analysis of arterial blood gases and pH (procedure),Cui
+C0150411,"Blood gases, arterial measurement (procedure)",Cui
+C0150479,Blood gas,Cui
+C0150479,Blood gas (substance),Cui
+C0150598,Goal setting,Cui
+C0150598,Goal setting (qualifier value),Cui
+C0150647,Intradermal,Cui
+C0150866,Biopsy of skin (procedure),Cui
+C0150866,Biopsy Procedures on the Skin,Cui
+C0150866,Biopsy of skin,Cui
+C0150866,Skin biopsy,Cui
+C0151435,Enteropathic arthritis,Cui
+C0151435,Enteropathic arthritis (disorder),Cui
+C0151465,Renal abscess,Cui
+C0151465,Renal abscess (disorder),Cui
+C0151467,Addisonian crisis,Cui
+C0151467,Acute adrenal insufficiency,Cui
+C0151467,Acute adrenocortical insufficiency,Cui
+C0151467,Adrenal crisis,Cui
+C0151467,Severe adrenal insufficiency,Cui
+C0151467,Adrenocortical crisis,Cui
+C0151467,Acute adrenal failure,Cui
+C0151467,Acute adrenal insufficiency (disorder),Cui
+C0151467,Severe adrenal insufficiency (disorder),Cui
+C0151945,Thrombosis of cerebral veins,Cui
+C0151945,Cerebral vein thrombosis,Cui
+C0151945,Cerebral venous thrombosis,Cui
+C0151945,Thrombosis of cerebral veins (disorder),Cui
+C0151990,Urinary casts,Cui
+C0151990,Cylindruria,Cui
+C0151990,Renal casts,Cui
+C0151990,Urinary casts (finding),Cui
+C0152158,Failure of lactation,Cui
+C0152158,Absence of lactation,Cui
+C0152158,Agalactia,Cui
+C0152158,Not producing any milk,Cui
+C0152158,Failed lactation,Cui
+C0152158,Failure of lactation (disorder),Cui
+C0152256,Disuse osteoporosis,Cui
+C0152256,Disuse atrophy of bone,Cui
+C0152256,Disuse osteoporosis (disorder),Cui
+C0152320,Structure of body of corpus callosum,Cui
+C0152320,Body of corpus callosum,Cui
+C0152320,Structure of body of corpus callosum (body structure),Cui
+C0152517,Viral gastroenteritis,Cui
+C0152517,Viral diarrhea,Cui
+C0152517,Viral diarrhoea,Cui
+C0152517,Viral vomiting,Cui
+C0152517,Viral gastroenteritis (disorder),Cui
+C0153252,Systemic candidiasis,Cui
+C0153252,Disseminated candidiasis,Cui
+C0153252,Disseminated candidosis,Cui
+C0153252,Disseminated candida,Cui
+C0153252,Disseminated candidiasis (disorder),Cui
+C0154251,Disorder of lipid metabolism,Cui
+C0154251,Lipid metabolism disorder,Cui
+C0154251,Disorder of lipid metabolism (disorder),Cui
+C0155862,Streptococcal pneumonia,Cui
+C0155862,Pneumococcal pneumonia,Cui
+C0155862,Pneumonia caused by Streptococcus,Cui
+C0155862,Pneumonia caused by Streptococcus (disorder),Cui
+C0155862,Pneumococcal pneumonia (disorder),Cui
+C0156372,Asherman syndrome,Cui
+C0156372,Asherman's syndrome,Cui
+C0156372,Traumatic intrauterine synechiae syndrome,Cui
+C0156372,Asherman syndrome (disorder),Cui
+C0162297,Respiratory arrest,Cui
+C0162297,Respiratory arrest (disorder),Cui
+C0162323,Polyarthritis,Cui
+C0162323,Inflammatory polyarthropathy,Cui
+C0162323,Inflammatory arthritis of multiple joints,Cui
+C0162323,Inflammatory polyarthropathy (disorder),Cui
+C0162340,Understanding,Cui
+C0162340,UNDERSTANDS,Cui
+C0162340,Understood,Cui
+C0162340,"Understanding, function (observable entity)",Cui
+C0162340,"Understanding, function",Cui
+C0162425,Intention,Cui
+C0162425,Intention - attribute (attribute),Cui
+C0162425,Intention - attribute,Cui
+C0162534,Prion disease,Cui
+C0162534,Transmissible spongiform encephalopathy,Cui
+C0162534,Prion disease (disorder),Cui
+C0162791,Guidelines,Cui
+C0171406,Ubiquinone reductase,Cui
+C0171406,NADH:ubiquinone reductase,Cui
+C0171406,Complex I dehydrogenase,Cui
+C0171406,Type I dehydrogenase,Cui
+C0171406,NADH dehydrogenase (ubiquinon),Cui
+C0171406,NADH-CoQ - Nicotinamide adenine dinucleotide reduced form coenzyme Q reductase,Cui
+C0171406,Nicotinamide adenine dinucleotide reduced form coenzyme Q reductase,Cui
+C0171406,Reduced nicotinamide adenine dinucleotide dehydrogenase (ubiquinon),Cui
+C0171406,Reduced nicotinamide adenine dinucleotide dehydrogenase (ubiquinon) (substance),Cui
+C0175673,Emergency (qualifier value),Cui
+C0175673,Emergency,Cui
+C0175676,Echography,Cui
+C0175718,Bone nail,Cui
+C0175718,Bone pin,Cui
+C0175718,Pins,Cui
+C0175718,Pin,Cui
+C0175718,"Bone pin, device (physical object)",Cui
+C0175718,"Bone pin, device",Cui
+C0178587,Density,Cui
+C0178587,DEN,Cui
+C0178587,Density (qualifier value),Cui
+C0178587,Mass to volume ratio,Cui
+C0178657,Reiterated gene,Cui
+C0178657,Reiterated gene (substance),Cui
+C0178916,Care plan,Cui
+C0178916,Plan of care,Cui
+C0178916,Care plan (record artifact),Cui
+C0179038,"Analyzer, device",Cui
+C0179038,Analyzer,Cui
+C0179038,Analysers,Cui
+C0179038,Analyser,Cui
+C0179038,"Analyzer, device (physical object)",Cui
+C0179199,Balance,Cui
+C0179199,Balance (physical object),Cui
+C0179732,"Pulmonary artery catheter, oximetric",Cui
+C0179732,"Pulmonary artery catheter, oximetric (physical object)",Cui
+C0179790,Pulmonary artery flotation catheter,Cui
+C0179790,Swan-Ganz catheter,Cui
+C0179790,PAFC - Pulmonary artery flotation catheter,Cui
+C0179790,Pulmonary artery catheter,Cui
+C0179790,Pulmonary artery catheter (physical object),Cui
+C0179790,Pulmonary artery flotation catheter (physical object),Cui
+C0179790,PA catheter,Cui
+C0179800,Urethral catheter,Cui
+C0179800,"Urethral catheter, device (physical object)",Cui
+C0179800,"Urethral catheter, device",Cui
+C0180275,Flexible cystoscope,Cui
+C0180275,Fiberoptic cystoscope,Cui
+C0180275,Fibreoptic cystoscope,Cui
+C0180275,Flexible cystoscope (physical object),Cui
+C0181094,Suturing guide,Cui
+C0181094,Suturing guide (physical object),Cui
+C0181633,Light source,Cui
+C0181633,Light source (physical object),Cui
+C0181939,Nasogastric tube holder,Cui
+C0181939,Nasogastric tube holder (physical object),Cui
+C0182273,Penile tumescence monitor,Cui
+C0182273,"Penile tumescence monitor, device (physical object)",Cui
+C0182273,"Penile tumescence monitor, device",Cui
+C0183294,Sigmoidoscope,Cui
+C0183294,Sigmoidoscope (physical object),Cui
+C0183441,Spirometer,Cui
+C0183441,Spirometer (physical object),Cui
+C0184511,Improved,Cui
+C0184511,Improves,Cui
+C0184511,Improved (qualifier value),Cui
+C0184573,Cast care: maintenance,Cui
+C0184573,Cast care,Cui
+C0184573,Cast care treatments and procedures,Cui
+C0184573,Cast care (regime/therapy),Cui
+C0184573,Maintenance of cast,Cui
+C0184643,Mental health care,Cui
+C0184643,Mental health care type elements,Cui
+C0184643,Mental health care (regime/therapy),Cui
+C0184661,Procedure,Cui
+C0184661,{Procedure},Cui
+C0184661,Procedure (procedure),Cui
+C0184813,Quality of care procedure,Cui
+C0184813,"Medical evaluation, quality of care",Cui
+C0184813,Quality of care procedure (procedure),Cui
+C0184898,Surgical incisions,Cui
+C0184898,Surgical incision,Cui
+C0184898,Incision,Cui
+C0184898,Incisions,Cui
+C0184898,Incision - attribute (attribute),Cui
+C0184898,Incision - attribute,Cui
+C0184898,Incision (procedure),Cui
+C0185115,Extraction,Cui
+C0185115,Removal,Cui
+C0185115,Extraction - action,Cui
+C0185115,Extraction - action (qualifier value),Cui
+C0185115,Extraction (procedure),Cui
+C0185117,Expression (procedure),Cui
+C0185117,Expression,Cui
+C0185117,Expression - action,Cui
+C0185117,Expression - action (qualifier value),Cui
+C0189477,Thoracentesis,Cui
+C0189477,Pleurocentesis,Cui
+C0189477,Chest aspiration,Cui
+C0189477,Pleural aspiration,Cui
+C0189477,Thoracic paracentesis,Cui
+C0189477,Pleural tap,Cui
+C0189477,Thoracocentesis,Cui
+C0189477,Pleural cavity tap,Cui
+C0189477,Thoracentesis (procedure),Cui
+C0189586,Puncture of artery (procedure),Cui
+C0189586,Puncture of artery,Cui
+C0189586,Arterial puncture,Cui
+C0189586,Arterial perforation,Cui
+C0191321,Punch biopsy of skin (procedure),Cui
+C0191321,Punch biopsy of skin,Cui
+C0192919,Sigmoidoscopy with biopsy,Cui
+C0192919,Sigmoidoscopy and biopsy,Cui
+C0192919,Endoscopic biopsy of sigmoid colon,Cui
+C0192919,Sigmoidoscopy with biopsy (procedure),Cui
+C0193062,Excision Procedures on the Rectum,Cui
+C0193062,Proctectomy,Cui
+C0193062,Resection of rectum,Cui
+C0193062,Removal of rectum,Cui
+C0193062,Excision of rectum,Cui
+C0193062,Resection of rectum (procedure),Cui
+C0194053,Kidney operation,Cui
+C0194053,Renal operation,Cui
+C0194053,Surgical Procedures on the Kidney,Cui
+C0194053,Kidney operation (procedure),Cui
+C0195324,Conization,Cui
+C0195324,Conization of uterine cervix,Cui
+C0195324,Conisation of uterine cervix,Cui
+C0195324,Cone biopsy of cervix,Cui
+C0195324,Cone biopsy,Cui
+C0195324,Cone biopsy of cervix (procedure),Cui
+C0195324,Cone biopsy (procedure),Cui
+C0198497,Abdominal paracentesis,Cui
+C0198497,Peritoneocentesis,Cui
+C0198497,Abdominal tap,Cui
+C0198497,Abdominocentesis,Cui
+C0198497,Percutaneous abdominal paracentesis,Cui
+C0198497,Celiocentesis,Cui
+C0198497,Aspiration of ascites,Cui
+C0198497,Ascites tap,Cui
+C0198497,Intraperitoneal fluid aspiration,Cui
+C0198497,Abdominal paracentesis (procedure),Cui
+C0198497,Coeliocentesis,Cui
+C0199168,Medical service,Cui
+C0199168,Medical service (procedure),Cui
+C0199176,Prophylactic treatment,Cui
+C0199176,Preventive treatment,Cui
+C0199176,Prevention,Cui
+C0199176,Prophylaxis,Cui
+C0199176,Preventive procedure,Cui
+C0199176,Prophylaxis - action,Cui
+C0199176,Prophylaxis - procedure intent (qualifier value),Cui
+C0199176,Prophylaxis - intent,Cui
+C0199176,Preventative treatment,Cui
+C0199176,Preventive procedure (procedure),Cui
+C0199176,Prophylaxis - procedure intent,Cui
+C0199182,History taking,Cui
+C0199182,Clinical interview,Cui
+C0199182,Taking health history,Cui
+C0199182,"History taking, health",Cui
+C0199182,History taking (procedure),Cui
+C0199230,Screening for cancer,Cui
+C0199230,Cancer screening,Cui
+C0199230,Screening for malignant neoplasm,Cui
+C0199230,Screening for malignant neoplastic disease,Cui
+C0199230,Screening for malignant neoplastic disease (procedure),Cui
+C0199231,Venereal disease screening,Cui
+C0199231,VD- Venereal disease screening,Cui
+C0199231,Venereal disease screening (procedure),Cui
+C0200045,Manual pelvic examination (procedure),Cui
+C0200045,Manual pelvic examination,Cui
+C0200045,PELVIC EXAMINATION,Cui
+C0200045,Pelvic examination,Cui
+C0200045,Pelvic exam,Cui
+C0200045,Pelvic examination (List separately in addition to code for primary procedure),Cui
+C0200345,Specimen collection,Cui
+C0200345,Specimen collection procedure (observable entity),Cui
+C0200345,Specimen collection procedure,Cui
+C0200345,Specimen collection (procedure),Cui
+C0200642,Platelet estimate,Cui
+C0200642,Platelet estimate (procedure),Cui
+C0201888,Angiotensin converting enzyme measurement,Cui
+C0201888,ANGIOTENSIN I-CONVERTING ENZYME,Cui
+C0201888,ACE measurement,Cui
+C0201888,Angiotensin-I-converting enzyme measurement,Cui
+C0201888,Peptidyl dipeptidase A measurement,Cui
+C0201888,Angiotensin I - converting enzyme (ACE),Cui
+C0201888,Measurement of angiotensin I-converting enzyme (ACE),Cui
+C0201888,Peptidyl dipeptidase A measurement (procedure),Cui
+C0201888,Angiotensin converting enzyme measurement (procedure),Cui
+C0203378,Three dimensional echocardiography,Cui
+C0203378,Three dimensional ultrasound imaging of heart,Cui
+C0203378,Three dimensional ultrasound imaging of heart (procedure),Cui
+C0203379,Four dimensional echocardiography,Cui
+C0203379,Four dimensional ultrasound imaging of heart,Cui
+C0203379,Four dimensional ultrasound imaging of heart (procedure),Cui
+C0203668,Radioisotope scan of bone,Cui
+C0203668,Bone imaging,Cui
+C0203668,Bone scan,Cui
+C0203668,Bone Scans,Cui
+C0203668,Isotope bone scan,Cui
+C0203668,Radioisotope scan of bone (procedure),Cui
+C0204819,Insertion of nasogastric tube,Cui
+C0204819,Putting down nasogastric tube,Cui
+C0204819,Introducing nasogastric tube,Cui
+C0204819,Insertion of nasogastric tube (procedure),Cui
+C0204854,Arthrocentesis,Cui
+C0204854,Puncture of joint,Cui
+C0204854,Tap of joint,Cui
+C0204854,Aspiration of joint,Cui
+C0204854,Arthrocentesis (procedure),Cui
+C0204854,Puncture of joint (procedure),Cui
+C0204977,Home care of patient,Cui
+C0204977,Home care of patient (regime/therapy),Cui
+C0205100,Peripheral,Cui
+C0205100,Peripheral (qualifier value),Cui
+C0205122,Segmental,Cui
+C0205122,Segmental (qualifier value),Cui
+C0205125,Deep (qualifier value),Cui
+C0205125,Deep,Cui
+C0205125,Depth,Cui
+C0205125,With depth,Cui
+C0205125,Has depth,Cui
+C0205125,Depth (attribute),Cui
+C0205125,Depth (qualifier value),Cui
+C0205127,Longitudinal,Cui
+C0205127,Longitudinal (qualifier value),Cui
+C0205146,Area,Cui
+C0205146,Area (qualifier value),Cui
+C0205147,Regional,Cui
+C0205147,"Regional, NOS",Cui
+C0205147,Region,Cui
+C0205147,Regional (qualifier value),Cui
+C0205147,Region (attribute),Cui
+C0205161,Abnormal,Cui
+C0205161,Abnormal (qualifier value),Cui
+C0205191,Chronic,Cui
+C0205191,Chronic (qualifier value),Cui
+C0205191,Chronic course - prolonged duration,Cui
+C0205197,Complete,Cui
+C0205197,Completed,Cui
+C0205197,Completely,Cui
+C0205197,Complete (qualifier value),Cui
+C0205208,Solid,Cui
+C0205208,Solid (state of matter),Cui
+C0205208,Solid - descriptor,Cui
+C0205208,Solid (qualifier value),Cui
+C0205210,Clinical,Cui
+C0205210,Clinical (qualifier value),Cui
+C0205214,Common (qualifier value),Cui
+C0205214,Common,Cui
+C0205216,Decreased,Cui
+C0205216,Decreased by,Cui
+C0205216,Diminished,Cui
+C0205216,Decreased (qualifier value),Cui
+C0205221,Disseminated,Cui
+C0205221,Disseminated (qualifier value),Cui
+C0205224,Essential,Cui
+C0205224,Essential (qualifier value),Cui
+C0205229,Expanding,Cui
+C0205229,Expanded,Cui
+C0205229,Expanding (qualifier value),Cui
+C0205246,Generalized,Cui
+C0205246,Generalised,Cui
+C0205246,General,Cui
+C0205246,Global,Cui
+C0205246,Generalized (qualifier value),Cui
+C0205265,Initially,Cui
+C0205265,Initial,Cui
+C0205265,Initial (qualifier value),Cui
+C0205266,Intact,Cui
+C0205266,Integrity of,Cui
+C0205266,Intact (qualifier value),Cui
+C0205276,Local,Cui
+C0205276,Local (qualifier value),Cui
+C0205303,Non-invasive,Cui
+C0205303,Non-invasive (qualifier value),Cui
+C0205360,Stable status,Cui
+C0205360,Stable,Cui
+C0205360,Stable (qualifier value),Cui
+C0205360,Stability,Cui
+C0205369,Specific (qualifier value),Cui
+C0205369,Specific,Cui
+C0205369,Specified,Cui
+C0205370,Unspecified,Cui
+C0205370,Non-specific,Cui
+C0205370,Non-specified,Cui
+C0205370,Non-specific (qualifier value),Cui
+C0205370,Not specified,Cui
+C0205396,Identified,Cui
+C0205396,identified,Cui
+C0205396,Identification,Cui
+C0205396,Discernible,Cui
+C0205396,Identifiable,Cui
+C0205396,Identified (qualifier value),Cui
+C0205404,Serious,Cui
+C0205404,Serious (qualifier value),Cui
+C0205415,Balanced (qualifier value),Cui
+C0205415,Balanced,Cui
+C0205415,Balance,Cui
+C0205423,Certain (qualifier value),Cui
+C0205423,Certain,Cui
+C0205423,Certainty,Cui
+C0205423,Certainty (attribute),Cui
+C0205460,Biological,Cui
+C0205460,Biologic,Cui
+C0205460,Biologic (qualifier value),Cui
+C0205476,Medical,Cui
+C0205476,Medical (qualifier value),Cui
+C0205478,Oncologic,Cui
+C0205478,Oncologic (qualifier value),Cui
+C0205485,Physical,Cui
+C0205485,Physical (qualifier value),Cui
+C0205486,Psychologic,Cui
+C0205486,Psychological,Cui
+C0205486,Psychologic (qualifier value),Cui
+C0205487,Psychiatric,Cui
+C0205487,Psychiatric (qualifier value),Cui
+C0205488,Hematologic,Cui
+C0205488,Haematologic,Cui
+C0205488,Hematologic (qualifier value),Cui
+C0205489,Dermatologic,Cui
+C0205489,Dermatologic (qualifier value),Cui
+C0205494,Neurologic (qualifier value),Cui
+C0205494,Neurologic,Cui
+C0205494,Neurological,Cui
+C0205547,Routine,Cui
+C0205547,Routine (qualifier value),Cui
+C0205555,Special,Cui
+C0205555,Special (qualifier value),Cui
+C0205615,Well differentiated,Cui
+C0205615,Differentiated,Cui
+C0205615,Well differentiated (qualifier value),Cui
+C0205618,Undifferentiated,Cui
+C0205618,Anaplastic,Cui
+C0205618,Undifferentiated (qualifier value),Cui
+C0205789,Intramuscular hemangioma,Cui
+C0205789,Intramuscular haemangioma,Cui
+C0205789,Intramuscular hemangioma (disorder),Cui
+C0205789,Intramuscular hemangioma (morphologic abnormality),Cui
+C0205789,Intramuscular angioma,Cui
+C0206064,Microvascular angina,Cui
+C0206064,Chest pain with normal coronary angiography,Cui
+C0206064,Cardiac syndrome X,Cui
+C0206064,Coronary small artery disease,Cui
+C0206064,Cardiac syndrome X (finding),Cui
+C0206064,Coronary microvascular disease,Cui
+C0206117,Gap junction,Cui
+C0206117,Nexus,Cui
+C0206117,Gap junction (cell structure),Cui
+C0206737,Intradermal nevus,Cui
+C0206737,Intradermal naevus,Cui
+C0206737,Dermal nevus,Cui
+C0206737,Dermal naevus,Cui
+C0206737,Dermal cellular nevus,Cui
+C0206737,Dermal cellular naevus,Cui
+C0206737,Cellular nevus,Cui
+C0206737,Cellular naevus,Cui
+C0206737,IDN - Intradermal nevus,Cui
+C0206737,IDN - Intradermal naevus,Cui
+C0206737,Intradermal melanocytic nevus,Cui
+C0206737,Intradermal melanocytic naevus,Cui
+C0206737,Intradermal nevus (morphologic abnormality),Cui
+C0206737,Dermal cellular nevus (disorder),Cui
+C0220781,Anabolism,Cui
+C0220781,Biosynthesis,Cui
+C0220781,"Anabolism, function (observable entity)",Cui
+C0220781,"Anabolism, function",Cui
+C0220825,Evaluation,Cui
+C0220825,Investigation,Cui
+C0220908,Screening procedure,Cui
+C0220908,Screening procedures,Cui
+C0220908,Health screening,Cui
+C0220908,Screening,Cui
+C0220908,Screening procedure (procedure),Cui
+C0220931,Training,Cui
+C0220931,Functional training (procedure),Cui
+C0220931,Functional training,Cui
+C0220982,Ketoacidosis,Cui
+C0220982,Ketoacidosis (disorder),Cui
+C0220998,Hypothalamic hypothyroidism,Cui
+C0220998,Hypothyroidism due to TRH deficiency,Cui
+C0220998,Tertiary hypothyroidism,Cui
+C0220998,Hypothalamic hypothyroidism (disorder),Cui
+C0221082,Surgical complication,Cui
+C0221099,Impaired,Cui
+C0221099,Impaired (qualifier value),Cui
+C0221198,Lesion,Cui
+C0221198,Lesion (morphologic abnormality),Cui
+C0221423,Illness (finding),Cui
+C0221423,Illness,Cui
+C0221423,Sickness,Cui
+C0221457,Teacher,Cui
+C0221457,Teacher (occupation),Cui
+C0221464,Arterial,Cui
+C0222331,Subcutaneous fat,Cui
+C0222331,Subcutaneous adipose tissue,Cui
+C0222331,Panniculus adiposus,Cui
+C0222331,Subcutaneous fatty tissue,Cui
+C0222331,Structure of subcutaneous fatty tissue (body structure),Cui
+C0222331,Structure of subcutaneous fatty tissue,Cui
+C0222661,Compact bone,Cui
+C0222661,Compact bone structure (body structure),Cui
+C0222661,Compact bone structure,Cui
+C0224888,Structure of flexor pollicis longus muscle tendon sheath,Cui
+C0224888,Flexor pollicis longus muscle tendon sheath,Cui
+C0224888,Radial bursa,Cui
+C0224888,Structure of flexor pollicis longus muscle tendon sheath (body structure),Cui
+C0225317,Soft tissue,Cui
+C0225317,Soft Tissue,Cui
+C0225317,XXX>Soft tissue,Cui
+C0225317,Structure of soft tissue (body structure),Cui
+C0225317,Structure of soft tissue,Cui
+C0225317,Soft tissue (navigational concept),Cui
+C0225705,Bronchopulmonary segment,Cui
+C0225705,Segment of lung,Cui
+C0225705,BPS - Bronchopulmonary segment,Cui
+C0225705,Bronchopulmonary segment structure (body structure),Cui
+C0225705,Bronchopulmonary segment structure,Cui
+C0225778,Pleural fluid,Cui
+C0225778,Pleural fluid (substance),Cui
+C0225778,Plr fld,Cui
+C0226717,Structure of suprarenal vein,Cui
+C0226717,Adrenal vein,Cui
+C0226717,Suprarenal vein,Cui
+C0226717,Structure of suprarenal vein (body structure),Cui
+C0226895,Structure of rima oris,Cui
+C0226895,Oral fissure,Cui
+C0226895,Rima oris,Cui
+C0226895,Structure of rima oris (body structure),Cui
+C0226896,Oral cavity,Cui
+C0226896,Mouth,Cui
+C0226896,Buccal cavity,Cui
+C0226896,Cavitas oris,Cui
+C0226896,Oral cavity structure,Cui
+C0226896,Oral,Cui
+C0226896,Oral cavity structure (body structure),Cui
+C0227230,Body of stomach,Cui
+C0227230,Gastric corpus,Cui
+C0227230,Gastric corpus structure (body structure),Cui
+C0227230,Gastric corpus structure,Cui
+C0227622,Structure of renal segment,Cui
+C0227622,Renal segment,Cui
+C0227622,Structure of renal segment (body structure),Cui
+C0227791,Vaginal discharge,Cui
+C0227791,Vaginal discharge (finding),Cui
+C0227813,Body of uterus,Cui
+C0227813,Corpus uteri,Cui
+C0227813,Body of uterus structure (body structure),Cui
+C0227813,Body of uterus structure,Cui
+C0227936,Body of penis,Cui
+C0227936,Corpus of penis,Cui
+C0227936,Corpus penis,Cui
+C0227936,Shaft of penis,Cui
+C0227936,Corpus penis structure (body structure),Cui
+C0227936,Corpus penis structure,Cui
+C0227958,Structure of base of prostate,Cui
+C0227958,Base of prostate,Cui
+C0227958,Structure of base of prostate (body structure),Cui
+C0228186,Structure of longitudinal cerebral fissure,Cui
+C0228186,Longitudinal cerebral fissure,Cui
+C0228186,Interhemispheric fissure,Cui
+C0228186,Structure of longitudinal cerebral fissure (body structure),Cui
+C0228258,Structure of Reil's limiting sulcus,Cui
+C0228258,Structure of Reil limiting sulcus,Cui
+C0228258,Circular sulcus,Cui
+C0228258,Sulcus circularis insulae,Cui
+C0228258,Reil's limiting sulcus,Cui
+C0228258,Structure of Reil's limiting sulcus (body structure),Cui
+C0228329,Medial dorsal nucleus,Cui
+C0228329,Dorsomedial nucleus of thalamus,Cui
+C0228329,Nucleus medialis dorsalis,Cui
+C0228329,Structure of dorsomedial nucleus of thalamus (body structure),Cui
+C0228329,Structure of dorsomedial nucleus of thalamus,Cui
+C0229525,Endocrine cell,Cui
+C0229525,Endocrine cell (cell),Cui
+C0230984,Structure of placental membrane,Cui
+C0230984,Placental membrane,Cui
+C0230984,Structure of placental membrane (body structure),Cui
+C0231170,Disability,Cui
+C0231170,Disability (finding),Cui
+C0231242,Complicated,Cui
+C0231242,Complicated (qualifier value),Cui
+C0231369,Total self-care deficit,Cui
+C0231369,Self-care deficit,Cui
+C0231369,Total self-care deficit (finding),Cui
+C0231529,Tenalgia,Cui
+C0231529,Tendon pain,Cui
+C0231529,Tenodynia,Cui
+C0231529,Tenalgia (finding),Cui
+C0231686,Unsteady gait,Cui
+C0231686,Disequilibrium when walking,Cui
+C0231686,Instability of gait,Cui
+C0231686,Unstable when walking,Cui
+C0231686,Unsteady when walking,Cui
+C0231686,Unsteady when walking (finding),Cui
+C0231807,Dyspnea on exertion,Cui
+C0231807,Dyspnoea on exertion,Cui
+C0231807,Exertional dyspnea,Cui
+C0231807,Exertional dyspnoea,Cui
+C0231807,Breathlessness on exertion,Cui
+C0231807,SOBOE - Shortness of breath on exertion,Cui
+C0231807,Dyspnea on effort,Cui
+C0231807,Dyspnoea on effort,Cui
+C0231807,Short of breath on exertion,Cui
+C0231807,Dyspnea on exertion (finding),Cui
+C0231832,Respiratory rate,Cui
+C0231832,Breathing rate,Cui
+C0231832,RR - Respiratory rate,Cui
+C0231832,Respiration rate,Cui
+C0231832,Rate of respiration,Cui
+C0231832,Respiratory,Cui
+C0231832,BR - Breathing rate,Cui
+C0231832,Respiratory frequency,Cui
+C0231832,Respiratory rate (observable entity),Cui
+C0231832,Breath rate,Cui
+C0231832,Resp,Cui
+C0232495,Lower abdominal pain,Cui
+C0232495,Lower abdominal pain (finding),Cui
+C0232939,Primary physiologic amenorrhea,Cui
+C0232939,Primary physiologic amenorrhoea,Cui
+C0232939,Primary amenorrhea,Cui
+C0232939,Primary amenorrhoea,Cui
+C0232939,Primary physiologic amenorrhea (finding),Cui
+C0232939,Primary amenorrhea (finding),Cui
+C0233256,Fetal malpresentation,Cui
+C0233256,Foetal malpresentation,Cui
+C0233256,Abnormal fetal presentation,Cui
+C0233256,Abnormal foetal presentation,Cui
+C0233256,Malpresentation of fetus,Cui
+C0233256,Fetal malpresentation (disorder),Cui
+C0233256,Abnormal fetal presentation (finding),Cui
+C0233269,Face presentation of fetus,Cui
+C0233269,Face presentation of foetus,Cui
+C0233269,Face presentation,Cui
+C0233269,Face presentation of fetus (disorder),Cui
+C0233302,Funic presentation,Cui
+C0233302,Presentation of cord,Cui
+C0233302,Presentation of cord (disorder),Cui
+C0233302,Funic presentation (finding),Cui
+C0233471,Flat affect,Cui
+C0233471,Flat affect (finding),Cui
+C0233542,Family conflict,Cui
+C0233542,Family conflict (finding),Cui
+C0233849,Personality traits,Cui
+C0233849,Character trait observations,Cui
+C0233849,Character trait finding (finding),Cui
+C0233849,Character trait finding,Cui
+C0233849,Personality finding,Cui
+C0234225,Pain absent,Cui
+C0234225,No pain,Cui
+C0234225,No pain (situation),Cui
+C0234421,Consciousness,Cui
+C0235660,Galactorrhea not associated with childbirth,Cui
+C0235660,Galactorrhoea not associated with childbirth,Cui
+C0235660,Milk from non-pregnant breast,Cui
+C0235660,Inappropriate lactation,Cui
+C0235660,Inappropriate production of milk,Cui
+C0235660,Galactorrhea due to non-obstetric cause,Cui
+C0235660,Galactorrhoea due to non-obstetric cause,Cui
+C0235660,Galactorrhea not associated with childbirth (disorder),Cui
+C0235660,Galactorrhea due to non-obstetric cause (disorder),Cui
+C0237102,Role change,Cui
+C0237102,Role change (finding),Cui
+C0237401,Individual,Cui
+C0239598,Swelling of finger,Cui
+C0239598,Swollen finger,Cui
+C0239598,Swelling of finger (finding),Cui
+C0239937,Microscopic hematuria,Cui
+C0239937,Microscopic haematuria,Cui
+C0239937,Microscopic hematuria (disorder),Cui
+C0240211,Lip swelling,Cui
+C0240211,Lip swelling (finding),Cui
+C0240412,Intramuscular hematoma,Cui
+C0240412,Intramuscular haematoma,Cui
+C0240412,Intramuscular hematoma (disorder),Cui
+C0242350,Erectile dysfunction,Cui
+C0242350,Male erectile disorder,Cui
+C0242350,Failure of erection,Cui
+C0242350,Erectile dysfunction (disorder),Cui
+C0242479,Interdisciplinary,Cui
+C0242485,Measurement,Cui
+C0242485,Measure,Cui
+C0242485,Measurement technique,Cui
+C0242485,Measurement technique (qualifier value),Cui
+C0242485,Measurement - action,Cui
+C0242485,Measurement - action (qualifier value),Cui
+C0242485,Measurement procedure,Cui
+C0242485,Measurement procedure (procedure),Cui
+C0242656,Disease progression,Cui
+C0242656,Course of illness,Cui
+C0242656,Course of disorder,Cui
+C0242656,Course of illness (attribute),Cui
+C0242785,Drug interaction with food,Cui
+C0242785,Food interaction with drug,Cui
+C0242785,Medication interaction with food,Cui
+C0242785,Drug interaction with food (finding),Cui
+C0243026,Sepsis,Cui
+C0243026,Septicemia,Cui
+C0243026,Systemic infection,Cui
+C0243026,Sepsis (disorder),Cui
+C0243095,Finding,Cui
+C0243095,Find,Cui
+C0260662,Hearing problem,Cui
+C0260662,Hearing problem (finding),Cui
+C0262655,Recurrent urinary tract infection,Cui
+C0262655,Recurrent UTI - urinary tract infection,Cui
+C0262655,Recurrent urinary tract infection (disorder),Cui
+C0263109,Loin abscess,Cui
+C0263109,Abscess of groin,Cui
+C0263109,Groin abscess,Cui
+C0263109,Abscess of groin (disorder),Cui
+C0263109,Loin abscess (disorder),Cui
+C0263933,Achilles tendinitis,Cui
+C0263933,Achilles tendonitis,Cui
+C0263933,Achilles tendinitis (disorder),Cui
+C0264886,Conduction disorder of the heart,Cui
+C0264886,Disorder of heart conduction,Cui
+C0264886,Conduction disorder of the heart (disorder),Cui
+C0266781,Abnormal amniotic fluid,Cui
+C0266781,Amniotic fluid abnormal,Cui
+C0266781,Amniotic fluid abnormal (finding),Cui
+C0266798,Compression of umbilical cord,Cui
+C0266798,Compression of umbilical cord (disorder),Cui
+C0266807,Acute gastrointestinal hemorrhage,Cui
+C0266807,Acute gastrointestinal haemorrhage,Cui
+C0266807,Acute gastrointestinal bleeding,Cui
+C0266807,Acute GI bleeding,Cui
+C0266807,Acute GI hemorrhage,Cui
+C0266807,Acute GI haemorrhage,Cui
+C0266807,Acute gastrointestinal hemorrhage (disorder),Cui
+C0267792,Hepatobiliary disorder,Cui
+C0267792,Disorder of liver and/or biliary tract,Cui
+C0267792,Disorder of liver and/or biliary tract (disorder),Cui
+C0267792,Disease of liver and biliary tract,Cui
+C0268009,Hyperosmolality,Cui
+C0268009,Hyperosmolality syndrome,Cui
+C0268009,Hypertonic disorder,Cui
+C0268009,Hyperosmolality (disorder),Cui
+C0268358,"Osteogenesis imperfecta, dominant perinatal lethal",Cui
+C0268358,Neonatal lethal osteogenesis imperfecta congenita,Cui
+C0268358,"Osteogenesis imperfecta type II, dominant form",Cui
+C0268358,Osteogenesis imperfecta type II,Cui
+C0268358,"Osteogenesis imperfecta, type II",Cui
+C0268358,"Osteogenesis imperfecta, neonatal lethal",Cui
+C0268358,"Osteogenesis imperfecta, perinatal lethal",Cui
+C0268358,Osteogenesis imperfecta congenita neonatal lethal form,Cui
+C0268358,Osteogenesis imperfecta type IIA,Cui
+C0268358,Lethal osteogenesis imperfecta,Cui
+C0268358,"Osteogenesis imperfecta, dominant perinatal lethal (disorder)",Cui
+C0268358,Osteogenesis imperfecta type II (disorder),Cui
+C0268358,Osteogenesis imperfecta type IIA (disorder),Cui
+C0269995,Galactorrhea associated with childbirth,Cui
+C0269995,Galactorrhoea associated with childbirth,Cui
+C0269995,Increased puerperal lactation,Cui
+C0269995,Persistent secretion of milk associated with childbirth,Cui
+C0269995,Polygalactia,Cui
+C0269995,Increased postpartum lactation,Cui
+C0269995,Galactorrhea associated with childbirth (disorder),Cui
+C0269995,Polygalactia (disorder),Cui
+C0270697,Post-lumbar puncture headache,Cui
+C0270697,Headache following lumbar puncture,Cui
+C0270697,Lumbar puncture headache,Cui
+C0270697,Postspinal headache,Cui
+C0270697,Spinal headache,Cui
+C0270697,Headache following lumbar puncture (disorder),Cui
+C0270724,Infantile neuroaxonal dystrophy,Cui
+C0270724,Spastic amaurotic axonal idiocy,Cui
+C0270724,Seitelberger's disease,Cui
+C0270724,Seitelberger disease,Cui
+C0270724,INAD - Infantile neuroaxonal dystrophy,Cui
+C0270724,Infantile neuroaxonal dystrophy (disorder),Cui
+C0270736,Essential tremor,Cui
+C0270736,Essential tremor (disorder),Cui
+C0270823,Absence status epilepticus,Cui
+C0270823,Absence status epilepticus (finding),Cui
+C0270823,Generalized nonconvulsive status epilepticus,Cui
+C0270823,Generalised nonconvulsive status epilepticus,Cui
+C0271175,Cataract associated with radiation,Cui
+C0271175,Radiation cataract,Cui
+C0271175,Radiation-induced cataract,Cui
+C0271175,Cataract associated with radiation (disorder),Cui
+C0271790,Subclinical hypothyroidism,Cui
+C0271790,Borderline hypothyroidism,Cui
+C0271790,Compensated euthyroidism,Cui
+C0271790,Subclinical hypothyroidism (disorder),Cui
+C0271801,Central hypothyroidism,Cui
+C0271801,Central hypothyroidism (disorder),Cui
+C0277785,Functional disorder,Cui
+C0277785,Functional disturbance,Cui
+C0277785,Functional disorder (disorder),Cui
+C0278060,Mental state,Cui
+C0278060,Mental status,Cui
+C0278060,Mental state (observable entity),Cui
+C0278060,Mental state finding (finding),Cui
+C0278060,Mental state finding,Cui
+C0278061,Abnormal mental state,Cui
+C0278061,Altered mental status,Cui
+C0278061,Altered mental status (finding),Cui
+C0278403,Subcutaneous tissue,Cui
+C0278403,Subcutaneous connective tissue,Cui
+C0278403,Hypoderm,Cui
+C0278403,Hypodermis,Cui
+C0278403,Tela subcutanea,Cui
+C0278403,Superficial fascia,Cui
+C0278403,Subcutaneous tissue structure,Cui
+C0278403,Subcutaneous tissue structure (body structure),Cui
+C0278403,Subcutis,Cui
+C0278602,Internist,Cui
+C0278602,Internal medicine specialist,Cui
+C0278602,Internal medicine specialist (occupation),Cui
+C0278627,Oncology,Cui
+C0278627,ONCOLOGY,Cui
+C0279025,Hormone therapy,Cui
+C0279025,Endocrine therapy,Cui
+C0279025,Hormonal therapy/,Cui
+C0279025,HT - Hormone therapy,Cui
+C0279025,Hormone therapy (procedure),Cui
+C0282402,Hormone replacement therapy,Cui
+C0282402,HRT - Hormone replacement therapy,Cui
+C0282402,Hormone replacement therapy (procedure),Cui
+C0282411,Remarks,Cui
+C0282515,Chemoprevention,Cui
+C0282515,Chemoprevention (procedure),Cui
+C0301630,Reduction (chemical),Cui
+C0301630,Electron gain,Cui
+C0301630,"Reduction (chemical), function (observable entity)",Cui
+C0301630,"Reduction (chemical), function",Cui
+C0302189,Cellular therapy,Cui
+C0302295,Eruption,Cui
+C0302295,Exanthem,Cui
+C0302295,Exanthema,Cui
+C0302295,Rash,Cui
+C0302295,Eruption (morphologic abnormality),Cui
+C0302350,Therapeutic,Cui
+C0302350,Therapeutic intent (qualifier value),Cui
+C0302350,Therapeutic intent,Cui
+C0302908,Liquid substance,Cui
+C0302908,Liquid,Cui
+C0302908,Liquid substance (substance),Cui
+C0302909,Solid substance,Cui
+C0302909,Solid,Cui
+C0302909,Solid substance (substance),Cui
+C0311392,Physical findings,Cui
+C0311392,Physical finding,Cui
+C0311392,Sign,Cui
+C0311392,Physical sign,Cui
+C0311392,Sign (finding),Cui
+C0314732,Infectious agent,Cui
+C0314732,Contagious agent,Cui
+C0314732,Infectious agent (navigational concept),Cui
+C0330462,Family Violaceae,Cui
+C0330462,Family Violaceae (organism),Cui
+C0332161,Attenuated by (contextual qualifier),Cui
+C0332161,Improved by,Cui
+C0332161,Attenuated by,Cui
+C0332161,Attenuated,Cui
+C0332161,Attenuated by (contextual qualifier) (qualifier value),Cui
+C0332197,Absent,Cui
+C0332197,Absence of,Cui
+C0332197,Absence,Cui
+C0332197,Absent (qualifier value),Cui
+C0332253,Evolving,Cui
+C0332253,Evolving (qualifier value),Cui
+C0332272,Better,Cui
+C0332272,Better (qualifier value),Cui
+C0332281,Associated with,Cui
+C0332281,Associated with (attribute),Cui
+C0332306,Quality,Cui
+C0332306,Quality (attribute),Cui
+C0332307,Type - attribute,Cui
+C0332307,With type (attribute),Cui
+C0332307,Type (attribute),Cui
+C0332307,Types,Cui
+C0332307,With type,Cui
+C0332307,Type,Cui
+C0332307,TYPE,Cui
+C0332307,Type (property) (qualifier value),Cui
+C0332307,Types (qualifier value),Cui
+C0332307,Type (property),Cui
+C0332324,Sensitive,Cui
+C0332324,Sensitive to,Cui
+C0332324,Is sensitive to,Cui
+C0332324,Sensitive (qualifier value),Cui
+C0332464,Widening,Cui
+C0332464,broad,Cui
+C0332464,Widened structure (morphologic abnormality),Cui
+C0332464,Widened structure,Cui
+C0332535,Friability (finding),Cui
+C0332535,Friability,Cui
+C0332535,Friable,Cui
+C0332803,Surgical wound,Cui
+C0332803,Surgical wound(s),Cui
+C0332803,Surgical wounds,Cui
+C0332803,Operative wound,Cui
+C0332803,Surgical wound (morphologic abnormality),Cui
+C0334383,Intraductal carcinoma and lobular carcinoma in situ,Cui
+C0334383,Intraductal carcinoma and lobular carcinoma in situ (morphologic abnormality),Cui
+C0334889,Rheumatologist,Cui
+C0334889,Rheumatologist (occupation),Cui
+C0336547,Experimental implant,Cui
+C0336547,"Experimental implant, device (physical object)",Cui
+C0336547,"Experimental implant, device",Cui
+C0337037,Electric field,Cui
+C0337037,Electric field (physical force),Cui
+C0337460,Social factor,Cui
+C0337460,Social factor (finding),Cui
+C0337781,Economic status,Cui
+C0337781,Economic status (social concept),Cui
+C0338462,Semantic dementia,Cui
+C0338462,Semantic dementia (disorder),Cui
+C0338656,Impaired cognition,Cui
+C0338656,Cognitive decline,Cui
+C0338656,Cognitive dysfunction,Cui
+C0338656,Cognitive impairment,Cui
+C0338656,Cognitive disturbance,Cui
+C0338656,Cognitive deficit,Cui
+C0338656,Impaired cognition (finding),Cui
+C0338666,Drug abuser,Cui
+C0338666,Substance user,Cui
+C0338666,Misuses drugs,Cui
+C0338666,Problem drug user,Cui
+C0338666,SM - Substance misuser,Cui
+C0338666,Substance misuser,Cui
+C0338666,Substance abuser,Cui
+C0338666,Misuses drugs (finding),Cui
+C0340464,Ectopic beats,Cui
+C0340464,Extrasystoles,Cui
+C0340464,Premature beats,Cui
+C0340464,Extrasystolic arrhythmia,Cui
+C0340464,Ectopics,Cui
+C0340464,Premature beats (disorder),Cui
+C0340537,Pulmonary fat embolism,Cui
+C0340537,Pulmonary fat embolism (disorder),Cui
+C0341439,Chronic liver disease,Cui
+C0341439,Chronic liver disease (disorder),Cui
+C0342500,Adrenal mass,Cui
+C0342500,Mass of adrenal gland,Cui
+C0342500,Mass of adrenal gland (finding),Cui
+C0342579,Electrolyte imbalance,Cui
+C0342579,Electrolyte imbalance (disorder),Cui
+C0344315,Depressed mood,Cui
+C0344315,Depressed,Cui
+C0344315,Depressed mood (finding),Cui
+C0345903,Anal skin tag,Cui
+C0345903,Fibrous polyp of anus,Cui
+C0345903,Anal tag,Cui
+C0345903,Anal skin tag (disorder),Cui
+C0346957,"Malignant neoplasm, disseminated",Cui
+C0346957,Generalized cancer,Cui
+C0346957,Generalised cancer,Cui
+C0346957,Disseminated malignancy,Cui
+C0346957,Generalized malignancy,Cui
+C0346957,Generalised malignancy,Cui
+C0346957,CA - Disseminated cancer,Cui
+C0346957,Disseminated cancer,Cui
+C0346957,Widespread metastatic malignant neoplastic disease (disorder),Cui
+C0346957,Widespread metastatic malignant neoplastic disease,Cui
+C0348026,Diagnostic,Cui
+C0348026,Diagnostic intent,Cui
+C0348026,Diagnostic intent (qualifier value),Cui
+C0348080,Condition,Cui
+C0348080,Condition (attribute),Cui
+C0349674,Scale - rank,Cui
+C0349674,Scale,Cui
+C0349674,Scale - rank (attribute),Cui
+C0349752,Pulmonary air embolism,Cui
+C0349752,Pulmonary air embolism (disorder),Cui
+C0354100,Loop diuretic,Cui
+C0354100,Loop diuretic (substance),Cui
+C0358514,Diagnostic substance,Cui
+C0358514,Diagnostic substance (substance),Cui
+C0358845,NSAIDS,Cui
+C0370003,Specimen,Cui
+C0370003,^Specimen,Cui
+C0370003,Specimen (specimen),Cui
+C0376306,Oral examination,Cui
+C0376306,Oral examination (procedure),Cui
+C0376405,Noncompliance with treatment,Cui
+C0376405,Does not comply with treatment,Cui
+C0376405,Nonadherence with treatment,Cui
+C0376405,Noncompliance,Cui
+C0376405,Noncompliance with treatment (finding),Cui
+C0376545,Haematologic neoplasm,Cui
+C0376545,Hematologic neoplasm,Cui
+C0376545,Hematologic cancer,Cui
+C0376545,Hematologic neoplasm (disorder),Cui
+C0392148,Providing presence (regime/therapy),Cui
+C0392148,Presence,Cui
+C0392148,Providing presence,Cui
+C0392360,Indication of (contextual qualifier),Cui
+C0392360,Indication of,Cui
+C0392360,Indications,Cui
+C0392360,Indication for,Cui
+C0392360,With indication,Cui
+C0392360,Reason for,Cui
+C0392360,Justification,Cui
+C0392360,Indication of (contextual qualifier) (qualifier value),Cui
+C0392360,Indication for (attribute),Cui
+C0392360,Reason for (attribute),Cui
+C0392525,Nephrolithiasis,Cui
+C0392525,Calculus of kidney,Cui
+C0392525,Kidney calculus,Cui
+C0392525,Kidney stone,Cui
+C0392525,Renal calculus,Cui
+C0392525,Nephrolith,Cui
+C0392525,Renal stone,Cui
+C0392525,Kidney stone (disorder),Cui
+C0392747,Changing,Cui
+C0392747,Altered,Cui
+C0392747,Modified,Cui
+C0392747,Altered (qualifier value),Cui
+C0392747,Changing (qualifier value),Cui
+C0392756,Reduced,Cui
+C0392756,Reduced (qualifier value),Cui
+C0392760,Affecting,Cui
+C0392760,Affected,Cui
+C0392760,Affecting (qualifier value),Cui
+C0392905,Articular system,Cui
+C0392905,Joints,Cui
+C0392905,Articular system structure (body structure),Cui
+C0392905,Articular system structure,Cui
+C0392908,Vaginal secretion,Cui
+C0392908,Vaginal secretion (substance),Cui
+C0392920,Antineoplastic chemotherapy regimen (regime/therapy),Cui
+C0392920,Antineoplastic chemotherapy regimen,Cui
+C0393571,Multiple system atrophy,Cui
+C0393571,Shy-Drager syndrome,Cui
+C0393571,MSA - Multiple system atrophy,Cui
+C0393571,Multiple system atrophy (disorder),Cui
+C0398275,Central venous cannula insertion,Cui
+C0398275,Inserting central line,Cui
+C0398275,Central line insertion,Cui
+C0398275,Central venous cannula insertion (procedure),Cui
+C0398523,Bone marrow aspiration procedure,Cui
+C0398523,Bone marrow aspiration,Cui
+C0398523,Bone marrow tap,Cui
+C0398523,Diagnostic bone marrow; aspiration(s),Cui
+C0398523,DIAGNOSTIC BONE MARROW ASPIRATIONS,Cui
+C0398523,Diagnostic aspiration of bone marrow,Cui
+C0398523,Bone marrow aspiration procedure (procedure),Cui
+C0401148,Acute constipation,Cui
+C0401148,Acute constipation (finding),Cui
+C0401149,Chronic constipation,Cui
+C0401149,Chronic constipation (disorder),Cui
+C0403172,Supervisor (occupation),Cui
+C0403172,Supervisor,Cui
+C0403447,Chronic renal insufficiency,Cui
+C0403447,Chronic renal impairment,Cui
+C0403447,Chronic renal insufficiency (disorder),Cui
+C0403720,X-linked recessive nephrolithiasis with renal failure,Cui
+C0403720,X-linked recessive nephrolithiasis with renal failure (disorder),Cui
+C0405580,Adrenal cortical hypofunction,Cui
+C0405580,Corticoadrenal insufficiency,Cui
+C0405580,Adrenocortical hypofunction,Cui
+C0405580,Hypoadrenocorticism,Cui
+C0405580,Adrenal cortical hypofunction (disorder),Cui
+C0408670,Decompression of spinal cord,Cui
+C0408670,Spinal decompression,Cui
+C0408670,Spine decompression,Cui
+C0408670,Decompression of spinal cord (procedure),Cui
+C0412564,Fetal echocardiography,Cui
+C0412564,Foetal echocardiography,Cui
+C0412564,Fetal echocardiography (procedure),Cui
+C0422837,Neurological finding,Cui
+C0422837,Neurological finding (finding),Cui
+C0422837,Nervous system finding,Cui
+C0423896,Feeling content,Cui
+C0423896,Contentedness,Cui
+C0423896,Feeling content (finding),Cui
+C0424000,Feeling suicidal (finding),Cui
+C0424000,Feeling suicidal,Cui
+C0424359,Self-neglect,Cui
+C0424359,Self-neglect (finding),Cui
+C0424755,Fever,Cui
+C0425152,Engaged to be married,Cui
+C0425152,Wedding engagement,Cui
+C0425152,Engaged,Cui
+C0425152,Engaged to be married (finding),Cui
+C0426421,Wide nose,Cui
+C0426421,Wide nose (finding),Cui
+C0426422,Narrow nose,Cui
+C0426422,Nasal bridge narrow,Cui
+C0426422,Narrow nose (finding),Cui
+C0427184,No incoordination,Cui
+C0427184,Coordinated,Cui
+C0427184,No incoordination (situation),Cui
+C0427965,Antimicrobial susceptibility,Cui
+C0427965,Sensitivities,Cui
+C0427965,Sensitivity,Cui
+C0427965,Antibiotic susceptibilities,Cui
+C0427965,Finding of antimicrobial susceptibility (finding),Cui
+C0427965,Antimicrobial susceptibility - finding,Cui
+C0427965,Finding of antimicrobial susceptibility,Cui
+C0427965,ABXBACT,Cui
+C0428895,Labile blood pressure,Cui
+C0428895,Blood pressure reading labile,Cui
+C0428895,Labile blood pressure (finding),Cui
+C0428977,Bradycardia,Cui
+C0428977,Slow heart beat,Cui
+C0428977,Bradycardia (finding),Cui
+C0428977,Decreased heart rate,Cui
+C0428977,Heart rate slow,Cui
+C0429620,Bone maturation age,Cui
+C0429620,Bone age,Cui
+C0429620,Bone maturation age (observable entity),Cui
+C0430400,Culture,Cui
+C0430400,Culture - general,Cui
+C0430400,Culture - general (procedure),Cui
+C0438154,Electrocardiogram finding,Cui
+C0438154,ECG interpretation,Cui
+C0438154,Electrocardiogram finding (observable entity),Cui
+C0438154,ECG finding,Cui
+C0438154,Finding present on electrocardiogram,Cui
+C0438186,Lung function testing normal,Cui
+C0438186,Lung function testing normal (finding),Cui
+C0438692,Vaginal discharge symptom,Cui
+C0438692,Vaginal discharge symptom (finding),Cui
+C0439611,Preliminary,Cui
+C0439611,Preliminary (qualifier value),Cui
+C0439793,Severities,Cui
+C0439793,Severity,Cui
+C0439793,Severity (attribute),Cui
+C0439793,Severities (qualifier value),Cui
+C0439801,Limited,Cui
+C0439801,Limited (qualifier value),Cui
+C0439849,Relationships,Cui
+C0439849,Relationship,Cui
+C0439849,Relationship (attribute),Cui
+C0439849,Relationships (qualifier value),Cui
+C0439855,Complex,Cui
+C0439855,Complex (qualifier value),Cui
+C0439855,Cmplx,Cui
+C0439861,Substance,Cui
+C0439861,Substances,Cui
+C0439861,Substance (substance),Cui
+C0441472,Clinical action,Cui
+C0441472,Clinical actions,Cui
+C0441472,Action,Cui
+C0441472,Action (qualifier value),Cui
+C0441509,Coagulation (procedure),Cui
+C0441509,Coagulation,Cui
+C0441509,Coagulation - action,Cui
+C0441509,Coagulation - action (qualifier value),Cui
+C0441513,Construction,Cui
+C0441513,Creation,Cui
+C0441513,Construction - action,Cui
+C0441513,Construction - action (qualifier value),Cui
+C0441513,Construction (procedure),Cui
+C0441513,Construction (attribute),Cui
+C0441587,Insertion - action,Cui
+C0441587,Insertion - action (qualifier value),Cui
+C0441621,Sampling,Cui
+C0441621,Sampling - action,Cui
+C0441621,Sampling - action (qualifier value),Cui
+C0441635,Segment,Cui
+C0441635,Segment (qualifier value),Cui
+C0441655,Activities,Cui
+C0441655,Activity,Cui
+C0441655,Activity (observable entity),Cui
+C0441729,Type 1,Cui
+C0441729,Type I,Cui
+C0441729,Type 1 (qualifier value),Cui
+C0441833,Groups,Cui
+C0441833,Group,Cui
+C0441833,Group (attribute),Cui
+C0441833,Groups (qualifier value),Cui
+C0441889,Levels (qualifier value),Cui
+C0441889,Levels,Cui
+C0442027,PO,Cui
+C0442117,Intramuscular,Cui
+C0442117,IM,Cui
+C0442117,IM - Intramuscular,Cui
+C0442117,Intramuscular (qualifier value),Cui
+C0442681,Penal institution,Cui
+C0442681,Correctional facility,Cui
+C0442681,Penal institution (environment),Cui
+C0442739,No status change,Cui
+C0442739,No change,Cui
+C0442739,No status change (qualifier value),Cui
+C0442739,Unchanged,Cui
+C0442739,Id status quo,Cui
+C0442740,No reaction,Cui
+C0442740,No reactions,Cui
+C0442740,No reaction (qualifier value),Cui
+C0443131,Accurate (qualifier value),Cui
+C0443131,Accurate,Cui
+C0443172,Changed status,Cui
+C0443172,Change in,Cui
+C0443172,Changed,Cui
+C0443172,Changed status (qualifier value),Cui
+C0443172,State changes,Cui
+C0443220,Flexible,Cui
+C0443220,Flexible (qualifier value),Cui
+C0443286,Reaction,Cui
+C0443286,Reaction (qualifier value),Cui
+C0443315,Subcutaneous,Cui
+C0443315,SC - Subcutaneous,Cui
+C0443315,Subcutaneous (qualifier value),Cui
+C0443324,Traditional,Cui
+C0443324,Traditional (qualifier value),Cui
+C0444567,Ostium,Cui
+C0444567,Anatomical orifice,Cui
+C0444567,Orifice,Cui
+C0444567,Structure of anatomical orifice (body structure),Cui
+C0444567,Structure of anatomical orifice,Cui
+C0444567,Ostium (qualifier value),Cui
+C0444649,Master,Cui
+C0444649,Master (qualifier value),Cui
+C0444660,Plane,Cui
+C0444660,Plane (attribute),Cui
+C0444669,Core,Cui
+C0445202,Prophylactic,Cui
+C0445202,Prophylactic (qualifier value),Cui
+C0448161,Structure of shaft of rib,Cui
+C0448161,Shaft of rib,Cui
+C0448161,Structure of shaft of rib (body structure),Cui
+C0449259,Clinical course,Cui
+C0449259,Clinical course (attribute),Cui
+C0449416,Source,Cui
+C0449416,Source (attribute),Cui
+C0449432,Component,Cui
+C0449432,Components,Cui
+C0449432,Component (attribute),Cui
+C0449450,Presentation,Cui
+C0449450,Presentation (attribute),Cui
+C0449705,Site of sampling,Cui
+C0449705,Specimen site,Cui
+C0449705,Site of sampling (attribute),Cui
+C0449774,Patterns,Cui
+C0449774,Pattern,Cui
+C0449774,Pattern (attribute),Cui
+C0449774,Patterns (qualifier value),Cui
+C0449851,Technique,Cui
+C0449851,Technique (attribute),Cui
+C0449851,Technique (qualifier value),Cui
+C0449913,System,Cui
+C0449913,{system},Cui
+C0449913,System (attribute),Cui
+C0450237,Waste water,Cui
+C0450237,Waste water (substance),Cui
+C0450429,Location,Cui
+C0450429,Location (attribute),Cui
+C0450429,Loc,Cui
+C0450442,Agent,Cui
+C0450442,Agent (attribute),Cui
+C0451615,Pain relief,Cui
+C0451615,Giving pain relief,Cui
+C0451615,Relieving pain,Cui
+C0451615,Pain relief (procedure),Cui
+C0453996,Finding of tobacco smoking behavior (finding),Cui
+C0453996,Tobacco smoking behavior - finding,Cui
+C0453996,Finding of tobacco smoking behaviour,Cui
+C0453996,Tobacco smoking behaviour - finding,Cui
+C0453996,Finding of tobacco smoking behavior,Cui
+C0454512,Incentive spirometry,Cui
+C0454512,Incentive spirometry (regime/therapy),Cui
+C0454690,Geographical continent,Cui
+C0454690,Geographical continent (geographic location),Cui
+C0455624,History of risk factor,Cui
+C0455624,History of risk factor (situation),Cui
+C0456079,Level,Cui
+C0456079,Level (attribute),Cui
+C0456205,Contents,Cui
+C0456205,Contents (attribute),Cui
+C0457138,Liver segment,Cui
+C0457138,Structure of liver segment (body structure),Cui
+C0457138,Structure of liver segment,Cui
+C0458083,Hormonal,Cui
+C0458083,Hormonal (qualifier value),Cui
+C0459470,Hand joint structure,Cui
+C0459470,Structure of joint of hand,Cui
+C0459470,Hand joint,Cui
+C0459470,Joint of hand,Cui
+C0459470,Structure of joint of hand (body structure),Cui
+C0459471,Interpretation,Cui
+C0459471,Interpretation (attribute),Cui
+C0459920,Ability to think abstractly,Cui
+C0459920,Ability to think abstractly (observable entity),Cui
+C0460002,Body system structure,Cui
+C0460002,Organ system,Cui
+C0460002,Body system structure (body structure),Cui
+C0460137,Depression - motion,Cui
+C0460137,Depression,Cui
+C0460137,Depression - motion (qualifier value),Cui
+C0470187,Availability of,Cui
+C0470187,Available,Cui
+C0470187,Availability of (contextual qualifier) (qualifier value),Cui
+C0470187,Availability of (contextual qualifier),Cui
+C0473237,Frank hematuria,Cui
+C0473237,Frank haematuria,Cui
+C0473237,Gross hematuria,Cui
+C0473237,Macroscopic hematuria,Cui
+C0473237,Macroscopic haematuria,Cui
+C0473237,Frank hematuria (disorder),Cui
+C0475309,Health center,Cui
+C0475309,Health centre,Cui
+C0475309,HC - Health center,Cui
+C0475309,HC - Health centre,Cui
+C0475309,Health center (environment),Cui
+C0476273,Respiratory distress,Cui
+C0476273,Distressed breathing,Cui
+C0476273,Respiratory distress (finding),Cui
+C0476337,Blood gases abnormal,Cui
+C0476337,Blood gases outside reference range,Cui
+C0476337,Blood gases outside reference range (finding),Cui
+C0476427,Abnormal cervical smear,Cui
+C0476427,Abnormal cervical smear (finding),Cui
+C0476427,Abnormal cervical Papanicolaou smear (finding),Cui
+C0476427,Abnormal cervical Papanicolaou smear,Cui
+C0488568,Mental status:Find:Pt:^Patient:Nar:Observed,Cui
+C0488568,Mental status,Cui
+C0488568,Mental status Narrative,Cui
+C0488568,Mental status:Finding:To identify measures at a point in time:^Patient:Narrative:Observed,Cui
+C0488569,Mental status:Find:Pt:^Patient:Nom:Observed,Cui
+C0488569,Mental status,Cui
+C0488569,Mental status:Finding:To identify measures at a point in time:^Patient:Nominal:Observed,Cui
+C0489868,Peripheral artery,Cui
+C0489868,Peripheral arteries,Cui
+C0489868,XXX>Peripheral arteries,Cui
+C0489868,XXX>Peripheral artery,Cui
+C0489868,Structure of peripheral artery,Cui
+C0489868,Structure of peripheral artery (body structure),Cui
+C0491243,Flexible endoscope,Cui
+C0491243,Flexible endoscope (physical object),Cui
+C0496675,Medical care,Cui
+C0496675,Medical care (regime/therapy),Cui
+C0497243,Neoplasm of cardiovascular system,Cui
+C0497243,Neoplasm of circulatory system,Cui
+C0497243,Neoplasm of cardiovascular system (disorder),Cui
+C0497327,Dementia,Cui
+C0497327,Organic dementia,Cui
+C0497327,Dementia (disorder),Cui
+C0517967,Respiratory pattern,Cui
+C0517967,Breathing pattern,Cui
+C0517967,Breathing patterns,Cui
+C0517967,Respiratory pattern (observable entity),Cui
+C0518988,Dental abscess,Cui
+C0518988,Tooth abscess,Cui
+C0518988,Dental sepsis,Cui
+C0518988,Dental abscess (disorder),Cui
+C0520510,Material,Cui
+C0520510,Material (attribute),Cui
+C0520510,Material (substance),Cui
+C0520909,Postoperative nausea and vomiting,Cui
+C0520909,PONV - Postoperative nausea and vomiting,Cui
+C0520909,Postoperative nausea and vomiting (disorder),Cui
+C0521102,Interferes with,Cui
+C0521102,Interfered with,Cui
+C0521102,Interferes with (contextual qualifier) (qualifier value),Cui
+C0521102,Interferes with (contextual qualifier),Cui
+C0521115,Simultaneous,Cui
+C0521115,Simultaneously with,Cui
+C0521115,Simultaneous (qualifier value),Cui
+C0521115,Concomitant,Cui
+C0521115,Concomitantly with,Cui
+C0521346,Respiratory,Cui
+C0521428,Adrenal,Cui
+C0521471,Rash of systemic lupus erythematosus,Cui
+C0521471,Butterfly rash associated with systemic lupus,Cui
+C0521471,Rash of systemic lupus erythematosus (disorder),Cui
+C0521874,Victim of neglect (finding),Cui
+C0521874,Victim of neglect,Cui
+C0522510,With intensity,Cui
+C0522510,Has intensity,Cui
+C0522510,With intensity (attribute),Cui
+C0524637,Recognition,Cui
+C0524637,"Recognition, function (observable entity)",Cui
+C0524637,"Recognition, function",Cui
+C0541653,Chart evaluation by healthcare professional,Cui
+C0541653,Chart review,Cui
+C0541653,Chart evaluation by healthcare professional (procedure),Cui
+C0543419,Sequela of disorder,Cui
+C0543419,Sequelae of disorders,Cui
+C0543419,Sequelae of disorders (disorder),Cui
+C0543488,Interested,Cui
+C0543488,Interested (finding),Cui
+C0543874,Oculomotor apraxia - Cogan type,Cui
+C0543874,Ocular motor apraxia Cogan type,Cui
+C0543874,Ocular motor apraxia Cogan type (disorder),Cui
+C0543874,Congenital saccade initiation failure,Cui
+C0547047,Decrease,Cui
+C0547047,Decrease (qualifier value),Cui
+C0547049,Openness,Cui
+C0547049,Openness (qualifier value),Cui
+C0549178,Continuous,Cui
+C0549178,All of the time,Cui
+C0549178,Continue,Cui
+C0549178,Continuous (qualifier value),Cui
+C0549178,Ongoing,Cui
+C0549179,Priority,Cui
+C0549179,Priority (attribute),Cui
+C0549206,Pregnancy,Cui
+C0549206,Pregnancy not delivered,Cui
+C0549206,Pregnant,Cui
+C0549206,Pregnancy (finding),Cui
+C0549206,Currently pregnant,Cui
+C0551625,Medical records:Finding:-:^Patient:Document,Cui
+C0551625,Medical records,Cui
+C0551625,Medical records:Find:-:^Patient:Doc,Cui
+C0552595,Psychiatric findings,Cui
+C0553534,Cardiopulmonary,Cui
+C0553534,CARDIO-PULM,Cui
+C0553794,Diagnostic lumbar puncture,Cui
+C0553794,Diagnostic spinal tap,Cui
+C0553794,Diagnostic lumbar spinal puncture,Cui
+C0553794,"Spinal puncture, lumbar, diagnostic",Cui
+C0553794,DIAGNOSTIC LUMBAR SPINAL PUNCTURE,Cui
+C0553794,Diagnostic lumbar tap,Cui
+C0553794,Diagnostic lumbar puncture (procedure),Cui
+C0553891,Tracheal extubation,Cui
+C0553891,Endotracheal extubation,Cui
+C0553891,Extubation of trachea,Cui
+C0553891,Removal of endotracheal tube,Cui
+C0553891,Removal of endotracheal tube (procedure),Cui
+C0553891,Extubation of trachea (procedure),Cui
+C0553891,Extubated,Cui
+C0557034,Assisting (procedure),Cui
+C0557034,Assisting,Cui
+C0557075,Has religious belief,Cui
+C0557075,Religious person,Cui
+C0557075,Religious,Cui
+C0557075,Has religious belief (finding),Cui
+C0558058,Reflecting,Cui
+C0558058,Reflecting (finding),Cui
+C0558295,Preferences,Cui
+C0558295,Preferences (qualifier value),Cui
+C0560184,Ability to balance,Cui
+C0560184,Balance ability,Cui
+C0560184,Ability to balance (observable entity),Cui
+C0562381,Victim of abuse (finding),Cui
+C0562381,Abused person,Cui
+C0562381,Abuse,Cui
+C0562381,Victim of abuse,Cui
+C0562508,Accident and Emergency department,Cui
+C0562508,A & E - Accident and Emergency Department,Cui
+C0562508,AED - Accident and Emergency department,Cui
+C0562508,Casualty department,Cui
+C0562508,Hospital emergency department,Cui
+C0562508,Emergency room,Cui
+C0562508,Accident and Emergency department (environment),Cui
+C0562508,Emergency Department,Cui
+C0562508,Emergency department,Cui
+C0563533,Magnetic field,Cui
+C0563533,Magnetic field (physical force),Cui
+C0564405,Feeling relief,Cui
+C0564405,Relief,Cui
+C0564405,Feeling relief (finding),Cui
+C0566001,Does communicate,Cui
+C0566001,Communicates,Cui
+C0566001,Does communicate (finding),Cui
+C0574501,Ga language,Cui
+C0574501,Ga language (qualifier value),Cui
+C0578503,Abnormal vaginal bleeding,Cui
+C0578503,Abnormal vaginal bleeding (finding),Cui
+C0579118,Home situation analysis,Cui
+C0579118,Home assessment,Cui
+C0579118,Home assessment (procedure),Cui
+C0581447,Arterial catheter (physical object),Cui
+C0581447,Arterial line,Cui
+C0581447,Arterial catheter,Cui
+C0582103,Medical assessment,Cui
+C0582103,Medical assessment (procedure),Cui
+C0586803,Emergency department physician,Cui
+C0586803,Accident and emergency doctor,Cui
+C0586803,Casualty doctor,Cui
+C0586803,Emergency department physician (occupation),Cui
+C0587081,Laboratory finding,Cui
+C0587178,Anti-nuclear antibody measurement,Cui
+C0587178,ANA measurement,Cui
+C0587178,Antinuclear antibody measurement (procedure),Cui
+C0587178,ANA - Anti-nuclear antibody level,Cui
+C0587178,Anti-nuclear antibody level,Cui
+C0587178,Antinuclear antibody (ANA) measurement,Cui
+C0587178,Measurement of antinuclear antibodies (ANA),Cui
+C0587178,Antinuclear antibodies (ANA),Cui
+C0587178,ANTINUCLEAR ANTIBODIES ANA,Cui
+C0587178,Antinuclear antibody measurement,Cui
+C0587267,Closed,Cui
+C0587267,Closed (qualifier value),Cui
+C0587569,Physician service,Cui
+C0587569,Physician service (qualifier value),Cui
+C0587605,Palliative care service,Cui
+C0587605,Palliative care service (qualifier value),Cui
+C0588407,Communication skills training,Cui
+C0588407,Communication skills training (procedure),Cui
+C0596110,Antidiuretics,Cui
+C0597240,State of matter (state of matter),Cui
+C0597240,State of matter,Cui
+C0599518,Professor,Cui
+C0599807,Informatics,Cui
+C0599880,Treatment plan,Cui
+C0599880,Plan of treatment,Cui
+C0599880,Plan,Cui
+C0600228,Cardiopulmonary arrest,Cui
+C0600228,Cardiorespiratory arrest,Cui
+C0600228,Cardiorespiratory arrest (disorder),Cui
+C0679138,Expectations,Cui
+C0679138,Expectation,Cui
+C0679138,Expectations (qualifier value),Cui
+C0679138,Expectation context,Cui
+C0679138,Expectation context (qualifier value),Cui
+C0679674,Spiritual therapy,Cui
+C0679674,Spiritual therapy (regime/therapy),Cui
+C0680022,Member of,Cui
+C0680022,Member of (attribute),Cui
+C0680226,Argumentive behavior,Cui
+C0680226,Argumentive behaviour,Cui
+C0680226,Truculence,Cui
+C0680226,Altercation,Cui
+C0680226,Argumentative behavior,Cui
+C0680226,Argumentative behaviour,Cui
+C0680226,Quarrelling,Cui
+C0680226,Argumentative behavior (finding),Cui
+C0681494,Diagram,Cui
+C0682141,Religious affiliation,Cui
+C0682141,Religion,Cui
+C0682141,Church - religion,Cui
+C0682141,Religious affiliation (observable entity),Cui
+C0683278,Suffering,Cui
+C0683278,Suffering (finding),Cui
+C0683312,Categories,Cui
+C0684224,Report,Cui
+C0684224,Report (record artifact),Cui
+C0684336,Impairment,Cui
+C0684336,Impairments,Cui
+C0684336,Impairment (finding),Cui
+C0686905,Unavailability,Cui
+C0686905,Unavailability of,Cui
+C0686905,Unavailable,Cui
+C0686905,Unavailability of (contextual qualifier) (qualifier value),Cui
+C0686905,Unavailability (qualifier value),Cui
+C0686905,Not available,Cui
+C0686905,Unavailability of (contextual qualifier),Cui
+C0687130,Abused substance,Cui
+C0687130,Substance abused,Cui
+C0687133,Drug interaction,Cui
+C0687133,Drug interaction with drug,Cui
+C0687133,Drug drug interaction,Cui
+C0687133,Medication interaction,Cui
+C0687133,Drug interaction (finding),Cui
+C0687133,Drug interaction with drug (finding),Cui
+C0687744,Social group,Cui
+C0687744,Social group (observable entity),Cui
+C0694637,NG - Nasogastric route,Cui
+C0694637,Nasogastric route,Cui
+C0694637,Nasogastric,Cui
+C0694637,Nasogastric route (qualifier value),Cui
+C0694637,NG - Nasogastric use,Cui
+C0694637,Nasogastric use,Cui
+C0699756,Intimate (qualifier value),Cui
+C0699756,Intimate,Cui
+C0699803,Synarthrosis,Cui
+C0699803,Synarthrosis structure (body structure),Cui
+C0699803,Synarthrosis structure,Cui
+C0700103,Human resources,Cui
+C0700114,Coordination,Cui
+C0700200,Presyncope,Cui
+C0700200,Near syncope,Cui
+C0700200,Near syncope (disorder),Cui
+C0700287,Reporting,Cui
+C0700287,Reported,Cui
+C0700287,Giving information,Cui
+C0700287,Informing,Cui
+C0700287,Informing (procedure),Cui
+C0700292,Hypoxemia,Cui
+C0700292,Hypoxaemia,Cui
+C0700292,Arterial hypoxemia,Cui
+C0700292,Arterial hypoxaemia,Cui
+C0700292,Hypoxemia (disorder),Cui
+C0700594,Radiculopathy,Cui
+C0700602,evening primrose oil,Cui
+C0700602,Evening primrose oil,Cui
+C0700602,Oenothera biennis oil,Cui
+C0700602,Evening primrose oil (substance),Cui
+C0728940,Excision,Cui
+C0728940,Incision and removal,Cui
+C0728940,Abscission,Cui
+C0728940,ectomy,Cui
+C0728940,Surgical removal,Cui
+C0728940,Excision - action,Cui
+C0728940,SR - Surgical removal,Cui
+C0728940,Resection,Cui
+C0728940,Surgical resection,Cui
+C0728940,Surgical removal - action,Cui
+C0728940,Excision - action (qualifier value),Cui
+C0728940,Surgical removal - action (qualifier value),Cui
+C0728940,Excision (procedure),Cui
+C0728940,Excision procedure,Cui
+C0728940,Surgical removal (procedure),Cui
+C0740009,Nicotiana tabacum,Cui
+C0740009,Tobacco,Cui
+C0740009,Commercial tobacco plant,Cui
+C0740009,Tobacco plant,Cui
+C0740009,Nicotiana tabacum (organism),Cui
+C0740858,Substance abuse,Cui
+C0740858,Substance abuse disorder,Cui
+C0743330,Dyspnea^resting,Cui
+C0743330,Dyspnea resting,Cui
+C0743330,SOBAR - Shortness of breath at rest,Cui
+C0743330,Breathless - at rest,Cui
+C0743330,Dyspnea at rest,Cui
+C0743330,Dyspnoea at rest,Cui
+C0743330,Shortness of breath at rest,Cui
+C0743330,Dyspnea at rest (finding),Cui
+C0745442,Venous catheter,Cui
+C0745442,Venous line,Cui
+C0745442,Venous catheter (physical object),Cui
+C0745442,Venous line (physical object),Cui
+C0748355,Acute respiratory distress,Cui
+C0748355,acute respiratory distress,Cui
+C0748355,Acute respiratory distress (finding),Cui
+C0750572,Estimated,Cui
+C0750572,Estimate,Cui
+C0750572,Estimated (qualifier value),Cui
+C0750573,Emergent,Cui
+C0750729,Courses,Cui
+C0750729,Courses (qualifier value),Cui
+C0750862,Dental examination,Cui
+C0751265,Learning disability,Cui
+C0751265,General learning disability,Cui
+C0751495,Focal seizure,Cui
+C0751495,Partial seizure,Cui
+C0751495,Focal onset epileptic seizure (finding),Cui
+C0751495,Focal onset epileptic seizure,Cui
+C0751495,Focal-onset epileptic seizure,Cui
+C0795635,"insulin, regular, human",Cui
+C0795635,Human regular insulin,Cui
+C0795635,Human insulin,Cui
+C0795635,Insulin human,Cui
+C0795635,Human insulin soluble-containing product,Cui
+C0795635,Human insulin-containing product,Cui
+C0795635,Product containing human regular insulin (medicinal product),Cui
+C0795635,Product containing human insulin (product),Cui
+C0795635,Human regular insulin (substance),Cui
+C0795635,Human regular insulin-containing product,Cui
+C0795635,Human insulin (substance),Cui
+C0795635,Human insulin soluble,Cui
+C0802604,Medications:Presence or Identity:Duration of the study:^Patient:Nominal,Cui
+C0802604,Medications,Cui
+C0802604,Medications:Prid:Stdy:^Patient:Nom,Cui
+C0802604,Medications [Identifier],Cui
+C0802632,Complications:Type:Duration of the study:^Patient:Nominal,Cui
+C0802632,Complications,Cui
+C0802632,Complications:Type:Stdy:^Patient:Nom,Cui
+C0804815,Physician:ID:Pt:^Patient:Nom,Cui
+C0804815,Physician,Cui
+C0804815,Physician:Identifier:To identify measures at a point in time:^Patient:Nominal,Cui
+C0804815,Physician [Identifier],Cui
+C0850149,Dry cough,Cui
+C0850149,Unproductive cough,Cui
+C0850149,Non-productive cough,Cui
+C0850149,Dry cough (finding),Cui
+C0851162,Infection of musculoskeletal system,Cui
+C0851162,Musculoskeletal infective disorder,Cui
+C0851162,Musculoskeletal infective disorder (disorder),Cui
+C0851286,Staff,Cui
+C0853154,Fetal arrhythmia,Cui
+C0853154,Foetal arrhythmia,Cui
+C0856054,Mental status change,Cui
+C0856054,Change in mental status,Cui
+C0868928,Case - situation,Cui
+C0868928,Case,Cui
+C0868928,Cases,Cui
+C0868928,Case - situation (qualifier value),Cui
+C0870313,Communication skills (observable entity),Cui
+C0870313,Communication skills,Cui
+C0871489,Team,Cui
+C0871511,Test method,Cui
+C0877225,Decreased bone density,Cui
+C0879186,Umbilical arterial catheter,Cui
+C0879186,Umbilical arterial catheter (physical object),Cui
+C0887907,Advanced cardiac life support,Cui
+C0887907,Advanced cardiac life support (procedure),Cui
+C0920208,Stress echocardiography,Cui
+C0920208,Stress echocardiography (procedure),Cui
+C0920208,Stress echocardiogram,Cui
+C0920316,Documentation,Cui
+C0920425,Cancer treatment,Cui
+C0944911,Body weight:Mass:Pt:^Patient:Qn,Cui
+C0944911,Body weight,Cui
+C0944911,Weight,Cui
+C0944911,Body weight:Mass:To identify measures at a point in time:^Patient:Quantitative,Cui
+C0945731,Diagnosis:Imp:Pt:^Patient:Nom,Cui
+C0945731,Diagnosis,Cui
+C0945731,Dx,Cui
+C0945731,Diagnosis:Impression/interpretation of study:To identify measures at a point in time:^Patient:Nominal,Cui
+C0945766,Procedure:Type:Pt:^Patient:Nar,Cui
+C0945766,Procedure,Cui
+C0945766,Procedure Narrative,Cui
+C0945766,Procedure:Type:To identify measures at a point in time:^Patient:Narrative,Cui
+C0948075,Anal infection,Cui
+C0948075,Anal infection (disorder),Cui
+C0948075,Infection of anus,Cui
+C0948089,Acute coronary syndrome,Cui
+C0948089,Acute coronary syndrome (disorder),Cui
+C0948089,ACS - Acute coronary syndrome,Cui
+C0949690,Inflammatory spondylopathy,Cui
+C0949690,Spondarthritis,Cui
+C0949690,Spondyloarthritis syndrome,Cui
+C0949690,Spondyloarthritis (disorder),Cui
+C0949690,Arthritis of spine,Cui
+C0949690,Arthritis of spine (disorder),Cui
+C0949690,Spondyloarthritis,Cui
+C1113679,Safety-patient,Cui
+C1113679,Patient Safety,Cui
+C1114365,Age:Time:Pt:^Patient:Qn,Cui
+C1114365,Age,Cui
+C1114365,Age:Time:To identify measures at a point in time:^Patient:Quantitative,Cui
+C1123023,Skin,Cui
+C1123023,Skin structure (body structure),Cui
+C1123023,Skin structure,Cui
+C1145628,Disorders of autonomic nervous system,Cui
+C1145628,Disorder of autonomic nervous system,Cui
+C1145628,Disorder of vegetative system,Cui
+C1145628,Disorder of autonomic nervous system (disorder),Cui
+C1145640,"Central venous catheter, device",Cui
+C1145640,Central line,Cui
+C1145640,Central venous catheter,Cui
+C1145640,Central intravenous catheter,Cui
+C1145640,"Central venous catheter, device (physical object)",Cui
+C1145640,Central venous line,Cui
+C1145640,CVP (central venous pressure) line,Cui
+C1171179,Allergy management,Cui
+C1171179,Allergic reaction care,Cui
+C1171179,Allergic reaction control,Cui
+C1171179,Allergic reaction management,Cui
+C1171179,Allergic reaction management (regime/therapy),Cui
+C1171188,Diarrhea care,Cui
+C1171188,Diarrhoea care,Cui
+C1171188,Diarrhea management,Cui
+C1171188,Diarrhoea management,Cui
+C1171188,Diarrhea care (regime/therapy),Cui
+C1171215,Renal care,Cui
+C1171215,Renal care (regime/therapy),Cui
+C1171257,Delivery care,Cui
+C1171257,Delivery care (regime/therapy),Cui
+C1253936,Hydrarthrosis,Cui
+C1253936,Effusion of joint,Cui
+C1253936,Joint effusion,Cui
+C1253936,Effusion into joint,Cui
+C1253936,Effusion of joint (disorder),Cui
+C1254351,Drug,Cui
+C1257890,Population group,Cui
+C1257890,Population,Cui
+C1257890,^Population,Cui
+C1257890,Group,Cui
+C1257890,Group (social concept),Cui
+C1261322,Evaluation procedure,Cui
+C1261322,Evaluation,Cui
+C1261322,Investigations,Cui
+C1261322,Assessment,Cui
+C1261322,Evaluation - action,Cui
+C1261322,Patient evaluation - action,Cui
+C1261322,Evaluation - action (qualifier value),Cui
+C1261322,Evaluation procedure (procedure),Cui
+C1261322,Clinical evaluation,Cui
+C1262477,Weight loss,Cui
+C1262477,Weight decreased,Cui
+C1262477,Weight decreased (finding),Cui
+C1266812,Body fluid analysis,Cui
+C1266812,Body fluid analysis (procedure),Cui
+C1268740,At increased risk for falls,Cui
+C1268740,Fall risk,Cui
+C1268740,At increased risk for falls (finding),Cui
+C1268740,At risk for falls,Cui
+C1268740,At risk of falls,Cui
+C1268745,At risk for negative response to medication,Cui
+C1268745,At increased risk for negative response to medication,Cui
+C1268745,At increased risk for negative response to medication (finding),Cui
+C1269765,Assisted (qualifier value),Cui
+C1269765,Assisted,Cui
+C1269765,Assists,Cui
+C1269765,Assists (attribute),Cui
+C1269765,Requires assistance,Cui
+C1270972,Mild cognitive disorder,Cui
+C1270972,Mild cognitive impairment,Cui
+C1271104,Blood pressure finding,Cui
+C1271104,Blood pressure,Cui
+C1271104,Blood pressure finding (finding),Cui
+C1271104,Blood pressure measurements,Cui
+C1272641,Systemic arterial pressure,Cui
+C1272641,ABP - Arterial blood pressure,Cui
+C1272641,SAP - Systemic arterial pressure,Cui
+C1272641,SBP - Systemic blood pressure,Cui
+C1272641,Arterial blood pressure (observable entity),Cui
+C1272641,Arterial blood pressure,Cui
+C1272641,Systemic arterial pressure (observable entity),Cui
+C1272641,Systemic blood pressure (observable entity),Cui
+C1272641,Systemic blood pressure,Cui
+C1272753,Institution (social concept),Cui
+C1272753,Institution,Cui
+C1272883,Injection,Cui
+C1272919,Oral dose form (dose form),Cui
+C1272919,Oral dose form,Cui
+C1273870,Management procedure,Cui
+C1273870,Management procedure (procedure),Cui
+C1274136,Symptom control (regime/therapy),Cui
+C1274136,Alleviate symptoms,Cui
+C1274136,Symptom control,Cui
+C1275631,Anal region,Cui
+C1275631,Anal triangle,Cui
+C1275631,Anal region structure (body structure),Cui
+C1275631,Anal region structure,Cui
+C1275743,Co-morbid conditions,Cui
+C1275743,Co-morbid conditions (finding),Cui
+C1275743,Comorbid conditions,Cui
+C1275743,Comorbid condition,Cui
+C1279901,Firstly,Cui
+C1279901,Firstly (qualifier value),Cui
+C1280500,Effect,Cui
+C1280500,Effect (qualifier value),Cui
+C1280519,Effectiveness,Cui
+C1280519,Effectiveness (qualifier value),Cui
+C1280519,Efficacy,Cui
+C1283828,Intent,Cui
+C1283828,Has intent (attribute),Cui
+C1283828,Has intent,Cui
+C1283828,Intentional,Cui
+C1283828,Intentional (qualifier value),Cui
+C1285291,Fetal ascites,Cui
+C1285291,Foetal ascites,Cui
+C1285291,Fetal ascites (disorder),Cui
+C1285530,Palliative,Cui
+C1285530,Palliative intent,Cui
+C1285530,Palliative - procedure intent (qualifier value),Cui
+C1285530,Palliative - procedure intent,Cui
+C1287351,Finding of liver enzyme levels,Cui
+C1287351,Liver enzyme levels - finding,Cui
+C1287351,Liver enzyme levels,Cui
+C1287351,Finding of liver enzyme levels (finding),Cui
+C1287399,Imaging finding,Cui
+C1287399,Imaging finding (finding),Cui
+C1292734,Treatment intent,Cui
+C1292734,Treatment intent (situation),Cui
+C1293152,Reduction procedure,Cui
+C1293152,Reduction,Cui
+C1293152,Reduction procedure (procedure),Cui
+C1299583,Independently able,Cui
+C1299583,Independent,Cui
+C1299583,Independent (qualifier value),Cui
+C1300196,Organized,Cui
+C1300196,Organised,Cui
+C1300196,Organized (qualifier value),Cui
+C1301584,Last name,Cui
+C1301584,Last (Family) name,Cui
+C1301584,Surname (observable entity),Cui
+C1301584,Surname,Cui
+C1301624,Medical contraindication,Cui
+C1301624,Contraindication,Cui
+C1301732,Planned,Cui
+C1301732,Planning,Cui
+C1301732,Planned (qualifier value),Cui
+C1301746,Documents,Cui
+C1301746,Document,Cui
+C1301746,Doc,Cui
+C1301746,Documents (qualifier value),Cui
+C1301751,No effect,Cui
+C1301751,No effect (qualifier value),Cui
+C1301820,Obtained,Cui
+C1301820,Obtained (attribute),Cui
+C1305211,Donation of bone marrow,Cui
+C1305211,Donation of bone marrow (procedure),Cui
+C1305399,Screening - procedure intent,Cui
+C1305399,Screening,Cui
+C1305399,Screening - action,Cui
+C1305399,Screening - procedure intent (qualifier value),Cui
+C1305399,Screening intent,Cui
+C1305866,Weighing patient,Cui
+C1305866,Weighing,Cui
+C1305866,Weighing patient (procedure),Cui
+C1306589,"Congenital dyserythropoietic anemia, type II",Cui
+C1306589,"Congenital dyserythropoietic anaemia, type II",Cui
+C1306589,HEMPAS - hereditary erythroblast multinuclearity with positive acid serum test,Cui
+C1306589,Hereditary erythroblast multinuclearity with positive acid serum test,Cui
+C1306589,"Congenital dyserythropoietic anemia, type II (disorder)",Cui
+C1306597,Psychiatric problems,Cui
+C1306645,Plain X-ray,Cui
+C1306645,X-Rays,Cui
+C1306645,Plain film,Cui
+C1306645,Plain X-ray (procedure),Cui
+C1306645,Plain radiography,Cui
+C1313915,Redundancy,Cui
+C1314939,Involvement with,Cui
+C1314939,Involvement,Cui
+C1314939,Involved,Cui
+C1314939,Involving,Cui
+C1314939,Involvement (attribute),Cui
+C1314939,Involved (qualifier value),Cui
+C1314992,Respiratory attachment,Cui
+C1314992,Respiratory,Cui
+C1314992,ATTACH.RESP,Cui
+C1315013,Clinical,Cui
+C1315013,Clinical NEC,Cui
+C1315013,CLIN,Cui
+C1317851,Home health care,Cui
+C1317851,Home health care (qualifier value),Cui
+C1317851,Home Health,Cui
+C1319069,Point of care testing,Cui
+C1319069,Point-of-care-testing,Cui
+C1319069,POCT - Point of care testing,Cui
+C1319069,Point of care testing (procedure),Cui
+C1320928,Resident physician,Cui
+C1320928,Resident physician (occupation),Cui
+C1320928,Resident,Cui
+C1321605,Compliance behavior,Cui
+C1321605,Compliance behaviour,Cui
+C1321605,Compliance behavior (observable entity),Cui
+C1328319,Ankle brachial pressure index (observable entity),Cui
+C1328319,Ankle brachial pressure index,Cui
+C1328723,Coagulation process,Cui
+C1328723,Coagulation process (qualifier value),Cui
+C1332173,Fat adherence syndrome of extraocular muscle,Cui
+C1332173,Adherence syndrome,Cui
+C1332173,Fat adherence syndrome of extraocular muscle (disorder),Cui
+C1337112,INS gene,Cui
+C1378566,Solid dose form,Cui
+C1378566,Basic dose form with solid state of matter (basic dose form),Cui
+C1378566,Basic dose form with solid state of matter,Cui
+C1420009,SGCG gene,Cui
+C1443394,Vaccination status,Cui
+C1443394,Vaccination status (observable entity),Cui
+C1444657,Contraindicated,Cui
+C1444657,Contraindicated (qualifier value),Cui
+C1444657,Contra-indicated,Cui
+C1444662,Discontinued,Cui
+C1444662,Discontinue,Cui
+C1444662,Discontinued (qualifier value),Cui
+C1444748,Triggered by,Cui
+C1444748,Trigger,Cui
+C1444748,Evoked,Cui
+C1444748,Provoked by,Cui
+C1444748,Provoked,Cui
+C1444748,Precipitated by,Cui
+C1444748,Evoked (qualifier value),Cui
+C1444748,Provoked by (attribute),Cui
+C1455681,Urethral catheterization,Cui
+C1455681,Urethral catheterisation,Cui
+C1455681,Insertion of urethral catheter,Cui
+C1455681,Insertion of urethral catheter (procedure),Cui
+C1455743,Psychosocial assessment (procedure),Cui
+C1455743,Psychosocial assessment,Cui
+C1455743,Psychosocial analysis assessment,Cui
+C1455743,Assess psychosocial analysis,Cui
+C1455743,Psychosocial analysis assessment (procedure),Cui
+C1455743,Assess psychosocial care,Cui
+C1457887,Symptoms,Cui
+C1457887,Symptom,Cui
+C1458140,Bleeding tendency,Cui
+C1458140,Tendency to bleed,Cui
+C1458140,Bleeding disorder,Cui
+C1458140,Bleeding diathesis,Cui
+C1458140,Tendency to bleed (observable entity),Cui
+C1508753,Urinary system,Cui
+C1508753,Urinary tract,Cui
+C1508753,Urinary system structure (body structure),Cui
+C1508753,Urinary system structure,Cui
+C1509143,Physical exam,Cui
+C1509143,Physical,Cui
+C1509143,H&P.PX,Cui
+C1510472,Psychoactive substance dependence,Cui
+C1510472,Drug dependency,Cui
+C1510472,Psychoactive substance dependence (disorder),Cui
+C1512346,Visits,Cui
+C1514811,References,Cui
+C1515090,Surgical oncology,Cui
+C1515090,Surgery.oncologic,Cui
+C1515090,Surgical oncology (qualifier value),Cui
+C1516048,Assessment,Cui
+C1516240,Capacity,Cui
+C1518965,Performance status,Cui
+C1522240,Process,Cui
+C1522240,Process (observable entity),Cui
+C1522243,Percutaneous route,Cui
+C1522243,Percutaneous route (qualifier value),Cui
+C1522384,Sex,Cui
+C1522384,Sex structure (body structure),Cui
+C1522384,Sex structure,Cui
+C1522438,Subcutaneous route,Cui
+C1522438,Subcutaneous,Cui
+C1522438,Subdermal route,Cui
+C1522438,Subcutaneous (intended site),Cui
+C1522438,Subcutaneous route (qualifier value),Cui
+C1522438,SC route,Cui
+C1522438,SC use,Cui
+C1522438,Subcutaneous use,Cui
+C1522475,"Injection, intradermal",Cui
+C1522475,Intracutaneous route,Cui
+C1522475,Intradermal route,Cui
+C1522475,Intradermal use,Cui
+C1522475,Intracutaneous use,Cui
+C1522475,Intradermal route (qualifier value),Cui
+C1522634,Question,Cui
+C1524083,Undifferentiated,Cui
+C1524119,Urinary,Cui
+C1527304,Allergic reaction,Cui
+C1527304,Allergy,Cui
+C1527304,Allergy.,Cui
+C1527304,Allergic reaction (disorder),Cui
+C1527392,Immunomodulator,Cui
+C1527392,Immunomodulator-containing product,Cui
+C1527392,Product containing immunomodulator (product),Cui
+C1527392,Substance with immunomodulator mechanism of action,Cui
+C1527392,Substance with immunomodulator mechanism of action (substance),Cui
+C1527415,By mouth,Cui
+C1527415,Oral route,Cui
+C1527415,Per os,Cui
+C1527415,Oral,Cui
+C1527415,Oral route (qualifier value),Cui
+C1527415,Oral use,Cui
+C1527415,PO,Cui
+C1527415,PO - Per os,Cui
+C1527415,Per oral route,Cui
+C1533148,Case unit dose,Cui
+C1533148,Cases of unit dose,Cui
+C1533148,Cases,Cui
+C1533148,Case,Cui
+C1533148,Case - unit of product usage (qualifier value),Cui
+C1533148,Case - unit of product usage,Cui
+C1533685,Injection (procedure),Cui
+C1533685,Injection,Cui
+C1533685,Injection(s),Cui
+C1533685,Injection - action,Cui
+C1533685,Injection - action (qualifier value),Cui
+C1533734,Administration (Procedure),Cui
+C1533734,Administering,Cui
+C1533810,Placement,Cui
+C1546437,No information available,Cui
+C1546437,No information available (qualifier value),Cui
+C1546437,Information not available,Cui
+C1546437,No information,Cui
+C1546935,Abuse,Cui
+C1546935,Abuse (event),Cui
+C1547673,Document type,Cui
+C1548788,Inappropriate,Cui
+C1556154,Intramuscular route,Cui
+C1556154,Intramuscular route (qualifier value),Cui
+C1556154,Intramuscular use,Cui
+C1556154,IM route,Cui
+C1556154,IM use,Cui
+C1561643,Chronic kidney disease,Cui
+C1561643,Chronic renal failure,Cui
+C1561643,Chronic kidney disease (disorder),Cui
+C1561643,Chronic renal disease,Cui
+C1561643,CKD - chronic kidney disease,Cui
+C1562800,Soft tissue traction technique,Cui
+C1562800,Traction technique (procedure),Cui
+C1562800,Traction technique,Cui
+C1565489,Renal insufficiency,Cui
+C1565489,Renal insufficiency syndrome,Cui
+C1565489,Impaired renal function,Cui
+C1565489,Renal impairment,Cui
+C1565489,Renal insufficiency (disorder),Cui
+C1565489,Renal impairment (disorder),Cui
+C1565489,Renal dysfunction,Cui
+C1565662,Acute renal insufficiency,Cui
+C1565662,Acute renal impairment,Cui
+C1565662,Acute renal insufficiency (disorder),Cui
+C1565662,Acute renal impairment (disorder),Cui
+C1610733,Urine specimen,Cui
+C1610733,Urine,Cui
+C1610733,Urine sample,Cui
+C1610733,Urine specimen (specimen),Cui
+C1623258,Electrocardiogram,Cui
+C1623258,Electrocardiographic procedure,Cui
+C1623258,ECG,Cui
+C1623258,ECG (electrocardiography) procedure,Cui
+C1623258,Electrocardiogram (EKG),Cui
+C1623258,EKG,Cui
+C1623258,Electrocardiographic procedure (procedure),Cui
+C1623258,Electrocardiography procedure,Cui
+C1641588,Urological oncology,Cui
+C1641588,Urological oncology (qualifier value),Cui
+C1655762,Patient safety,Cui
+C1655762,PATIENT SAFETY,Cui
+C1689985,Absence (morphologic abnormality),Cui
+C1689985,Absence,Cui
+C1692886,Bacterial arthritis,Cui
+C1692886,Arthritis due to bacterial infection,Cui
+C1692886,Bacterial arthritis (disorder),Cui
+C1704211,Specialized,Cui
+C1704211,Specialised,Cui
+C1704221,Family doctor,Cui
+C1704221,Family medicine specialist,Cui
+C1704221,Family medicine specialist (occupation),Cui
+C1704241,Complex,Cui
+C1704272,Benign prostatic hyperplasia,Cui
+C1704272,Benign prostatic hypertrophy,Cui
+C1704272,Benign enlargement of prostate,Cui
+C1704272,Nodular hyperplasia of prostate gland,Cui
+C1704272,BEP - Benign enlargement of prostate,Cui
+C1704272,Benign prostatic hyperplasia (disorder),Cui
+C1704272,BPH - benign prostatic hyperplasia,Cui
+C1704272,Benign prostatic hyperplasia (BPH),Cui
+C1704312,Health profession,Cui
+C1704312,Healthcare professional,Cui
+C1704312,Healthcare worker,Cui
+C1704312,Healthcare professional (occupation),Cui
+C1704353,Fluid,Cui
+C1704419,Effective,Cui
+C1704419,Effective (qualifier value),Cui
+C1704431,Disorder of electrolytes,Cui
+C1704431,Disorder of electrolytes (disorder),Cui
+C1704479,Cement,Cui
+C1704686,initiate,Cui
+C1705104,Weight,Cui
+C1705104,Weight (property) (qualifier value),Cui
+C1705104,Weight (property),Cui
+C1705810,Role,Cui
+C1705810,Role (role),Cui
+C1705822,Transfer,Cui
+C1705822,Transferred,Cui
+C1705848,Execution,Cui
+C1706059,Finish - dosing instruction imperative,Cui
+C1706059,Finish,Cui
+C1706059,Finish - dosing instruction imperative (qualifier value),Cui
+C1706214,Created,Cui
+C1709940,Reviewed,Cui
+C1710142,Specialty bed,Cui
+C1710348,Technical problems,Cui
+C1715372,Medical problem:Find:Pt:^Patient:Nom,Cui
+C1715372,Medical problem:Finding:To identify measures at a point in time:^Patient:Nominal,Cui
+C1715372,Medical problem,Cui
+C1825092,ASS1 gene,Cui
+C1827892,Arterial catheter care,Cui
+C1827892,Arterial catheter care (regime/therapy),Cui
+C1827892,Arterial line care,Cui
+C1828121,By injection,Cui
+C1828381,Advising - action,Cui
+C1828381,Recommendation - action,Cui
+C1828381,Recommendation - action (qualifier value),Cui
+C1828381,Advice to - action,Cui
+C1844820,Range of joint movement increased,Cui
+C1844820,Range of joint movement increased (finding),Cui
+C1845878,Irregular spacing of teeth,Cui
+C1845878,Irregular spacing of teeth (finding),Cui
+C1845878,Irregularly spaced teeth,Cui
+C1846009,"Intrauterine growth restriction, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomaly syndrome",Cui
+C1846009,"Intrauterine growth restriction, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomaly syndrome (disorder)",Cui
+C1846009,IMAGe syndrome,Cui
+C1848336,Dent disease type 1,Cui
+C1848336,Dent disease type 1 (disorder),Cui
+C1850155,MONA (multicentric osteolysis nodulosis arthropathy) spectrum,Cui
+C1850155,Multicentric osteolysis nodulosis arthropathy spectrum,Cui
+C1850155,Multicentric osteolysis nodulosis arthropathy spectrum (disorder),Cui
+C1853761,Spinocerebellar ataxia with axonal neuropathy type 2,Cui
+C1853761,Autosomal recessive cerebellar ataxia with oculomotor apraxia type 2 (disorder),Cui
+C1853761,Autosomal recessive cerebellar ataxia with oculomotor apraxia type 2,Cui
+C1853761,SCAR1 - spinocerebellar ataxia autosomal recessive 1,Cui
+C1853761,AOA2 - ataxia oculomotor apraxia type 2,Cui
+C1879547,Activate,Cui
+C1880156,Comprehensive,Cui
+C1881134,Imaging study,Cui
+C1882062,Neoplastic disease,Cui
+C1882062,Neoplasm,Cui
+C1882062,New growth,Cui
+C1882062,Neoplasia,Cui
+C1882062,Neoplastic growth,Cui
+C1882062,NG - Neoplastic growth,Cui
+C1882062,NG - New growth,Cui
+C1882062,Neoplastic disease (disorder),Cui
+C1882979,Control,Cui
+C1883720,Removes,Cui
+C1883720,Removes (attribute),Cui
+C1947912,Integrity,Cui
+C1947912,Integrity (attribute),Cui
+C1955781,Septic pulmonary embolism,Cui
+C1955781,Septic pulmonary embolism (disorder),Cui
+C1955781,Septic embolus of lung,Cui
+C1956346,Coronary artery disease,Cui
+C1956346,Disorder of coronary artery,Cui
+C1956346,CAD - Coronary artery disease,Cui
+C1956346,Disorder of coronary artery (disorder),Cui
+C1956395,Arterial thoracic outlet syndrome,Cui
+C1956395,Arterial thoracic outlet syndrome (disorder),Cui
+C1997883,Non-invasive ventilation,Cui
+C1997883,NIV - non-invasive ventilation,Cui
+C1997883,Non-invasive ventilation (regime/therapy),Cui
+C1998726,Adequate knowledge,Cui
+C1998726,Is informed,Cui
+C1998726,Knowledgeable,Cui
+C1998726,Is informed (finding),Cui
+C1998882,Sometimes,Cui
+C1998882,Occasionally,Cui
+C1998882,Only occasionally,Cui
+C1998882,Sometimes (about half the time),Cui
+C1999167,Old age,Cui
+C1999167,Old-age,Cui
+C1999167,Geriatric state,Cui
+C1999167,Senescence,Cui
+C1999167,Senium,Cui
+C1999167,Old age - period,Cui
+C1999167,Old age (qualifier value),Cui
+C1999167,Old-age (finding),Cui
+C2242472,Infection of bone,Cui
+C2242472,Bone infection,Cui
+C2242472,Infection of bone (disorder),Cui
+C2242979,Microbial culture (procedure),Cui
+C2242979,Culture,Cui
+C2242979,Microbial culture,Cui
+C2242979,Sample culture,Cui
+C2242979,Culture technique (qualifier value),Cui
+C2242979,Microbial culture technique (qualifier value),Cui
+C2242979,Microbial culture technique,Cui
+C2242979,Culture technique,Cui
+C2315323,Indication for procedure,Cui
+C2315323,Procedure indications,Cui
+C2315323,Indication for procedure (observable entity),Cui
+C2348234,Specialist,Cui
+C2348235,Specifications,Cui
+C2349595,Fetal anemia,Cui
+C2349595,Foetal anaemia,Cui
+C2349595,Fetal anaemia,Cui
+C2349595,Fetal anemia (disorder),Cui
+C2350242,Osteoarthritis of spine,Cui
+C2350242,OA (osteoarthritis) of spine,Cui
+C2350242,Osteoarthritis of spine (disorder),Cui
+C2362543,Electronic health record,Cui
+C2362543,Computer record of patient,Cui
+C2362543,EHR - Electronic health record,Cui
+C2362543,EMR - Electronic medical record,Cui
+C2362543,Electronic medical record,Cui
+C2362543,Computer record of patient (record artifact),Cui
+C2362566,Continuity assessment record and evaluation,Cui
+C2362566,CARE,Cui
+C2364172,Adherence to medication regime,Cui
+C2364172,Drug compliance good,Cui
+C2364172,Medication concordance,Cui
+C2364172,Adherence to medication regimen,Cui
+C2364172,Drug compliance good (finding),Cui
+C2364172,Medication adherence,Cui
+C2364172,Medication compliance (observable entity),Cui
+C2364172,Medication compliance,Cui
+C2370885,Range of emotion,Cui
+C2370885,Range of emotion (observable entity),Cui
+C2370885,Breadth of emotion,Cui
+C2584321,Reach,Cui
+C2587213,Controlled,Cui
+C2587213,Control,Cui
+C2587213,Control (attribute),Cui
+C2587213,Controlled (qualifier value),Cui
+C2598133,Medications:-:Pt:^Patient:-,Cui
+C2598133,Medications,Cui
+C2598133,Medications:-:To identify measures at a point in time:^Patient:-,Cui
+C2598152,Pulmonary Function Tests:-:Pt:^Patient:-,Cui
+C2598152,Pulmonary Function Tests,Cui
+C2598152,Pulmonary Function Tests:-:To identify measures at a point in time:^Patient:-,Cui
+C2598155,Pain:-:Pt:^Patient:-,Cui
+C2598155,Pain,Cui
+C2598155,Pain:-:To identify measures at a point in time:^Patient:-,Cui
+C2607914,Allergic rhinitis (disorder),Cui
+C2607914,Allergic rhinitis,Cui
+C2607914,Atopic rhinitis,Cui
+C2607914,Allergic rhinitis due to allergen,Cui
+C2607914,AR - Allergic rhinitis,Cui
+C2701271,tobacco leaf allergenic extract,Cui
+C2701271,Nicotiana tabacum leaf allergenic extract,Cui
+C2706915,Language:-:Pt:^Patient:-,Cui
+C2706915,Language,Cui
+C2706915,Language:-:To identify measures at a point in time:^Patient:-,Cui
+C2707257,Genitourinary:-:RptPeriod:^Patient:-:CMS Assessment,Cui
+C2707257,Genitourinary during assessment period [CMS Assessment],Cui
+C2707257,Genitourinary:-:Reporting period:^Patient:-:CMS Assessment,Cui
+C2707258,Infections:-:RptPeriod:^Patient:-:CMS Assessment,Cui
+C2707258,Infections:-:Reporting period:^Patient:-:CMS Assessment,Cui
+C2707258,Infections during assessment period [CMS Assessment],Cui
+C2707265,Pulmonary:-:Pt:^Patient:-,Cui
+C2707265,Pulmonary,Cui
+C2707265,Pulmonary:-:To identify measures at a point in time:^Patient:-,Cui
+C2708732,Clinical information:Find:Pt:^Patient:Nar,Cui
+C2708732,Clinical info,Cui
+C2708732,Clinical information:Finding:To identify measures at a point in time:^Patient:Narrative,Cui
+C2708732,Clinical information,Cui
+C2708733,Clinical information,Cui
+C2709093,pre pregnancy,Cui
+C2709248,Pulmonary,Cui
+C2712083,Effective protective ability,Cui
+C2712083,Effective protective ability (finding),Cui
+C2735310,Care management,Cui
+C2735349,Labor and delivery process:Find:Pt:^Patient:Nar,Cui
+C2735349,Labor and delivery process Narrative,Cui
+C2735349,Labor and delivery process:Finding:To identify measures at a point in time:^Patient:Narrative,Cui
+C2735349,L&D process,Cui
+C2747816,Complicated malaria,Cui
+C2747816,Severe malaria,Cui
+C2747816,Complicated malaria (disorder),Cui
+C2826244,life threatening,Cui
+C2882221,Acute pulmonary embolism,Cui
+C2882221,Acute pulmonary embolism (disorder),Cui
+C2887484,Acute respiratory distress syndrome,Cui
+C2919891,Emergency department record,Cui
+C2919891,Emergency department record (record artifact),Cui
+C2922974,Polypharmacy,Cui
+C2922974,Polypharmacy (finding),Cui
+C2926602,Drainage,Cui
+C2926606,Procedure findings:Find:Pt:^Patient:Nar,Cui
+C2926606,Findings,Cui
+C2926606,Procedure findings Narrative,Cui
+C2926606,Procedure findings:Finding:To identify measures at a point in time:^Patient:Narrative,Cui
+C2926613,Chest pain:Find:Pt:^Patient:Ord,Cui
+C2926613,Chest pain,Cui
+C2926613,Chest pain:Finding:To identify measures at a point in time:^Patient:Ordinal,Cui
+C2937421,Hyperplasia of prostate,Cui
+C2937421,Hyperplasia of prostate (disorder),Cui
+C2938208,Thrive,Cui
+C2958078,Psychosocial care (regime/therapy),Cui
+C2958078,Psychosocial analysis,Cui
+C2958078,Psychosocial care,Cui
+C2979882,Goals:Find:Pt:^Patient:Nar,Cui
+C2979882,Goals,Cui
+C2979882,Goals Narrative,Cui
+C2979882,Goals:Finding:To identify measures at a point in time:^Patient:Narrative,Cui
+C2979982,vaginal hemorrhage,Cui
+C2979982,Bleeding-vaginal,Cui
+C2979982,Vaginal bleeding,Cui
+C2979982,Bleeding from vagina,Cui
+C2979982,Observations of vaginal bleeding,Cui
+C2979982,Bleeding from vagina (finding),Cui
+C3146223,Self awareness,Cui
+C3146223,Awareness of self,Cui
+C3146223,Personal awareness,Cui
+C3146223,Awareness of self (observable entity),Cui
+C3146298,Indication,Cui
+C3165508,No fatigue,Cui
+C3165508,No fatigue (situation),Cui
+C3173575,Interpretation:Imp:Pt:^Patient:Nom,Cui
+C3173575,Interpretation,Cui
+C3173575,Interpretation:Impression/interpretation of study:To identify measures at a point in time:^Patient:Nominal,Cui
+C3174387,Date of review,Cui
+C3203359,Rupture,Cui
+C3203359,Rupture (morphologic abnormality),Cui
+C3203523,Acute repetitive seizure,Cui
+C3203523,Cluster seizure,Cui
+C3203523,Recurrent seizure,Cui
+C3203523,Serial seizure,Cui
+C3203523,Recurrent seizure (disorder),Cui
+C3203523,Acute repetitive seizure (finding),Cui
+C3203523,Crescendo seizure,Cui
+C3257980,Other symptoms,Cui
+C3263685,Hormone abnormality,Cui
+C3263685,Hormone abnormality (finding),Cui
+C3266262,Multiple chronic diseases (situation),Cui
+C3266262,Multiple chronic diseases,Cui
+C3266684,Cephalometric soft tissue nasion point,Cui
+C3266684,Soft tissue nasion,Cui
+C3266684,Cephalometric soft tissue nasion point (body structure),Cui
+C3266717,Cephalometric soft tissue plane,Cui
+C3266717,Soft tissue plane,Cui
+C3266717,Cephalometric soft tissue plane (body structure),Cui
+C3266814,Action,Cui
+C3266814,Action attribute,Cui
+C3266814,Action (attribute),Cui
+C3266814,Action - attribute,Cui
+C3272300,pre procedure,Cui
+C3273539,Management Occupations,Cui
+C3273539,Management,Cui
+C3476070,Interpersonal,Cui
+C3484370,Programs,Cui
+C3484370,^Program,Cui
+C3484370,Program,Cui
+C3496610,Tobacco smoking status,Cui
+C3496610,Smoking status,Cui
+C3532164,Fetal pleural effusion,Cui
+C3532164,Foetal pleural effusion,Cui
+C3532164,Fetal pleural effusion (disorder),Cui
+C3537072,Bronchodilation,Cui
+C3539909,Allergic disposition,Cui
+C3539909,Allergy,Cui
+C3539909,Allergic disposition (finding),Cui
+C3540037,Calcium supplement,Cui
+C3540037,Calcium supplement (substance),Cui
+C3541383,Time (foundation metadata concept),Cui
+C3541383,Time,Cui
+C3542466,Image (foundation metadata concept),Cui
+C3542466,Image,Cui
+C3554639,Severe cognitive impairment,Cui
+C3554639,Severe cognitive impairment (finding),Cui
+C3641756,Have diarrhea,Cui
+C3665347,Visual impairment,Cui
+C3665347,Vision impairment,Cui
+C3665347,Impaired vision,Cui
+C3665347,Reduced ability to see,Cui
+C3665347,Difficulty seeing,Cui
+C3665347,Sight impaired,Cui
+C3665347,Poor vision,Cui
+C3665347,Vision problems,Cui
+C3665347,Visual impairment (disorder),Cui
+C3665347,Visual difficulty,Cui
+C3665349,Secondary hypothyroidism,Cui
+C3665349,Hypothyrotropic hypothyroidism,Cui
+C3665349,Pituitary hypothyroidism,Cui
+C3665349,TSH (thyroid stimulating hormone) deficiency,Cui
+C3665349,Secondary hypothyroidism (disorder),Cui
+C3714514,Infection,Cui
+C3714514,Infections,Cui
+C3714636,Pneumonitis,Cui
+C3714636,Pneumonitis (disorder),Cui
+C3812897,General medical service,Cui
+C3812897,General medical service (qualifier value),Cui
+C3835651,Resident,Cui
+C3842377,Chest radiograph,Cui
+C3854080,Power,Cui
+C3854081,Problem:Find:Pt:^Patient:Nom,Cui
+C3854081,Problem,Cui
+C3854081,Problem:Finding:To identify measures at a point in time:^Patient:Nominal,Cui
+C3854082,Prognosis:Find:Pt:^Patient:Nom,Cui
+C3854082,Prognosis,Cui
+C3854082,Prognosis:Finding:To identify measures at a point in time:^Patient:Nominal,Cui
+C3854129,Symptom:Find:Pt:^Patient:Nom,Cui
+C3854129,Symptom,Cui
+C3854129,Symptom:Finding:To identify measures at a point in time:^Patient:Nominal,Cui
+C3854307,Presence (property),Cui
+C3854307,Presence,Cui
+C3854307,Presence (property) (qualifier value),Cui
+C3854307,Pr,Cui
+C3858758,Reliable,Cui
+C3872897,Cares for self,Cui
+C3872897,Cares for self (finding),Cui
+C3873211,Standard base excess calculation technique,Cui
+C3873211,standard,Cui
+C3873211,Standard base excess technique,Cui
+C3873211,Standard base excess calculation technique (qualifier value),Cui
+C3887460,Cardiovascular,Cui
+C3887460,Cardiovascular (excluding enzymes),Cui
+C3887515,Genitourinary,Cui
+C3887804,Feeling upset,Cui
+C3887804,Distressed,Cui
+C3887804,Upset,Cui
+C3887804,Feeling upset (finding),Cui
+C3887804,Feeling distress,Cui
+C3888058,Device system,Cui
+C3888058,Device system (physical object),Cui
+C3891813,Had no pain,Cui
+C4035952,Data: Accuracy,Cui
+C4040108,Promotion of conception,Cui
+C4040108,Promotion of conception (procedure),Cui
+C4042877,Medical Decision Making,Cui
+C4087275,Visceral venous thrombosis,Cui
+C4087275,Visceral venous thrombosis (disorder),Cui
+C4264487,Type A,Cui
+C4284232,Medications,Cui
+C4284232,Medication,Cui
+C4284232,MEDS,Cui
+C4300168,Fellow physician,Cui
+C4300168,Fellow,Cui
+C4300168,Fellow physician (occupation),Cui
+C4300168,Fellow doctor,Cui
+C4300305,California Teachers Study,Cui
+C4300305,CA Teachers,Cui
+C4303743,Brief resolved unexplained event,Cui
+C4303743,Brief resolved unexplained event (finding),Cui
+C4303743,BRUE - Brief resolved unexplained event,Cui
+C4318427,System (unit of presentation),Cui
+C4318427,System,Cui
+C4319952,Change,Cui
+C4521054,Process (qualifier value),Cui
+C4521054,Process,Cui
+C4521767,United States Military Commissioned Officer O10 (qualifier value),Cui
+C4521767,ADM,Cui
+C4521767,General,Cui
+C4521767,GEN,Cui
+C4521767,Gen,Cui
+C4521767,Admiral,Cui
+C4521767,US Military Commissioned Officer O10,Cui
+C4521767,United States Military Commissioned Officer O10,Cui
+C4521767,O10,Cui
+C4521935,Immunomodulator (disposition),Cui
+C4521935,Immunomodulator,Cui
+C4521986,Oral (intended site),Cui
+C4521986,Oral,Cui
+C4522268,Pulmonary (intended site),Cui
+C4522268,Pulmonary,Cui
+C4532079,Neck+Chest>Soft tissue,Cui
+C4532079,Soft tissue,Cui
+C4551560,Truncal obesity,Cui
+C4551560,Android fat distribution,Cui
+C4551560,Fat body with thin limbs,Cui
+C4551560,Central obesity,Cui
+C4551560,Centripetal obesity,Cui
+C4551560,"Obesity of face and trunk, sparing limbs",Cui
+C4551560,Central obesity (disorder),Cui
+C4707386,Sexually attracted to neither male nor female sex,Cui
+C4707386,Asexual,Cui
+C4707386,Sexually attracted to neither sex,Cui
+C4707386,Sexually attracted to neither male nor female sex (finding),Cui
+C4708575,Disease manager,Cui
+C4708575,Disease manager (occupation),Cui
+C4740734,Low severity,Cui
+C4758039,Chronic Obstructive Pulmonary Disease Assessment Test scale,Cui
+C4758039,COPD (Chronic Obstructive Pulmonary Disease) Assessment Test scale,Cui
+C4758039,Chronic Obstructive Pulmonary Disease Assessment Test scale (assessment scale),Cui
+C4760371,Differential diagnosis:Find:Pt:^Patient:Nom,Cui
+C4760371,Differential diagnosis,Cui
+C4760371,Differential dx,Cui
+C4760371,Differential diagnosis:Finding:To identify measures at a point in time:^Patient:Nominal,Cui
+C4761640,Axillary reverse mapping,Cui
+C4761640,Pre-biopsy localization of axillary lymph node using dye,Cui
+C4761640,Pre-biopsy localization of axillary lymph node using dye (procedure),Cui
+C5200924,Failure,Cui
+C5203233,Measured weight loss (observable entity),Cui
+C5203233,Weight loss,Cui
+C5203233,Measured weight loss,Cui
+C5441521,Complaint,Cui
+C5441521,Complaint (observable entity),Cui
+C5441552,Ethnic groups,Cui
+C5441552,Ethnic group,Cui
+C5441552,Ethnic category,Cui
+C5441552,Ethnic group (observable entity),Cui
+C5441552,Ethnic group (ethnic group),Cui
+C5441552,Ethnic group finding (finding),Cui
+C5441552,Ethnic group finding,Cui
+C5441846,Hispanic or Latino,Cui
+C5441846,Spanish,Cui
+C5441915,Medical problem,Cui
+C5441965,Ascitic fluid,Cui
+C5441965,Ascitic fluid (substance),Cui
+C5442009,Respiratory specimen,Cui
+C5442009,Respiratory,Cui
+C5442009,Respiratory sample,Cui
+C5442009,Specimen from respiratory system (specimen),Cui
+C5442009,Specimen from respiratory system,Cui
+C5544474,Housing condition,Cui
+C5546812,Communication function,Cui
+C5546812,Communication function (observable entity),Cui
+C5551416,Level 1,Cui
+C5551425,Dental phobia,Cui
+C5551425,Dental phobia (finding),Cui
+C5566630,Access to potable water,Cui
+C5566630,Access to potable water (observable entity),Cui
+C5566630,Availability of potable water,Cui
+C5566630,Access to drinking water,Cui
